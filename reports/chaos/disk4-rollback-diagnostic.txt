@@ -1,0 +1,25 @@
+=== SERVICE STATUS ===
+Result=success
+ExecMainStatus=0
+ActiveState=inactive
+SubState=dead
+=== LAST JOURNAL EVENTS ===
+Dec 23 12:24:34 g2-dc3 systemd[1]: Starting g2-disk4-rollback-1798028554062607707.service - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk4 --rollback --expected-id 1798028554062607707...
+Dec 23 12:24:34 g2-dc3 python3[1814]: ROLLBACK: restoring RAID6 members
+Dec 23 12:24:34 g2-dc3 python3[1814]: mdadm: hot removed /dev/vdf from /dev/md1
+Dec 23 12:24:34 g2-dc3 python3[1814]: mdadm: re-added /dev/vdf
+Dec 23 12:24:34 g2-dc3 python3[1814]: mdadm: hot removed /dev/vdg from /dev/md1
+Dec 23 12:24:34 g2-dc3 python3[1814]: mdadm: re-added /dev/vdg
+Dec 23 12:24:37 g2-dc3 python3[1814]: ROLLBACK OK: RAID6 healthy [UUUU], sync_action=idle
+Dec 23 12:24:37 g2-dc3 systemd[1]: g2-disk4-rollback-1798028554062607707.service: Deactivated successfully.
+Dec 23 12:24:37 g2-dc3 systemd[1]: Finished g2-disk4-rollback-1798028554062607707.service - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk4 --rollback --expected-id 1798028554062607707.
+=== MEMBER STATES ===
+vdf: in_sync
+vdg: in_sync
+vdh: in_sync
+vdi: in_sync
+=== RAID RECOVERY ===
+0
+idle
+=== EXPERIMENT STATE ===
+ACTIVE STATE REMOVED
