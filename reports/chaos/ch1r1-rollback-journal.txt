@@ -1,0 +1,10 @@
+Dec 23 10:38:12 g2-dc1 systemd[1]: Started g2-rollback-1798022292309276015.timer - [systemd-run] /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798022292309276015.
+Dec 23 10:38:12 g2-dc1 systemd[1]: Stopping clickhouse-server@ch1r1.service - ClickHouse Server (ch1r1)...
+Dec 23 10:38:12 g2-dc1 systemd[1]: clickhouse-server@ch1r1.service: Deactivated successfully.
+Dec 23 10:38:12 g2-dc1 systemd[1]: Stopped clickhouse-server@ch1r1.service - ClickHouse Server (ch1r1).
+Dec 23 10:38:12 g2-dc1 systemd[1]: clickhouse-server@ch1r1.service: Consumed 1d 9h 23min 28.726s CPU time, 444.4M memory peak.
+Dec 23 10:40:13 g2-dc1 systemd[1]: Started g2-rollback-1798022292309276015.service - [systemd-run] /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798022292309276015.
+Dec 23 10:40:13 g2-dc1 systemd[1]: Started clickhouse-server@ch1r1.service - ClickHouse Server (ch1r1).
+Dec 23 10:40:13 g2-dc1 g2-chaos[28473]: 2026-12-23T10:40:13+0000 ROLLBACK OK g2-rollback-1798022292309276015
+Dec 23 10:40:13 g2-dc1 systemd[1]: g2-rollback-1798022292309276015.service: Deactivated successfully.
+Dec 23 10:40:13 g2-dc1 systemd[1]: g2-rollback-1798022292309276015.timer: Deactivated successfully.

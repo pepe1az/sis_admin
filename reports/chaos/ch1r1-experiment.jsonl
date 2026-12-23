@@ -1,0 +1,630 @@
+{"timestamp_utc": "2026-12-23T10:37:40.371+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 22.01, "error": null, "round": 0}
+{"timestamp_utc": "2026-12-23T10:37:40.374+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.94, "error": null, "round": 0}
+{"timestamp_utc": "2026-12-23T10:37:40.378+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.76, "error": null, "round": 0}
+{"timestamp_utc": "2026-12-23T10:37:41.352+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.66, "error": null, "round": 1}
+{"timestamp_utc": "2026-12-23T10:37:41.354+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.9, "error": null, "round": 1}
+{"timestamp_utc": "2026-12-23T10:37:41.357+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.66, "error": null, "round": 1}
+{"timestamp_utc": "2026-12-23T10:37:42.352+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.31, "error": null, "round": 2}
+{"timestamp_utc": "2026-12-23T10:37:42.354+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.13, "error": null, "round": 2}
+{"timestamp_utc": "2026-12-23T10:37:42.358+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.97, "error": null, "round": 2}
+{"timestamp_utc": "2026-12-23T10:37:43.353+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.58, "error": null, "round": 3}
+{"timestamp_utc": "2026-12-23T10:37:43.355+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.67, "error": null, "round": 3}
+{"timestamp_utc": "2026-12-23T10:37:43.358+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.81, "error": null, "round": 3}
+{"timestamp_utc": "2026-12-23T10:37:44.353+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.52, "error": null, "round": 4}
+{"timestamp_utc": "2026-12-23T10:37:44.355+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.26, "error": null, "round": 4}
+{"timestamp_utc": "2026-12-23T10:37:44.358+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 4}
+{"timestamp_utc": "2026-12-23T10:37:45.353+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.54, "error": null, "round": 5}
+{"timestamp_utc": "2026-12-23T10:37:45.356+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.37, "error": null, "round": 5}
+{"timestamp_utc": "2026-12-23T10:37:45.359+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.81, "error": null, "round": 5}
+{"timestamp_utc": "2026-12-23T10:37:46.354+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 6}
+{"timestamp_utc": "2026-12-23T10:37:46.356+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.85, "error": null, "round": 6}
+{"timestamp_utc": "2026-12-23T10:37:46.358+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.21, "error": null, "round": 6}
+{"timestamp_utc": "2026-12-23T10:37:47.354+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.22, "error": null, "round": 7}
+{"timestamp_utc": "2026-12-23T10:37:47.357+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.65, "error": null, "round": 7}
+{"timestamp_utc": "2026-12-23T10:37:47.359+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.83, "error": null, "round": 7}
+{"timestamp_utc": "2026-12-23T10:37:48.355+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.96, "error": null, "round": 8}
+{"timestamp_utc": "2026-12-23T10:37:48.357+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.1, "error": null, "round": 8}
+{"timestamp_utc": "2026-12-23T10:37:48.361+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.33, "error": null, "round": 8}
+{"timestamp_utc": "2026-12-23T10:37:49.354+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.08, "error": null, "round": 9}
+{"timestamp_utc": "2026-12-23T10:37:49.356+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.12, "error": null, "round": 9}
+{"timestamp_utc": "2026-12-23T10:37:49.359+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 9}
+{"timestamp_utc": "2026-12-23T10:37:50.355+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.22, "error": null, "round": 10}
+{"timestamp_utc": "2026-12-23T10:37:50.358+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.67, "error": null, "round": 10}
+{"timestamp_utc": "2026-12-23T10:37:50.361+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.4, "error": null, "round": 10}
+{"timestamp_utc": "2026-12-23T10:37:51.355+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.15, "error": null, "round": 11}
+{"timestamp_utc": "2026-12-23T10:37:51.357+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.11, "error": null, "round": 11}
+{"timestamp_utc": "2026-12-23T10:37:51.361+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.6, "error": null, "round": 11}
+{"timestamp_utc": "2026-12-23T10:37:52.356+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.55, "error": null, "round": 12}
+{"timestamp_utc": "2026-12-23T10:37:52.358+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.9, "error": null, "round": 12}
+{"timestamp_utc": "2026-12-23T10:37:52.361+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.91, "error": null, "round": 12}
+{"timestamp_utc": "2026-12-23T10:37:53.356+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.28, "error": null, "round": 13}
+{"timestamp_utc": "2026-12-23T10:37:53.358+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.78, "error": null, "round": 13}
+{"timestamp_utc": "2026-12-23T10:37:53.361+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.82, "error": null, "round": 13}
+{"timestamp_utc": "2026-12-23T10:37:54.356+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.15, "error": null, "round": 14}
+{"timestamp_utc": "2026-12-23T10:37:54.358+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.23, "error": null, "round": 14}
+{"timestamp_utc": "2026-12-23T10:37:54.362+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.07, "error": null, "round": 14}
+{"timestamp_utc": "2026-12-23T10:37:55.356+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.16, "error": null, "round": 15}
+{"timestamp_utc": "2026-12-23T10:37:55.358+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.13, "error": null, "round": 15}
+{"timestamp_utc": "2026-12-23T10:37:55.361+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.84, "error": null, "round": 15}
+{"timestamp_utc": "2026-12-23T10:37:56.357+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.86, "error": null, "round": 16}
+{"timestamp_utc": "2026-12-23T10:37:56.360+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.13, "error": null, "round": 16}
+{"timestamp_utc": "2026-12-23T10:37:56.362+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.84, "error": null, "round": 16}
+{"timestamp_utc": "2026-12-23T10:37:57.356+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 1.99, "error": null, "round": 17}
+{"timestamp_utc": "2026-12-23T10:37:57.359+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.75, "error": null, "round": 17}
+{"timestamp_utc": "2026-12-23T10:37:57.361+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.31, "error": null, "round": 17}
+{"timestamp_utc": "2026-12-23T10:37:58.357+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.52, "error": null, "round": 18}
+{"timestamp_utc": "2026-12-23T10:37:58.360+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.47, "error": null, "round": 18}
+{"timestamp_utc": "2026-12-23T10:37:58.363+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.65, "error": null, "round": 18}
+{"timestamp_utc": "2026-12-23T10:37:59.358+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.86, "error": null, "round": 19}
+{"timestamp_utc": "2026-12-23T10:37:59.360+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.08, "error": null, "round": 19}
+{"timestamp_utc": "2026-12-23T10:37:59.363+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 19}
+{"timestamp_utc": "2026-12-23T10:38:00.358+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.93, "error": null, "round": 20}
+{"timestamp_utc": "2026-12-23T10:38:00.361+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.76, "error": null, "round": 20}
+{"timestamp_utc": "2026-12-23T10:38:00.364+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.39, "error": null, "round": 20}
+{"timestamp_utc": "2026-12-23T10:38:01.359+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.4, "error": null, "round": 21}
+{"timestamp_utc": "2026-12-23T10:38:01.362+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.04, "error": null, "round": 21}
+{"timestamp_utc": "2026-12-23T10:38:01.365+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.56, "error": null, "round": 21}
+{"timestamp_utc": "2026-12-23T10:38:02.361+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 5.07, "error": null, "round": 22}
+{"timestamp_utc": "2026-12-23T10:38:02.364+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.73, "error": null, "round": 22}
+{"timestamp_utc": "2026-12-23T10:38:02.367+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.3, "error": null, "round": 22}
+{"timestamp_utc": "2026-12-23T10:38:03.362+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 5.63, "error": null, "round": 23}
+{"timestamp_utc": "2026-12-23T10:38:03.366+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.58, "error": null, "round": 23}
+{"timestamp_utc": "2026-12-23T10:38:03.370+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.86, "error": null, "round": 23}
+{"timestamp_utc": "2026-12-23T10:38:04.359+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.61, "error": null, "round": 24}
+{"timestamp_utc": "2026-12-23T10:38:04.362+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.22, "error": null, "round": 24}
+{"timestamp_utc": "2026-12-23T10:38:04.365+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.8, "error": null, "round": 24}
+{"timestamp_utc": "2026-12-23T10:38:05.360+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.67, "error": null, "round": 25}
+{"timestamp_utc": "2026-12-23T10:38:05.363+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 25}
+{"timestamp_utc": "2026-12-23T10:38:05.366+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.29, "error": null, "round": 25}
+{"timestamp_utc": "2026-12-23T10:38:06.360+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.72, "error": null, "round": 26}
+{"timestamp_utc": "2026-12-23T10:38:06.362+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.8, "error": null, "round": 26}
+{"timestamp_utc": "2026-12-23T10:38:06.365+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 26}
+{"timestamp_utc": "2026-12-23T10:38:07.361+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.97, "error": null, "round": 27}
+{"timestamp_utc": "2026-12-23T10:38:07.363+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 27}
+{"timestamp_utc": "2026-12-23T10:38:07.367+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.29, "error": null, "round": 27}
+{"timestamp_utc": "2026-12-23T10:38:08.360+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.48, "error": null, "round": 28}
+{"timestamp_utc": "2026-12-23T10:38:08.365+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 4.32, "error": null, "round": 28}
+{"timestamp_utc": "2026-12-23T10:38:08.368+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.15, "error": null, "round": 28}
+{"timestamp_utc": "2026-12-23T10:38:09.361+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.91, "error": null, "round": 29}
+{"timestamp_utc": "2026-12-23T10:38:09.363+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.92, "error": null, "round": 29}
+{"timestamp_utc": "2026-12-23T10:38:09.366+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.7, "error": null, "round": 29}
+{"timestamp_utc": "2026-12-23T10:38:10.362+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.39, "error": null, "round": 30}
+{"timestamp_utc": "2026-12-23T10:38:10.365+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.5, "error": null, "round": 30}
+{"timestamp_utc": "2026-12-23T10:38:10.368+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.73, "error": null, "round": 30}
+{"timestamp_utc": "2026-12-23T10:38:11.362+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.79, "error": null, "round": 31}
+{"timestamp_utc": "2026-12-23T10:38:11.364+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.87, "error": null, "round": 31}
+{"timestamp_utc": "2026-12-23T10:38:11.366+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 31}
+{"timestamp_utc": "2026-12-23T10:38:12.386+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 26.78, "error": "[Errno 104] Connection reset by peer", "round": 32}
+{"timestamp_utc": "2026-12-23T10:38:12.390+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.46, "error": null, "round": 32}
+{"timestamp_utc": "2026-12-23T10:38:12.394+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.51, "error": null, "round": 32}
+{"timestamp_utc": "2026-12-23T10:38:13.361+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.29, "error": "<urlopen error [Errno 111] Connection refused>", "round": 33}
+{"timestamp_utc": "2026-12-23T10:38:13.363+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.4, "error": null, "round": 33}
+{"timestamp_utc": "2026-12-23T10:38:13.366+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.81, "error": null, "round": 33}
+{"timestamp_utc": "2026-12-23T10:38:14.361+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.19, "error": "<urlopen error [Errno 111] Connection refused>", "round": 34}
+{"timestamp_utc": "2026-12-23T10:38:14.363+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.03, "error": null, "round": 34}
+{"timestamp_utc": "2026-12-23T10:38:14.366+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.52, "error": null, "round": 34}
+{"timestamp_utc": "2026-12-23T10:38:15.361+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.01, "error": "<urlopen error [Errno 111] Connection refused>", "round": 35}
+{"timestamp_utc": "2026-12-23T10:38:15.364+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.52, "error": null, "round": 35}
+{"timestamp_utc": "2026-12-23T10:38:15.367+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.75, "error": null, "round": 35}
+{"timestamp_utc": "2026-12-23T10:38:16.361+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.97, "error": "<urlopen error [Errno 111] Connection refused>", "round": 36}
+{"timestamp_utc": "2026-12-23T10:38:16.364+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.61, "error": null, "round": 36}
+{"timestamp_utc": "2026-12-23T10:38:16.367+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.34, "error": null, "round": 36}
+{"timestamp_utc": "2026-12-23T10:38:17.362+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.07, "error": "<urlopen error [Errno 111] Connection refused>", "round": 37}
+{"timestamp_utc": "2026-12-23T10:38:17.364+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.15, "error": null, "round": 37}
+{"timestamp_utc": "2026-12-23T10:38:17.367+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.35, "error": null, "round": 37}
+{"timestamp_utc": "2026-12-23T10:38:18.362+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.87, "error": "<urlopen error [Errno 111] Connection refused>", "round": 38}
+{"timestamp_utc": "2026-12-23T10:38:18.364+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.38, "error": null, "round": 38}
+{"timestamp_utc": "2026-12-23T10:38:18.367+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.67, "error": null, "round": 38}
+{"timestamp_utc": "2026-12-23T10:38:19.362+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.96, "error": "<urlopen error [Errno 111] Connection refused>", "round": 39}
+{"timestamp_utc": "2026-12-23T10:38:19.365+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.46, "error": null, "round": 39}
+{"timestamp_utc": "2026-12-23T10:38:19.368+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 39}
+{"timestamp_utc": "2026-12-23T10:38:20.363+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.95, "error": "<urlopen error [Errno 111] Connection refused>", "round": 40}
+{"timestamp_utc": "2026-12-23T10:38:20.365+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.26, "error": null, "round": 40}
+{"timestamp_utc": "2026-12-23T10:38:20.368+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 40}
+{"timestamp_utc": "2026-12-23T10:38:21.363+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.89, "error": "<urlopen error [Errno 111] Connection refused>", "round": 41}
+{"timestamp_utc": "2026-12-23T10:38:21.365+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.12, "error": null, "round": 41}
+{"timestamp_utc": "2026-12-23T10:38:21.368+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.0, "error": null, "round": 41}
+{"timestamp_utc": "2026-12-23T10:38:22.363+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.94, "error": "<urlopen error [Errno 111] Connection refused>", "round": 42}
+{"timestamp_utc": "2026-12-23T10:38:22.365+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.88, "error": null, "round": 42}
+{"timestamp_utc": "2026-12-23T10:38:22.367+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.11, "error": null, "round": 42}
+{"timestamp_utc": "2026-12-23T10:38:23.363+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.04, "error": "<urlopen error [Errno 111] Connection refused>", "round": 43}
+{"timestamp_utc": "2026-12-23T10:38:23.366+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.46, "error": null, "round": 43}
+{"timestamp_utc": "2026-12-23T10:38:23.369+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 43}
+{"timestamp_utc": "2026-12-23T10:38:24.364+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.08, "error": "<urlopen error [Errno 111] Connection refused>", "round": 44}
+{"timestamp_utc": "2026-12-23T10:38:24.367+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 44}
+{"timestamp_utc": "2026-12-23T10:38:24.370+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.96, "error": null, "round": 44}
+{"timestamp_utc": "2026-12-23T10:38:25.364+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.05, "error": "<urlopen error [Errno 111] Connection refused>", "round": 45}
+{"timestamp_utc": "2026-12-23T10:38:25.366+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.84, "error": null, "round": 45}
+{"timestamp_utc": "2026-12-23T10:38:25.369+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.18, "error": null, "round": 45}
+{"timestamp_utc": "2026-12-23T10:38:26.365+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.27, "error": "<urlopen error [Errno 111] Connection refused>", "round": 46}
+{"timestamp_utc": "2026-12-23T10:38:26.367+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.2, "error": null, "round": 46}
+{"timestamp_utc": "2026-12-23T10:38:26.370+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.72, "error": null, "round": 46}
+{"timestamp_utc": "2026-12-23T10:38:27.365+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.11, "error": "<urlopen error [Errno 111] Connection refused>", "round": 47}
+{"timestamp_utc": "2026-12-23T10:38:27.367+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.76, "error": null, "round": 47}
+{"timestamp_utc": "2026-12-23T10:38:27.371+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.07, "error": null, "round": 47}
+{"timestamp_utc": "2026-12-23T10:38:28.365+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.06, "error": "<urlopen error [Errno 111] Connection refused>", "round": 48}
+{"timestamp_utc": "2026-12-23T10:38:28.367+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.45, "error": null, "round": 48}
+{"timestamp_utc": "2026-12-23T10:38:28.371+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.0, "error": null, "round": 48}
+{"timestamp_utc": "2026-12-23T10:38:29.365+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.07, "error": "<urlopen error [Errno 111] Connection refused>", "round": 49}
+{"timestamp_utc": "2026-12-23T10:38:29.367+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.97, "error": null, "round": 49}
+{"timestamp_utc": "2026-12-23T10:38:29.370+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.66, "error": null, "round": 49}
+{"timestamp_utc": "2026-12-23T10:38:30.366+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.28, "error": "<urlopen error [Errno 111] Connection refused>", "round": 50}
+{"timestamp_utc": "2026-12-23T10:38:30.369+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.63, "error": null, "round": 50}
+{"timestamp_utc": "2026-12-23T10:38:30.372+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.22, "error": null, "round": 50}
+{"timestamp_utc": "2026-12-23T10:38:31.366+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.81, "error": "<urlopen error [Errno 111] Connection refused>", "round": 51}
+{"timestamp_utc": "2026-12-23T10:38:31.368+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.87, "error": null, "round": 51}
+{"timestamp_utc": "2026-12-23T10:38:31.370+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.2, "error": null, "round": 51}
+{"timestamp_utc": "2026-12-23T10:38:32.367+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.33, "error": "<urlopen error [Errno 111] Connection refused>", "round": 52}
+{"timestamp_utc": "2026-12-23T10:38:32.369+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.26, "error": null, "round": 52}
+{"timestamp_utc": "2026-12-23T10:38:32.373+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.84, "error": null, "round": 52}
+{"timestamp_utc": "2026-12-23T10:38:33.366+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.86, "error": "<urlopen error [Errno 111] Connection refused>", "round": 53}
+{"timestamp_utc": "2026-12-23T10:38:33.369+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.29, "error": null, "round": 53}
+{"timestamp_utc": "2026-12-23T10:38:33.371+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.31, "error": null, "round": 53}
+{"timestamp_utc": "2026-12-23T10:38:34.367+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.27, "error": "<urlopen error [Errno 111] Connection refused>", "round": 54}
+{"timestamp_utc": "2026-12-23T10:38:34.370+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.51, "error": null, "round": 54}
+{"timestamp_utc": "2026-12-23T10:38:34.373+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.52, "error": null, "round": 54}
+{"timestamp_utc": "2026-12-23T10:38:35.367+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.95, "error": "<urlopen error [Errno 111] Connection refused>", "round": 55}
+{"timestamp_utc": "2026-12-23T10:38:35.370+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.01, "error": null, "round": 55}
+{"timestamp_utc": "2026-12-23T10:38:35.373+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.95, "error": null, "round": 55}
+{"timestamp_utc": "2026-12-23T10:38:36.368+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.99, "error": "<urlopen error [Errno 111] Connection refused>", "round": 56}
+{"timestamp_utc": "2026-12-23T10:38:36.370+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.05, "error": null, "round": 56}
+{"timestamp_utc": "2026-12-23T10:38:36.372+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.4, "error": null, "round": 56}
+{"timestamp_utc": "2026-12-23T10:38:37.368+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.21, "error": "<urlopen error [Errno 111] Connection refused>", "round": 57}
+{"timestamp_utc": "2026-12-23T10:38:37.371+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.31, "error": null, "round": 57}
+{"timestamp_utc": "2026-12-23T10:38:37.373+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.65, "error": null, "round": 57}
+{"timestamp_utc": "2026-12-23T10:38:38.368+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.88, "error": "<urlopen error [Errno 111] Connection refused>", "round": 58}
+{"timestamp_utc": "2026-12-23T10:38:38.371+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.33, "error": null, "round": 58}
+{"timestamp_utc": "2026-12-23T10:38:38.373+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.3, "error": null, "round": 58}
+{"timestamp_utc": "2026-12-23T10:38:39.368+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.83, "error": "<urlopen error [Errno 111] Connection refused>", "round": 59}
+{"timestamp_utc": "2026-12-23T10:38:39.371+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.14, "error": null, "round": 59}
+{"timestamp_utc": "2026-12-23T10:38:39.374+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.74, "error": null, "round": 59}
+{"timestamp_utc": "2026-12-23T10:38:40.369+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.17, "error": "<urlopen error [Errno 111] Connection refused>", "round": 60}
+{"timestamp_utc": "2026-12-23T10:38:40.371+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.39, "error": null, "round": 60}
+{"timestamp_utc": "2026-12-23T10:38:40.374+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 60}
+{"timestamp_utc": "2026-12-23T10:38:41.369+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.94, "error": "<urlopen error [Errno 111] Connection refused>", "round": 61}
+{"timestamp_utc": "2026-12-23T10:38:41.371+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 61}
+{"timestamp_utc": "2026-12-23T10:38:41.374+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.66, "error": null, "round": 61}
+{"timestamp_utc": "2026-12-23T10:38:42.369+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.07, "error": "<urlopen error [Errno 111] Connection refused>", "round": 62}
+{"timestamp_utc": "2026-12-23T10:38:42.372+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.37, "error": null, "round": 62}
+{"timestamp_utc": "2026-12-23T10:38:42.375+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.61, "error": null, "round": 62}
+{"timestamp_utc": "2026-12-23T10:38:43.370+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.99, "error": "<urlopen error [Errno 111] Connection refused>", "round": 63}
+{"timestamp_utc": "2026-12-23T10:38:43.372+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.35, "error": null, "round": 63}
+{"timestamp_utc": "2026-12-23T10:38:43.376+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.19, "error": null, "round": 63}
+{"timestamp_utc": "2026-12-23T10:38:44.370+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.97, "error": "<urlopen error [Errno 111] Connection refused>", "round": 64}
+{"timestamp_utc": "2026-12-23T10:38:44.373+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.88, "error": null, "round": 64}
+{"timestamp_utc": "2026-12-23T10:38:44.376+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.54, "error": null, "round": 64}
+{"timestamp_utc": "2026-12-23T10:38:45.371+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.12, "error": "<urlopen error [Errno 111] Connection refused>", "round": 65}
+{"timestamp_utc": "2026-12-23T10:38:45.373+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.37, "error": null, "round": 65}
+{"timestamp_utc": "2026-12-23T10:38:45.376+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.74, "error": null, "round": 65}
+{"timestamp_utc": "2026-12-23T10:38:46.371+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.88, "error": "<urlopen error [Errno 111] Connection refused>", "round": 66}
+{"timestamp_utc": "2026-12-23T10:38:46.373+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.11, "error": null, "round": 66}
+{"timestamp_utc": "2026-12-23T10:38:46.375+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.18, "error": null, "round": 66}
+{"timestamp_utc": "2026-12-23T10:38:47.371+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.96, "error": "<urlopen error [Errno 111] Connection refused>", "round": 67}
+{"timestamp_utc": "2026-12-23T10:38:47.374+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 67}
+{"timestamp_utc": "2026-12-23T10:38:47.377+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.36, "error": null, "round": 67}
+{"timestamp_utc": "2026-12-23T10:38:48.371+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.9, "error": "<urlopen error [Errno 111] Connection refused>", "round": 68}
+{"timestamp_utc": "2026-12-23T10:38:48.374+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.34, "error": null, "round": 68}
+{"timestamp_utc": "2026-12-23T10:38:48.378+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 4.7, "error": null, "round": 68}
+{"timestamp_utc": "2026-12-23T10:38:49.372+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.17, "error": "<urlopen error [Errno 111] Connection refused>", "round": 69}
+{"timestamp_utc": "2026-12-23T10:38:49.374+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.24, "error": null, "round": 69}
+{"timestamp_utc": "2026-12-23T10:38:49.377+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.91, "error": null, "round": 69}
+{"timestamp_utc": "2026-12-23T10:38:50.372+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.33, "error": "<urlopen error [Errno 111] Connection refused>", "round": 70}
+{"timestamp_utc": "2026-12-23T10:38:50.375+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.26, "error": null, "round": 70}
+{"timestamp_utc": "2026-12-23T10:38:50.378+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.07, "error": null, "round": 70}
+{"timestamp_utc": "2026-12-23T10:38:51.372+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.03, "error": "<urlopen error [Errno 111] Connection refused>", "round": 71}
+{"timestamp_utc": "2026-12-23T10:38:51.374+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.1, "error": null, "round": 71}
+{"timestamp_utc": "2026-12-23T10:38:51.378+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.97, "error": null, "round": 71}
+{"timestamp_utc": "2026-12-23T10:38:52.373+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.13, "error": "<urlopen error [Errno 111] Connection refused>", "round": 72}
+{"timestamp_utc": "2026-12-23T10:38:52.376+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.0, "error": null, "round": 72}
+{"timestamp_utc": "2026-12-23T10:38:52.379+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.56, "error": null, "round": 72}
+{"timestamp_utc": "2026-12-23T10:38:53.373+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.18, "error": "<urlopen error [Errno 111] Connection refused>", "round": 73}
+{"timestamp_utc": "2026-12-23T10:38:53.376+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.59, "error": null, "round": 73}
+{"timestamp_utc": "2026-12-23T10:38:53.379+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 73}
+{"timestamp_utc": "2026-12-23T10:38:54.373+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.05, "error": "<urlopen error [Errno 111] Connection refused>", "round": 74}
+{"timestamp_utc": "2026-12-23T10:38:54.375+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.94, "error": null, "round": 74}
+{"timestamp_utc": "2026-12-23T10:38:54.378+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.67, "error": null, "round": 74}
+{"timestamp_utc": "2026-12-23T10:38:55.373+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.01, "error": "<urlopen error [Errno 111] Connection refused>", "round": 75}
+{"timestamp_utc": "2026-12-23T10:38:55.376+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.44, "error": null, "round": 75}
+{"timestamp_utc": "2026-12-23T10:38:55.380+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.38, "error": null, "round": 75}
+{"timestamp_utc": "2026-12-23T10:38:56.374+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.95, "error": "<urlopen error [Errno 111] Connection refused>", "round": 76}
+{"timestamp_utc": "2026-12-23T10:38:56.376+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.06, "error": null, "round": 76}
+{"timestamp_utc": "2026-12-23T10:38:56.378+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.37, "error": null, "round": 76}
+{"timestamp_utc": "2026-12-23T10:38:57.374+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.02, "error": "<urlopen error [Errno 111] Connection refused>", "round": 77}
+{"timestamp_utc": "2026-12-23T10:38:57.376+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.98, "error": null, "round": 77}
+{"timestamp_utc": "2026-12-23T10:38:57.379+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.23, "error": null, "round": 77}
+{"timestamp_utc": "2026-12-23T10:38:58.374+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.9, "error": "<urlopen error [Errno 111] Connection refused>", "round": 78}
+{"timestamp_utc": "2026-12-23T10:38:58.377+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.29, "error": null, "round": 78}
+{"timestamp_utc": "2026-12-23T10:38:58.380+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.65, "error": null, "round": 78}
+{"timestamp_utc": "2026-12-23T10:38:59.374+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.89, "error": "<urlopen error [Errno 111] Connection refused>", "round": 79}
+{"timestamp_utc": "2026-12-23T10:38:59.377+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.08, "error": null, "round": 79}
+{"timestamp_utc": "2026-12-23T10:38:59.379+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.49, "error": null, "round": 79}
+{"timestamp_utc": "2026-12-23T10:39:00.375+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.09, "error": "<urlopen error [Errno 111] Connection refused>", "round": 80}
+{"timestamp_utc": "2026-12-23T10:39:00.377+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 80}
+{"timestamp_utc": "2026-12-23T10:39:00.381+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.14, "error": null, "round": 80}
+{"timestamp_utc": "2026-12-23T10:39:01.375+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.94, "error": "<urlopen error [Errno 111] Connection refused>", "round": 81}
+{"timestamp_utc": "2026-12-23T10:39:01.378+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.82, "error": null, "round": 81}
+{"timestamp_utc": "2026-12-23T10:39:01.381+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.25, "error": null, "round": 81}
+{"timestamp_utc": "2026-12-23T10:39:02.376+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.08, "error": "<urlopen error [Errno 111] Connection refused>", "round": 82}
+{"timestamp_utc": "2026-12-23T10:39:02.378+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.15, "error": null, "round": 82}
+{"timestamp_utc": "2026-12-23T10:39:02.381+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.19, "error": null, "round": 82}
+{"timestamp_utc": "2026-12-23T10:39:03.377+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.87, "error": "<urlopen error [Errno 111] Connection refused>", "round": 83}
+{"timestamp_utc": "2026-12-23T10:39:03.379+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.45, "error": null, "round": 83}
+{"timestamp_utc": "2026-12-23T10:39:03.383+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.32, "error": null, "round": 83}
+{"timestamp_utc": "2026-12-23T10:39:04.376+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.88, "error": "<urlopen error [Errno 111] Connection refused>", "round": 84}
+{"timestamp_utc": "2026-12-23T10:39:04.380+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 4.15, "error": null, "round": 84}
+{"timestamp_utc": "2026-12-23T10:39:04.383+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.79, "error": null, "round": 84}
+{"timestamp_utc": "2026-12-23T10:39:05.376+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.06, "error": "<urlopen error [Errno 111] Connection refused>", "round": 85}
+{"timestamp_utc": "2026-12-23T10:39:05.379+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.84, "error": null, "round": 85}
+{"timestamp_utc": "2026-12-23T10:39:05.383+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.76, "error": null, "round": 85}
+{"timestamp_utc": "2026-12-23T10:39:06.377+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.88, "error": "<urlopen error [Errno 111] Connection refused>", "round": 86}
+{"timestamp_utc": "2026-12-23T10:39:06.379+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.3, "error": null, "round": 86}
+{"timestamp_utc": "2026-12-23T10:39:06.382+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.56, "error": null, "round": 86}
+{"timestamp_utc": "2026-12-23T10:39:07.377+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.1, "error": "<urlopen error [Errno 111] Connection refused>", "round": 87}
+{"timestamp_utc": "2026-12-23T10:39:07.379+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.0, "error": null, "round": 87}
+{"timestamp_utc": "2026-12-23T10:39:07.382+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.75, "error": null, "round": 87}
+{"timestamp_utc": "2026-12-23T10:39:08.377+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.91, "error": "<urlopen error [Errno 111] Connection refused>", "round": 88}
+{"timestamp_utc": "2026-12-23T10:39:08.379+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.04, "error": null, "round": 88}
+{"timestamp_utc": "2026-12-23T10:39:08.382+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.59, "error": null, "round": 88}
+{"timestamp_utc": "2026-12-23T10:39:09.378+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.07, "error": "<urlopen error [Errno 111] Connection refused>", "round": 89}
+{"timestamp_utc": "2026-12-23T10:39:09.381+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.27, "error": null, "round": 89}
+{"timestamp_utc": "2026-12-23T10:39:09.384+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.86, "error": null, "round": 89}
+{"timestamp_utc": "2026-12-23T10:39:10.378+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.99, "error": "<urlopen error [Errno 111] Connection refused>", "round": 90}
+{"timestamp_utc": "2026-12-23T10:39:10.381+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.43, "error": null, "round": 90}
+{"timestamp_utc": "2026-12-23T10:39:10.383+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.63, "error": null, "round": 90}
+{"timestamp_utc": "2026-12-23T10:39:11.378+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.04, "error": "<urlopen error [Errno 111] Connection refused>", "round": 91}
+{"timestamp_utc": "2026-12-23T10:39:11.380+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.95, "error": null, "round": 91}
+{"timestamp_utc": "2026-12-23T10:39:11.383+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.86, "error": null, "round": 91}
+{"timestamp_utc": "2026-12-23T10:39:12.378+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.92, "error": "<urlopen error [Errno 111] Connection refused>", "round": 92}
+{"timestamp_utc": "2026-12-23T10:39:12.381+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.69, "error": null, "round": 92}
+{"timestamp_utc": "2026-12-23T10:39:12.384+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.59, "error": null, "round": 92}
+{"timestamp_utc": "2026-12-23T10:39:13.379+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.15, "error": "<urlopen error [Errno 111] Connection refused>", "round": 93}
+{"timestamp_utc": "2026-12-23T10:39:13.382+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.47, "error": null, "round": 93}
+{"timestamp_utc": "2026-12-23T10:39:13.385+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.13, "error": null, "round": 93}
+{"timestamp_utc": "2026-12-23T10:39:14.379+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.17, "error": "<urlopen error [Errno 111] Connection refused>", "round": 94}
+{"timestamp_utc": "2026-12-23T10:39:14.382+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.41, "error": null, "round": 94}
+{"timestamp_utc": "2026-12-23T10:39:14.386+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.83, "error": null, "round": 94}
+{"timestamp_utc": "2026-12-23T10:39:15.379+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.04, "error": "<urlopen error [Errno 111] Connection refused>", "round": 95}
+{"timestamp_utc": "2026-12-23T10:39:15.382+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.46, "error": null, "round": 95}
+{"timestamp_utc": "2026-12-23T10:39:15.385+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.92, "error": null, "round": 95}
+{"timestamp_utc": "2026-12-23T10:39:16.380+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.21, "error": "<urlopen error [Errno 111] Connection refused>", "round": 96}
+{"timestamp_utc": "2026-12-23T10:39:16.382+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.13, "error": null, "round": 96}
+{"timestamp_utc": "2026-12-23T10:39:16.385+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.94, "error": null, "round": 96}
+{"timestamp_utc": "2026-12-23T10:39:17.380+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.11, "error": "<urlopen error [Errno 111] Connection refused>", "round": 97}
+{"timestamp_utc": "2026-12-23T10:39:17.382+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 97}
+{"timestamp_utc": "2026-12-23T10:39:17.385+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.67, "error": null, "round": 97}
+{"timestamp_utc": "2026-12-23T10:39:18.380+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.16, "error": "<urlopen error [Errno 111] Connection refused>", "round": 98}
+{"timestamp_utc": "2026-12-23T10:39:18.383+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.09, "error": null, "round": 98}
+{"timestamp_utc": "2026-12-23T10:39:18.385+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.47, "error": null, "round": 98}
+{"timestamp_utc": "2026-12-23T10:39:19.381+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.0, "error": "<urlopen error [Errno 111] Connection refused>", "round": 99}
+{"timestamp_utc": "2026-12-23T10:39:19.383+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.8, "error": null, "round": 99}
+{"timestamp_utc": "2026-12-23T10:39:19.386+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 99}
+{"timestamp_utc": "2026-12-23T10:39:20.381+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.14, "error": "<urlopen error [Errno 111] Connection refused>", "round": 100}
+{"timestamp_utc": "2026-12-23T10:39:20.383+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.12, "error": null, "round": 100}
+{"timestamp_utc": "2026-12-23T10:39:20.386+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.83, "error": null, "round": 100}
+{"timestamp_utc": "2026-12-23T10:39:21.381+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.15, "error": "<urlopen error [Errno 111] Connection refused>", "round": 101}
+{"timestamp_utc": "2026-12-23T10:39:21.384+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 101}
+{"timestamp_utc": "2026-12-23T10:39:21.386+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.19, "error": null, "round": 101}
+{"timestamp_utc": "2026-12-23T10:39:22.381+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.05, "error": "<urlopen error [Errno 111] Connection refused>", "round": 102}
+{"timestamp_utc": "2026-12-23T10:39:22.384+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.05, "error": null, "round": 102}
+{"timestamp_utc": "2026-12-23T10:39:22.386+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.44, "error": null, "round": 102}
+{"timestamp_utc": "2026-12-23T10:39:23.382+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.2, "error": "<urlopen error [Errno 111] Connection refused>", "round": 103}
+{"timestamp_utc": "2026-12-23T10:39:23.384+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 103}
+{"timestamp_utc": "2026-12-23T10:39:23.387+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.87, "error": null, "round": 103}
+{"timestamp_utc": "2026-12-23T10:39:24.382+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.93, "error": "<urlopen error [Errno 111] Connection refused>", "round": 104}
+{"timestamp_utc": "2026-12-23T10:39:24.384+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.31, "error": null, "round": 104}
+{"timestamp_utc": "2026-12-23T10:39:24.387+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.21, "error": null, "round": 104}
+{"timestamp_utc": "2026-12-23T10:39:25.382+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.92, "error": "<urlopen error [Errno 111] Connection refused>", "round": 105}
+{"timestamp_utc": "2026-12-23T10:39:25.385+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.17, "error": null, "round": 105}
+{"timestamp_utc": "2026-12-23T10:39:25.388+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.97, "error": null, "round": 105}
+{"timestamp_utc": "2026-12-23T10:39:26.383+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.08, "error": "<urlopen error [Errno 111] Connection refused>", "round": 106}
+{"timestamp_utc": "2026-12-23T10:39:26.386+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.78, "error": null, "round": 106}
+{"timestamp_utc": "2026-12-23T10:39:26.389+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.97, "error": null, "round": 106}
+{"timestamp_utc": "2026-12-23T10:39:27.383+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.09, "error": "<urlopen error [Errno 111] Connection refused>", "round": 107}
+{"timestamp_utc": "2026-12-23T10:39:27.386+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.05, "error": null, "round": 107}
+{"timestamp_utc": "2026-12-23T10:39:27.389+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.88, "error": null, "round": 107}
+{"timestamp_utc": "2026-12-23T10:39:28.383+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.9, "error": "<urlopen error [Errno 111] Connection refused>", "round": 108}
+{"timestamp_utc": "2026-12-23T10:39:28.386+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 108}
+{"timestamp_utc": "2026-12-23T10:39:28.389+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.77, "error": null, "round": 108}
+{"timestamp_utc": "2026-12-23T10:39:29.384+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.01, "error": "<urlopen error [Errno 111] Connection refused>", "round": 109}
+{"timestamp_utc": "2026-12-23T10:39:29.386+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.59, "error": null, "round": 109}
+{"timestamp_utc": "2026-12-23T10:39:29.390+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.65, "error": null, "round": 109}
+{"timestamp_utc": "2026-12-23T10:39:30.384+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.97, "error": "<urlopen error [Errno 111] Connection refused>", "round": 110}
+{"timestamp_utc": "2026-12-23T10:39:30.386+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.19, "error": null, "round": 110}
+{"timestamp_utc": "2026-12-23T10:39:30.389+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 110}
+{"timestamp_utc": "2026-12-23T10:39:31.384+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.1, "error": "<urlopen error [Errno 111] Connection refused>", "round": 111}
+{"timestamp_utc": "2026-12-23T10:39:31.387+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.36, "error": null, "round": 111}
+{"timestamp_utc": "2026-12-23T10:39:31.390+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 111}
+{"timestamp_utc": "2026-12-23T10:39:32.384+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.03, "error": "<urlopen error [Errno 111] Connection refused>", "round": 112}
+{"timestamp_utc": "2026-12-23T10:39:32.387+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.87, "error": null, "round": 112}
+{"timestamp_utc": "2026-12-23T10:39:32.390+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.67, "error": null, "round": 112}
+{"timestamp_utc": "2026-12-23T10:39:33.385+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.35, "error": "<urlopen error [Errno 111] Connection refused>", "round": 113}
+{"timestamp_utc": "2026-12-23T10:39:33.388+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 113}
+{"timestamp_utc": "2026-12-23T10:39:33.391+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.16, "error": null, "round": 113}
+{"timestamp_utc": "2026-12-23T10:39:34.385+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.11, "error": "<urlopen error [Errno 111] Connection refused>", "round": 114}
+{"timestamp_utc": "2026-12-23T10:39:34.388+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.31, "error": null, "round": 114}
+{"timestamp_utc": "2026-12-23T10:39:34.391+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.65, "error": null, "round": 114}
+{"timestamp_utc": "2026-12-23T10:39:35.385+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.89, "error": "<urlopen error [Errno 111] Connection refused>", "round": 115}
+{"timestamp_utc": "2026-12-23T10:39:35.388+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.35, "error": null, "round": 115}
+{"timestamp_utc": "2026-12-23T10:39:35.391+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.18, "error": null, "round": 115}
+{"timestamp_utc": "2026-12-23T10:39:36.386+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.23, "error": "<urlopen error [Errno 111] Connection refused>", "round": 116}
+{"timestamp_utc": "2026-12-23T10:39:36.389+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.43, "error": null, "round": 116}
+{"timestamp_utc": "2026-12-23T10:39:36.391+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 116}
+{"timestamp_utc": "2026-12-23T10:39:37.387+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.42, "error": "<urlopen error [Errno 111] Connection refused>", "round": 117}
+{"timestamp_utc": "2026-12-23T10:39:37.390+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.33, "error": null, "round": 117}
+{"timestamp_utc": "2026-12-23T10:39:37.394+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.39, "error": null, "round": 117}
+{"timestamp_utc": "2026-12-23T10:39:38.386+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.95, "error": "<urlopen error [Errno 111] Connection refused>", "round": 118}
+{"timestamp_utc": "2026-12-23T10:39:38.389+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.32, "error": null, "round": 118}
+{"timestamp_utc": "2026-12-23T10:39:38.392+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.73, "error": null, "round": 118}
+{"timestamp_utc": "2026-12-23T10:39:39.387+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.89, "error": "<urlopen error [Errno 111] Connection refused>", "round": 119}
+{"timestamp_utc": "2026-12-23T10:39:39.389+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.13, "error": null, "round": 119}
+{"timestamp_utc": "2026-12-23T10:39:39.391+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.66, "error": null, "round": 119}
+{"timestamp_utc": "2026-12-23T10:39:40.387+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.91, "error": "<urlopen error [Errno 111] Connection refused>", "round": 120}
+{"timestamp_utc": "2026-12-23T10:39:40.389+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.13, "error": null, "round": 120}
+{"timestamp_utc": "2026-12-23T10:39:40.392+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.77, "error": null, "round": 120}
+{"timestamp_utc": "2026-12-23T10:39:41.387+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.02, "error": "<urlopen error [Errno 111] Connection refused>", "round": 121}
+{"timestamp_utc": "2026-12-23T10:39:41.390+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.21, "error": null, "round": 121}
+{"timestamp_utc": "2026-12-23T10:39:41.393+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.04, "error": null, "round": 121}
+{"timestamp_utc": "2026-12-23T10:39:42.388+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.19, "error": "<urlopen error [Errno 111] Connection refused>", "round": 122}
+{"timestamp_utc": "2026-12-23T10:39:42.390+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.16, "error": null, "round": 122}
+{"timestamp_utc": "2026-12-23T10:39:42.393+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.59, "error": null, "round": 122}
+{"timestamp_utc": "2026-12-23T10:39:43.388+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.15, "error": "<urlopen error [Errno 111] Connection refused>", "round": 123}
+{"timestamp_utc": "2026-12-23T10:39:43.390+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.33, "error": null, "round": 123}
+{"timestamp_utc": "2026-12-23T10:39:43.393+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.82, "error": null, "round": 123}
+{"timestamp_utc": "2026-12-23T10:39:44.388+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.92, "error": "<urlopen error [Errno 111] Connection refused>", "round": 124}
+{"timestamp_utc": "2026-12-23T10:39:44.390+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.19, "error": null, "round": 124}
+{"timestamp_utc": "2026-12-23T10:39:44.393+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.61, "error": null, "round": 124}
+{"timestamp_utc": "2026-12-23T10:39:45.388+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.93, "error": "<urlopen error [Errno 111] Connection refused>", "round": 125}
+{"timestamp_utc": "2026-12-23T10:39:45.390+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.98, "error": null, "round": 125}
+{"timestamp_utc": "2026-12-23T10:39:45.394+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.45, "error": null, "round": 125}
+{"timestamp_utc": "2026-12-23T10:39:46.389+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.96, "error": "<urlopen error [Errno 111] Connection refused>", "round": 126}
+{"timestamp_utc": "2026-12-23T10:39:46.391+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.88, "error": null, "round": 126}
+{"timestamp_utc": "2026-12-23T10:39:46.393+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.33, "error": null, "round": 126}
+{"timestamp_utc": "2026-12-23T10:39:47.389+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.94, "error": "<urlopen error [Errno 111] Connection refused>", "round": 127}
+{"timestamp_utc": "2026-12-23T10:39:47.391+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.22, "error": null, "round": 127}
+{"timestamp_utc": "2026-12-23T10:39:47.394+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.7, "error": null, "round": 127}
+{"timestamp_utc": "2026-12-23T10:39:48.389+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.89, "error": "<urlopen error [Errno 111] Connection refused>", "round": 128}
+{"timestamp_utc": "2026-12-23T10:39:48.392+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 128}
+{"timestamp_utc": "2026-12-23T10:39:48.394+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.62, "error": null, "round": 128}
+{"timestamp_utc": "2026-12-23T10:39:49.390+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.0, "error": "<urlopen error [Errno 111] Connection refused>", "round": 129}
+{"timestamp_utc": "2026-12-23T10:39:49.393+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.93, "error": null, "round": 129}
+{"timestamp_utc": "2026-12-23T10:39:49.395+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.42, "error": null, "round": 129}
+{"timestamp_utc": "2026-12-23T10:39:50.390+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.05, "error": "<urlopen error [Errno 111] Connection refused>", "round": 130}
+{"timestamp_utc": "2026-12-23T10:39:50.392+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.9, "error": null, "round": 130}
+{"timestamp_utc": "2026-12-23T10:39:50.395+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.65, "error": null, "round": 130}
+{"timestamp_utc": "2026-12-23T10:39:51.390+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.19, "error": "<urlopen error [Errno 111] Connection refused>", "round": 131}
+{"timestamp_utc": "2026-12-23T10:39:51.393+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.3, "error": null, "round": 131}
+{"timestamp_utc": "2026-12-23T10:39:51.396+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.84, "error": null, "round": 131}
+{"timestamp_utc": "2026-12-23T10:39:52.390+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.97, "error": "<urlopen error [Errno 111] Connection refused>", "round": 132}
+{"timestamp_utc": "2026-12-23T10:39:52.393+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.4, "error": null, "round": 132}
+{"timestamp_utc": "2026-12-23T10:39:52.395+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.06, "error": null, "round": 132}
+{"timestamp_utc": "2026-12-23T10:39:53.391+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.93, "error": "<urlopen error [Errno 111] Connection refused>", "round": 133}
+{"timestamp_utc": "2026-12-23T10:39:53.393+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.31, "error": null, "round": 133}
+{"timestamp_utc": "2026-12-23T10:39:53.396+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.28, "error": null, "round": 133}
+{"timestamp_utc": "2026-12-23T10:39:54.391+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.86, "error": "<urlopen error [Errno 111] Connection refused>", "round": 134}
+{"timestamp_utc": "2026-12-23T10:39:54.393+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.06, "error": null, "round": 134}
+{"timestamp_utc": "2026-12-23T10:39:54.397+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.4, "error": null, "round": 134}
+{"timestamp_utc": "2026-12-23T10:39:55.391+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.93, "error": "<urlopen error [Errno 111] Connection refused>", "round": 135}
+{"timestamp_utc": "2026-12-23T10:39:55.394+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.8, "error": null, "round": 135}
+{"timestamp_utc": "2026-12-23T10:39:55.397+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.81, "error": null, "round": 135}
+{"timestamp_utc": "2026-12-23T10:39:56.392+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.39, "error": "<urlopen error [Errno 111] Connection refused>", "round": 136}
+{"timestamp_utc": "2026-12-23T10:39:56.394+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.13, "error": null, "round": 136}
+{"timestamp_utc": "2026-12-23T10:39:56.397+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.69, "error": null, "round": 136}
+{"timestamp_utc": "2026-12-23T10:39:57.392+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.96, "error": "<urlopen error [Errno 111] Connection refused>", "round": 137}
+{"timestamp_utc": "2026-12-23T10:39:57.394+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.28, "error": null, "round": 137}
+{"timestamp_utc": "2026-12-23T10:39:57.397+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.62, "error": null, "round": 137}
+{"timestamp_utc": "2026-12-23T10:39:58.392+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.97, "error": "<urlopen error [Errno 111] Connection refused>", "round": 138}
+{"timestamp_utc": "2026-12-23T10:39:58.394+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.15, "error": null, "round": 138}
+{"timestamp_utc": "2026-12-23T10:39:58.397+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.55, "error": null, "round": 138}
+{"timestamp_utc": "2026-12-23T10:39:59.392+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.95, "error": "<urlopen error [Errno 111] Connection refused>", "round": 139}
+{"timestamp_utc": "2026-12-23T10:39:59.394+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.97, "error": null, "round": 139}
+{"timestamp_utc": "2026-12-23T10:39:59.397+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.51, "error": null, "round": 139}
+{"timestamp_utc": "2026-12-23T10:40:00.393+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.17, "error": "<urlopen error [Errno 111] Connection refused>", "round": 140}
+{"timestamp_utc": "2026-12-23T10:40:00.395+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 140}
+{"timestamp_utc": "2026-12-23T10:40:00.398+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.75, "error": null, "round": 140}
+{"timestamp_utc": "2026-12-23T10:40:01.393+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.97, "error": "<urlopen error [Errno 111] Connection refused>", "round": 141}
+{"timestamp_utc": "2026-12-23T10:40:01.395+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.14, "error": null, "round": 141}
+{"timestamp_utc": "2026-12-23T10:40:01.398+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 141}
+{"timestamp_utc": "2026-12-23T10:40:02.393+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.05, "error": "<urlopen error [Errno 111] Connection refused>", "round": 142}
+{"timestamp_utc": "2026-12-23T10:40:02.396+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.8, "error": null, "round": 142}
+{"timestamp_utc": "2026-12-23T10:40:02.399+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 142}
+{"timestamp_utc": "2026-12-23T10:40:03.393+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.85, "error": "<urlopen error [Errno 111] Connection refused>", "round": 143}
+{"timestamp_utc": "2026-12-23T10:40:03.396+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 143}
+{"timestamp_utc": "2026-12-23T10:40:03.399+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.73, "error": null, "round": 143}
+{"timestamp_utc": "2026-12-23T10:40:04.394+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.34, "error": "<urlopen error [Errno 111] Connection refused>", "round": 144}
+{"timestamp_utc": "2026-12-23T10:40:04.397+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.76, "error": null, "round": 144}
+{"timestamp_utc": "2026-12-23T10:40:04.401+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.53, "error": null, "round": 144}
+{"timestamp_utc": "2026-12-23T10:40:05.394+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.01, "error": "<urlopen error [Errno 111] Connection refused>", "round": 145}
+{"timestamp_utc": "2026-12-23T10:40:05.396+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.89, "error": null, "round": 145}
+{"timestamp_utc": "2026-12-23T10:40:05.400+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.03, "error": null, "round": 145}
+{"timestamp_utc": "2026-12-23T10:40:06.395+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.14, "error": "<urlopen error [Errno 111] Connection refused>", "round": 146}
+{"timestamp_utc": "2026-12-23T10:40:06.398+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.61, "error": null, "round": 146}
+{"timestamp_utc": "2026-12-23T10:40:06.401+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.24, "error": null, "round": 146}
+{"timestamp_utc": "2026-12-23T10:40:07.395+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.14, "error": "<urlopen error [Errno 111] Connection refused>", "round": 147}
+{"timestamp_utc": "2026-12-23T10:40:07.399+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 3.33, "error": null, "round": 147}
+{"timestamp_utc": "2026-12-23T10:40:07.402+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.0, "error": null, "round": 147}
+{"timestamp_utc": "2026-12-23T10:40:08.395+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.98, "error": "<urlopen error [Errno 111] Connection refused>", "round": 148}
+{"timestamp_utc": "2026-12-23T10:40:08.397+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.12, "error": null, "round": 148}
+{"timestamp_utc": "2026-12-23T10:40:08.401+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.08, "error": null, "round": 148}
+{"timestamp_utc": "2026-12-23T10:40:09.396+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.13, "error": "<urlopen error [Errno 111] Connection refused>", "round": 149}
+{"timestamp_utc": "2026-12-23T10:40:09.398+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.45, "error": null, "round": 149}
+{"timestamp_utc": "2026-12-23T10:40:09.402+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.08, "error": null, "round": 149}
+{"timestamp_utc": "2026-12-23T10:40:10.396+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.05, "error": "<urlopen error [Errno 111] Connection refused>", "round": 150}
+{"timestamp_utc": "2026-12-23T10:40:10.398+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.48, "error": null, "round": 150}
+{"timestamp_utc": "2026-12-23T10:40:10.402+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.2, "error": null, "round": 150}
+{"timestamp_utc": "2026-12-23T10:40:11.397+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.41, "error": "<urlopen error [Errno 111] Connection refused>", "round": 151}
+{"timestamp_utc": "2026-12-23T10:40:11.399+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.75, "error": null, "round": 151}
+{"timestamp_utc": "2026-12-23T10:40:11.403+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.52, "error": null, "round": 151}
+{"timestamp_utc": "2026-12-23T10:40:12.397+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.24, "error": "<urlopen error [Errno 111] Connection refused>", "round": 152}
+{"timestamp_utc": "2026-12-23T10:40:12.399+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 152}
+{"timestamp_utc": "2026-12-23T10:40:12.402+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.59, "error": null, "round": 152}
+{"timestamp_utc": "2026-12-23T10:40:13.397+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.13, "error": "<urlopen error [Errno 111] Connection refused>", "round": 153}
+{"timestamp_utc": "2026-12-23T10:40:13.399+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.87, "error": null, "round": 153}
+{"timestamp_utc": "2026-12-23T10:40:13.402+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.65, "error": null, "round": 153}
+{"timestamp_utc": "2026-12-23T10:40:14.398+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.61, "error": "<urlopen error [Errno 111] Connection refused>", "round": 154}
+{"timestamp_utc": "2026-12-23T10:40:14.400+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.05, "error": null, "round": 154}
+{"timestamp_utc": "2026-12-23T10:40:14.403+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.74, "error": null, "round": 154}
+{"timestamp_utc": "2026-12-23T10:40:15.398+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.13, "error": "<urlopen error [Errno 111] Connection refused>", "round": 155}
+{"timestamp_utc": "2026-12-23T10:40:15.400+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.36, "error": null, "round": 155}
+{"timestamp_utc": "2026-12-23T10:40:15.403+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.42, "error": null, "round": 155}
+{"timestamp_utc": "2026-12-23T10:40:16.398+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 0.9, "error": "<urlopen error [Errno 111] Connection refused>", "round": 156}
+{"timestamp_utc": "2026-12-23T10:40:16.400+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.44, "error": null, "round": 156}
+{"timestamp_utc": "2026-12-23T10:40:16.404+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 4.01, "error": null, "round": 156}
+{"timestamp_utc": "2026-12-23T10:40:17.398+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.19, "error": "<urlopen error [Errno 111] Connection refused>", "round": 157}
+{"timestamp_utc": "2026-12-23T10:40:17.401+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.82, "error": null, "round": 157}
+{"timestamp_utc": "2026-12-23T10:40:17.405+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.3, "error": null, "round": 157}
+{"timestamp_utc": "2026-12-23T10:40:18.398+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.0, "error": "<urlopen error [Errno 111] Connection refused>", "round": 158}
+{"timestamp_utc": "2026-12-23T10:40:18.401+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.69, "error": null, "round": 158}
+{"timestamp_utc": "2026-12-23T10:40:18.404+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.96, "error": null, "round": 158}
+{"timestamp_utc": "2026-12-23T10:40:19.399+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.22, "error": "<urlopen error [Errno 111] Connection refused>", "round": 159}
+{"timestamp_utc": "2026-12-23T10:40:19.401+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.01, "error": null, "round": 159}
+{"timestamp_utc": "2026-12-23T10:40:19.404+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.23, "error": null, "round": 159}
+{"timestamp_utc": "2026-12-23T10:40:20.399+00:00", "instance": "ch1r1", "http_status": null, "ok": false, "latency_ms": 1.0, "error": "<urlopen error [Errno 111] Connection refused>", "round": 160}
+{"timestamp_utc": "2026-12-23T10:40:20.401+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.54, "error": null, "round": 160}
+{"timestamp_utc": "2026-12-23T10:40:20.404+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.49, "error": null, "round": 160}
+{"timestamp_utc": "2026-12-23T10:40:21.407+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 8.83, "error": null, "round": 161}
+{"timestamp_utc": "2026-12-23T10:40:21.413+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 5.6, "error": null, "round": 161}
+{"timestamp_utc": "2026-12-23T10:40:21.419+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 5.42, "error": null, "round": 161}
+{"timestamp_utc": "2026-12-23T10:40:22.401+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.37, "error": null, "round": 162}
+{"timestamp_utc": "2026-12-23T10:40:22.403+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.85, "error": null, "round": 162}
+{"timestamp_utc": "2026-12-23T10:40:22.405+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.48, "error": null, "round": 162}
+{"timestamp_utc": "2026-12-23T10:40:23.401+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.86, "error": null, "round": 163}
+{"timestamp_utc": "2026-12-23T10:40:23.404+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.17, "error": null, "round": 163}
+{"timestamp_utc": "2026-12-23T10:40:23.407+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.01, "error": null, "round": 163}
+{"timestamp_utc": "2026-12-23T10:40:24.402+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.8, "error": null, "round": 164}
+{"timestamp_utc": "2026-12-23T10:40:24.405+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.49, "error": null, "round": 164}
+{"timestamp_utc": "2026-12-23T10:40:24.408+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.0, "error": null, "round": 164}
+{"timestamp_utc": "2026-12-23T10:40:25.402+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.77, "error": null, "round": 165}
+{"timestamp_utc": "2026-12-23T10:40:25.404+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.65, "error": null, "round": 165}
+{"timestamp_utc": "2026-12-23T10:40:25.407+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 165}
+{"timestamp_utc": "2026-12-23T10:40:26.402+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.55, "error": null, "round": 166}
+{"timestamp_utc": "2026-12-23T10:40:26.404+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.21, "error": null, "round": 166}
+{"timestamp_utc": "2026-12-23T10:40:26.407+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.58, "error": null, "round": 166}
+{"timestamp_utc": "2026-12-23T10:40:27.402+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.55, "error": null, "round": 167}
+{"timestamp_utc": "2026-12-23T10:40:27.405+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.99, "error": null, "round": 167}
+{"timestamp_utc": "2026-12-23T10:40:27.408+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.34, "error": null, "round": 167}
+{"timestamp_utc": "2026-12-23T10:40:28.402+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.25, "error": null, "round": 168}
+{"timestamp_utc": "2026-12-23T10:40:28.404+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.78, "error": null, "round": 168}
+{"timestamp_utc": "2026-12-23T10:40:28.407+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.58, "error": null, "round": 168}
+{"timestamp_utc": "2026-12-23T10:40:29.403+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.06, "error": null, "round": 169}
+{"timestamp_utc": "2026-12-23T10:40:29.406+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.86, "error": null, "round": 169}
+{"timestamp_utc": "2026-12-23T10:40:29.408+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.17, "error": null, "round": 169}
+{"timestamp_utc": "2026-12-23T10:40:30.403+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 170}
+{"timestamp_utc": "2026-12-23T10:40:30.405+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.03, "error": null, "round": 170}
+{"timestamp_utc": "2026-12-23T10:40:30.408+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.56, "error": null, "round": 170}
+{"timestamp_utc": "2026-12-23T10:40:31.403+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.32, "error": null, "round": 171}
+{"timestamp_utc": "2026-12-23T10:40:31.405+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.85, "error": null, "round": 171}
+{"timestamp_utc": "2026-12-23T10:40:31.408+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 171}
+{"timestamp_utc": "2026-12-23T10:40:32.403+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.43, "error": null, "round": 172}
+{"timestamp_utc": "2026-12-23T10:40:32.406+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.86, "error": null, "round": 172}
+{"timestamp_utc": "2026-12-23T10:40:32.409+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.8, "error": null, "round": 172}
+{"timestamp_utc": "2026-12-23T10:40:33.404+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.97, "error": null, "round": 173}
+{"timestamp_utc": "2026-12-23T10:40:33.406+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.69, "error": null, "round": 173}
+{"timestamp_utc": "2026-12-23T10:40:33.409+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.01, "error": null, "round": 173}
+{"timestamp_utc": "2026-12-23T10:40:34.404+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.42, "error": null, "round": 174}
+{"timestamp_utc": "2026-12-23T10:40:34.406+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.69, "error": null, "round": 174}
+{"timestamp_utc": "2026-12-23T10:40:34.409+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 174}
+{"timestamp_utc": "2026-12-23T10:40:35.404+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.3, "error": null, "round": 175}
+{"timestamp_utc": "2026-12-23T10:40:35.406+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.82, "error": null, "round": 175}
+{"timestamp_utc": "2026-12-23T10:40:35.409+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.62, "error": null, "round": 175}
+{"timestamp_utc": "2026-12-23T10:40:36.405+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.27, "error": null, "round": 176}
+{"timestamp_utc": "2026-12-23T10:40:36.407+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.81, "error": null, "round": 176}
+{"timestamp_utc": "2026-12-23T10:40:36.409+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.68, "error": null, "round": 176}
+{"timestamp_utc": "2026-12-23T10:40:37.406+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.37, "error": null, "round": 177}
+{"timestamp_utc": "2026-12-23T10:40:37.409+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.52, "error": null, "round": 177}
+{"timestamp_utc": "2026-12-23T10:40:37.412+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.13, "error": null, "round": 177}
+{"timestamp_utc": "2026-12-23T10:40:38.406+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.9, "error": null, "round": 178}
+{"timestamp_utc": "2026-12-23T10:40:38.408+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.98, "error": null, "round": 178}
+{"timestamp_utc": "2026-12-23T10:40:38.411+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.96, "error": null, "round": 178}
+{"timestamp_utc": "2026-12-23T10:40:39.406+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 179}
+{"timestamp_utc": "2026-12-23T10:40:39.408+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.48, "error": null, "round": 179}
+{"timestamp_utc": "2026-12-23T10:40:39.411+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.99, "error": null, "round": 179}
+{"timestamp_utc": "2026-12-23T10:40:40.406+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.82, "error": null, "round": 180}
+{"timestamp_utc": "2026-12-23T10:40:40.409+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.94, "error": null, "round": 180}
+{"timestamp_utc": "2026-12-23T10:40:40.411+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.2, "error": null, "round": 180}
+{"timestamp_utc": "2026-12-23T10:40:41.407+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.99, "error": null, "round": 181}
+{"timestamp_utc": "2026-12-23T10:40:41.409+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.91, "error": null, "round": 181}
+{"timestamp_utc": "2026-12-23T10:40:41.412+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.0, "error": null, "round": 181}
+{"timestamp_utc": "2026-12-23T10:40:42.406+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.17, "error": null, "round": 182}
+{"timestamp_utc": "2026-12-23T10:40:42.408+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.68, "error": null, "round": 182}
+{"timestamp_utc": "2026-12-23T10:40:42.411+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.3, "error": null, "round": 182}
+{"timestamp_utc": "2026-12-23T10:40:43.407+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.91, "error": null, "round": 183}
+{"timestamp_utc": "2026-12-23T10:40:43.410+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.88, "error": null, "round": 183}
+{"timestamp_utc": "2026-12-23T10:40:43.413+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.47, "error": null, "round": 183}
+{"timestamp_utc": "2026-12-23T10:40:44.407+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.69, "error": null, "round": 184}
+{"timestamp_utc": "2026-12-23T10:40:44.410+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.8, "error": null, "round": 184}
+{"timestamp_utc": "2026-12-23T10:40:44.413+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.05, "error": null, "round": 184}
+{"timestamp_utc": "2026-12-23T10:40:45.408+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.96, "error": null, "round": 185}
+{"timestamp_utc": "2026-12-23T10:40:45.410+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.57, "error": null, "round": 185}
+{"timestamp_utc": "2026-12-23T10:40:45.413+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.29, "error": null, "round": 185}
+{"timestamp_utc": "2026-12-23T10:40:46.410+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 4.24, "error": null, "round": 186}
+{"timestamp_utc": "2026-12-23T10:40:46.413+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.8, "error": null, "round": 186}
+{"timestamp_utc": "2026-12-23T10:40:46.417+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.65, "error": null, "round": 186}
+{"timestamp_utc": "2026-12-23T10:40:47.409+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.22, "error": null, "round": 187}
+{"timestamp_utc": "2026-12-23T10:40:47.411+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.92, "error": null, "round": 187}
+{"timestamp_utc": "2026-12-23T10:40:47.415+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.36, "error": null, "round": 187}
+{"timestamp_utc": "2026-12-23T10:40:48.409+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.86, "error": null, "round": 188}
+{"timestamp_utc": "2026-12-23T10:40:48.411+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.11, "error": null, "round": 188}
+{"timestamp_utc": "2026-12-23T10:40:48.414+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.82, "error": null, "round": 188}
+{"timestamp_utc": "2026-12-23T10:40:49.410+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.13, "error": null, "round": 189}
+{"timestamp_utc": "2026-12-23T10:40:49.412+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.58, "error": null, "round": 189}
+{"timestamp_utc": "2026-12-23T10:40:49.416+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.2, "error": null, "round": 189}
+{"timestamp_utc": "2026-12-23T10:40:50.409+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.79, "error": null, "round": 190}
+{"timestamp_utc": "2026-12-23T10:40:50.412+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.44, "error": null, "round": 190}
+{"timestamp_utc": "2026-12-23T10:40:50.416+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.19, "error": null, "round": 190}
+{"timestamp_utc": "2026-12-23T10:40:51.410+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.11, "error": null, "round": 191}
+{"timestamp_utc": "2026-12-23T10:40:51.412+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.08, "error": null, "round": 191}
+{"timestamp_utc": "2026-12-23T10:40:51.416+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.19, "error": null, "round": 191}
+{"timestamp_utc": "2026-12-23T10:40:52.410+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.54, "error": null, "round": 192}
+{"timestamp_utc": "2026-12-23T10:40:52.412+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.37, "error": null, "round": 192}
+{"timestamp_utc": "2026-12-23T10:40:52.415+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.62, "error": null, "round": 192}
+{"timestamp_utc": "2026-12-23T10:40:53.410+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.87, "error": null, "round": 193}
+{"timestamp_utc": "2026-12-23T10:40:53.414+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.94, "error": null, "round": 193}
+{"timestamp_utc": "2026-12-23T10:40:53.417+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.24, "error": null, "round": 193}
+{"timestamp_utc": "2026-12-23T10:40:54.410+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.4, "error": null, "round": 194}
+{"timestamp_utc": "2026-12-23T10:40:54.413+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.16, "error": null, "round": 194}
+{"timestamp_utc": "2026-12-23T10:40:54.415+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.67, "error": null, "round": 194}
+{"timestamp_utc": "2026-12-23T10:40:55.411+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.6, "error": null, "round": 195}
+{"timestamp_utc": "2026-12-23T10:40:55.413+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.01, "error": null, "round": 195}
+{"timestamp_utc": "2026-12-23T10:40:55.416+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.62, "error": null, "round": 195}
+{"timestamp_utc": "2026-12-23T10:40:56.411+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.21, "error": null, "round": 196}
+{"timestamp_utc": "2026-12-23T10:40:56.413+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.23, "error": null, "round": 196}
+{"timestamp_utc": "2026-12-23T10:40:56.417+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.34, "error": null, "round": 196}
+{"timestamp_utc": "2026-12-23T10:40:57.412+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.23, "error": null, "round": 197}
+{"timestamp_utc": "2026-12-23T10:40:57.414+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.83, "error": null, "round": 197}
+{"timestamp_utc": "2026-12-23T10:40:57.417+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.21, "error": null, "round": 197}
+{"timestamp_utc": "2026-12-23T10:40:58.412+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.78, "error": null, "round": 198}
+{"timestamp_utc": "2026-12-23T10:40:58.415+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.38, "error": null, "round": 198}
+{"timestamp_utc": "2026-12-23T10:40:58.418+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.15, "error": null, "round": 198}
+{"timestamp_utc": "2026-12-23T10:40:59.412+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.41, "error": null, "round": 199}
+{"timestamp_utc": "2026-12-23T10:40:59.414+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.97, "error": null, "round": 199}
+{"timestamp_utc": "2026-12-23T10:40:59.417+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.49, "error": null, "round": 199}
+{"timestamp_utc": "2026-12-23T10:41:00.413+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.79, "error": null, "round": 200}
+{"timestamp_utc": "2026-12-23T10:41:00.414+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.54, "error": null, "round": 200}
+{"timestamp_utc": "2026-12-23T10:41:00.417+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.55, "error": null, "round": 200}
+{"timestamp_utc": "2026-12-23T10:41:01.413+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.06, "error": null, "round": 201}
+{"timestamp_utc": "2026-12-23T10:41:01.415+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.16, "error": null, "round": 201}
+{"timestamp_utc": "2026-12-23T10:41:01.419+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.0, "error": null, "round": 201}
+{"timestamp_utc": "2026-12-23T10:41:02.413+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.54, "error": null, "round": 202}
+{"timestamp_utc": "2026-12-23T10:41:02.416+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.51, "error": null, "round": 202}
+{"timestamp_utc": "2026-12-23T10:41:02.419+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.92, "error": null, "round": 202}
+{"timestamp_utc": "2026-12-23T10:41:03.413+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.61, "error": null, "round": 203}
+{"timestamp_utc": "2026-12-23T10:41:03.415+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.86, "error": null, "round": 203}
+{"timestamp_utc": "2026-12-23T10:41:03.418+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.71, "error": null, "round": 203}
+{"timestamp_utc": "2026-12-23T10:41:04.414+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.94, "error": null, "round": 204}
+{"timestamp_utc": "2026-12-23T10:41:04.416+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.94, "error": null, "round": 204}
+{"timestamp_utc": "2026-12-23T10:41:04.420+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.37, "error": null, "round": 204}
+{"timestamp_utc": "2026-12-23T10:41:05.415+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 3.73, "error": null, "round": 205}
+{"timestamp_utc": "2026-12-23T10:41:05.417+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.94, "error": null, "round": 205}
+{"timestamp_utc": "2026-12-23T10:41:05.420+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.32, "error": null, "round": 205}
+{"timestamp_utc": "2026-12-23T10:41:06.414+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.9, "error": null, "round": 206}
+{"timestamp_utc": "2026-12-23T10:41:06.417+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.04, "error": null, "round": 206}
+{"timestamp_utc": "2026-12-23T10:41:06.420+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.02, "error": null, "round": 206}
+{"timestamp_utc": "2026-12-23T10:41:07.414+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.53, "error": null, "round": 207}
+{"timestamp_utc": "2026-12-23T10:41:07.417+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 2.28, "error": null, "round": 207}
+{"timestamp_utc": "2026-12-23T10:41:07.420+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.85, "error": null, "round": 207}
+{"timestamp_utc": "2026-12-23T10:41:08.415+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.75, "error": null, "round": 208}
+{"timestamp_utc": "2026-12-23T10:41:08.417+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.98, "error": null, "round": 208}
+{"timestamp_utc": "2026-12-23T10:41:08.421+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 3.29, "error": null, "round": 208}
+{"timestamp_utc": "2026-12-23T10:41:09.415+00:00", "instance": "ch1r1", "http_status": 200, "ok": true, "latency_ms": 2.11, "error": null, "round": 209}
+{"timestamp_utc": "2026-12-23T10:41:09.417+00:00", "instance": "ch3r2", "http_status": 200, "ok": true, "latency_ms": 1.82, "error": null, "round": 209}
+{"timestamp_utc": "2026-12-23T10:41:09.419+00:00", "instance": "ch1r2", "http_status": 200, "ok": true, "latency_ms": 2.55, "error": null, "round": 209}
