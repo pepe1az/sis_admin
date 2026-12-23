@@ -1,0 +1,18 @@
+{
+  "mode": "execute",
+  "target": {
+    "host": "g2-dc1",
+    "instance": "ch1r1",
+    "service": "clickhouse-server@ch1r1.service",
+    "port": 9000,
+    "mount": "/data/ch1r1",
+    "replica_tables": 1,
+    "readonly_tables": 0,
+    "replication_queue": 0
+  },
+  "experiment_id": "g2-rollback-1798022292309276015",
+  "recovery_timer": "g2-rollback-1798022292309276015.timer",
+  "rollback_after_seconds": 120,
+  "stop_requested": true,
+  "notice": "Stop requested; timer will issue start. Verify journal and actual SQL readiness."
+}
