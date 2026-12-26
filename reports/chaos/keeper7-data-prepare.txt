@@ -1,0 +1,2 @@
+=== CREATE TABLE ON DC1 ===
+=== CREATE TABLE ON DC2 ===

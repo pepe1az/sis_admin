@@ -1,0 +1,10 @@
+2026-12-26T10:42:27Z Checking hypervisor
+2026-12-26T10:42:28Z Checking DC1
+active
+2026-12-26T10:42:30Z Checking DC2
+active
+2026-12-26T10:42:31Z Checking DC3
+active
+2026-12-26T10:42:35Z PREFLIGHT OK
+2026-12-26T10:42:35Z DRY RUN: no services stopped
+2026-12-26T10:42:35Z Targets: DC2 DC3

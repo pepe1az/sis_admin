@@ -1,0 +1,65 @@
+========== DC1 ==========
+zk_version	v26.8.47.5-lts-0fc40a59a74ae2c2d9c12b721627df32e2f683ac
+zk_avg_latency	3
+zk_max_latency	23485
+zk_min_latency	0
+zk_packets_received	1056762
+zk_packets_sent	1056837
+zk_num_alive_connections	2
+zk_outstanding_requests	0
+zk_server_state	leader
+zk_znode_count	421
+zk_watch_count	8
+zk_ephemerals_count	14
+zk_approximate_data_size	101040
+zk_key_arena_size	0
+zk_latest_snapshot_size	4646
+zk_open_file_descriptor_count	79
+zk_max_file_descriptor_count	1048576
+zk_leader_uptime	464341
+zk_sum_leader_unavailable_time	167844
+zk_cnt_leader_unavailable_time	1
+zk_sum_election_time	167530
+zk_cnt_election_time	1
+zk_learners	2
+zk_followers	2
+zk_synced_followers	2
+zk_synced_non_voting_followers	0
+
+========== DC2 ==========
+zk_version	v26.8.47.5-lts-0fc40a59a74ae2c2d9c12b721627df32e2f683ac
+zk_avg_latency	8
+zk_max_latency	541
+zk_min_latency	0
+zk_packets_received	771
+zk_packets_sent	810
+zk_num_alive_connections	3
+zk_outstanding_requests	0
+zk_server_state	follower
+zk_znode_count	421
+zk_watch_count	11
+zk_ephemerals_count	14
+zk_approximate_data_size	101040
+zk_key_arena_size	0
+zk_latest_snapshot_size	7867
+zk_open_file_descriptor_count	78
+zk_max_file_descriptor_count	1048576
+
+========== DC3 ==========
+zk_version	v26.8.47.5-lts-0fc40a59a74ae2c2d9c12b721627df32e2f683ac
+zk_avg_latency	3
+zk_max_latency	22
+zk_min_latency	0
+zk_packets_received	99
+zk_packets_sent	99
+zk_num_alive_connections	1
+zk_outstanding_requests	0
+zk_server_state	follower
+zk_znode_count	421
+zk_watch_count	3
+zk_ephemerals_count	14
+zk_approximate_data_size	101040
+zk_key_arena_size	0
+zk_latest_snapshot_size	7861
+zk_open_file_descriptor_count	72
+zk_max_file_descriptor_count	1048576

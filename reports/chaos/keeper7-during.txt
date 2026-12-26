@@ -1,0 +1,12 @@
+========== DC1 ==========
+Sat Dec 26 10:57:07 UTC 2026
+active
+This instance is not currently serving requests
+========== DC2 ==========
+Sat Dec 26 10:57:09 UTC 2026
+inactive
+KEEPER UNAVAILABLE: [Errno 111] Connection refused
+========== DC3 ==========
+Sat Dec 26 10:57:10 UTC 2026
+inactive
+KEEPER UNAVAILABLE: [Errno 111] Connection refused
