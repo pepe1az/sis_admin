@@ -1,0 +1,29 @@
+=== CHECK DC3 KEEPER ===
+active
+=== VM FAILURE ===
+TARGET VERIFIED: ['g2-dc2']
+2026-12-26T13:16:18+0300 BEGIN g2-rollback-1798280178311563030 dc --dc dc2 --seconds 120
+2026-12-26T13:16:18+0300 APPLY virsh destroy g2-dc2
+2026-12-26T13:16:19+0300 ARMED automatic rollback in 120s; unit=g2-rollback-1798280178311563030.timer
+Sat Dec 26 10:16:19 AM UTC 2026
+shut off
+
+=== SQL ON SURVIVING REPLICA ===
+2026-12-26 10:16:30
+1000	1000	499500	4995000
+2000	2000	1999000	19990000
+0	2	2	0
+2026-12-26 10:16:30
+SQL EXIT STATUS: 0
+=== VM STATE AFTER SQL ===
+Sat Dec 26 10:16:31 AM UTC 2026
+shut off
+
+ Id   Name        State
+----------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 51   g2-dc3      running
+ -    g2-dc2      shut off
+

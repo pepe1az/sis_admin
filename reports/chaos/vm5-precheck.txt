@@ -1,0 +1,37 @@
+=== VM STATUS ===
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 51   g2-dc3      running
+ 53   g2-dc2      running
+
+=== TARGET VM ===
+running
+
+=== DISKS ===
+ Type   Device   Target   Source
+------------------------------------------------------------------------------
+ file   disk     vda      /var/lib/libvirt/images/itmo-g2/g2-dc2/root.qcow2
+ file   disk     vdb      /var/lib/libvirt/images/itmo-g2/g2-dc2/data1.qcow2
+ file   disk     vdc      /var/lib/libvirt/images/itmo-g2/g2-dc2/data2.qcow2
+ file   disk     vdd      /var/lib/libvirt/images/itmo-g2/g2-dc2/data3.qcow2
+ file   disk     vde      /var/lib/libvirt/images/itmo-g2/g2-dc2/data4.qcow2
+ file   disk     vdf      /var/lib/libvirt/images/itmo-g2/g2-dc2/data5.qcow2
+ file   disk     vdg      /var/lib/libvirt/images/itmo-g2/g2-dc2/data6.qcow2
+ file   disk     vdh      /var/lib/libvirt/images/itmo-g2/g2-dc2/data7.qcow2
+ file   disk     vdi      /var/lib/libvirt/images/itmo-g2/g2-dc2/data8.qcow2
+ file   cdrom    sda      /var/lib/libvirt/images/itmo-g2/g2-dc2/seed.iso
+
+=== SNAPSHOTS ===
+ Name   Creation Time   State
+-------------------------------
+
+=== FREE SPACE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        99G   70G   24G  75% /
+=== VM DISK USAGE ===
+11G	/var/lib/libvirt/images/itmo-g2/g2-dc2
+=== ACTIVE CHAOS ===
+HOST: OK
