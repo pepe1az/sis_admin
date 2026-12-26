@@ -1,0 +1,16 @@
+TARGETS VERIFIED: ['g2-dc2', 'g2-dc3']
+=== EXECUTE TWO DC FAILURE ===
+2026-12-26T14:44:00+0300 BEGIN g2-rollback-1798285439967107781 two-dc --dc dc2 --peer dc3 --seconds 180
+2026-12-26T14:44:00+0300 APPLY virsh destroy g2-dc2
+2026-12-26T14:44:00+0300 APPLY virsh destroy g2-dc3
+2026-12-26T14:44:00+0300 ARMED automatic rollback in 180s; unit=g2-rollback-1798285439967107781.timer
+=== VM STATUS ===
+Sat Dec 26 11:44:00 AM UTC 2026
+ Id   Name        State
+----------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ -    g2-dc2      shut off
+ -    g2-dc3      shut off
+

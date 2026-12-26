@@ -1,0 +1,7 @@
+CREATE TABLE analytics.chaos_dc13_dist_20261226\n(\n    `id` UInt64,\n    `value` UInt64\n)\nENGINE = Distributed(\'g2_cluster\', \'analytics\', \'chaos_dc13_probe_20261226\', id)
+async_insert	1	0
+distributed_foreground_insert	0	0
+insert_distributed_sync	0	0
+insert_quorum	0	0
+skip_unavailable_shards	0	0
+wait_for_async_insert	1	0

@@ -1,0 +1,16 @@
+=== VM STATUS ===
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 51   g2-dc3      running
+ 53   g2-dc2      running
+
+=== FREE SPACE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        99G   70G   24G  75% /
+=== EXISTING DC3 BACKUP ===
+12G	/var/backups/itmo-g2/chaos4-dc3-20261223
+=== ACTIVE FAULT ===
+HOST: OK
