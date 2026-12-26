@@ -1,0 +1,7 @@
+Dec 26 11:17:43 g2-dc2 systemd[1]: Started g2-rollback-1798283863558655567.timer - [systemd-run] /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798283863558655567.
+Dec 26 11:20:44 g2-dc2 systemd[1]: Started g2-rollback-1798283863558655567.service - [systemd-run] /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798283863558655567.
+Dec 26 11:20:44 g2-dc2 g2-chaos[3180]: 2026-12-26T11:20:44+0000 ROLLBACK OK g2-rollback-1798283863558655567
+Dec 26 11:20:44 g2-dc2 systemd[1]: g2-rollback-1798283863558655567.service: Deactivated successfully.
+Dec 26 11:20:44 g2-dc2 systemd[1]: g2-rollback-1798283863558655567.timer: Deactivated successfully.
+table inet g2_zookeeper
+ROLLBACK STATE: CLEAN

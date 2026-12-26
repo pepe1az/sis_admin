@@ -1,0 +1,15 @@
+2026-12-26T11:17:43+0000 BEGIN g2-rollback-1798283863558655567 isolate-zk --dc dc2 --node 10.22.2.10 --seconds 180
+2026-12-26T11:17:43+0000 APPLY nft -f /var/lib/itmo-g2-chaos/rules.nft
+2026-12-26T11:17:43+0000 ARMED automatic rollback in 180s; unit=g2-rollback-1798283863558655567.timer
+=== ACTIVE NFT RULES ===
+table inet g2_chaos {
+	chain output {
+		type filter hook output priority filter - 10; policy accept;
+		ip daddr { 10.22.1.10, 10.22.2.10, 10.22.3.10, 127.0.0.1 } tcp dport 2181 drop
+	}
+
+	chain input {
+		type filter hook input priority filter - 10; policy accept;
+		ip saddr { 10.22.1.10, 10.22.2.10, 10.22.3.10, 127.0.0.1 } tcp sport 2181 drop
+	}
+}
