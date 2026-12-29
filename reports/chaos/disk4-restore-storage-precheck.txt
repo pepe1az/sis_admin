@@ -1,0 +1,92 @@
+=== TEMPORARY RAID ===
+/dev/md/g2-chaos-lab:
+           Version : 1.2
+     Creation Time : Tue Dec 29 10:28:12 2026
+        Raid Level : raid5
+        Array Size : 3139584 (2.99 GiB 3.21 GB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 4
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Tue Dec 29 11:35:10 2026
+             State : clean 
+    Active Devices : 4
+   Working Devices : 4
+    Failed Devices : 0
+     Spare Devices : 0
+
+            Layout : left-symmetric
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : g2-dc3:g2-chaos-lab  (local to host g2-dc3)
+              UUID : e77d275e:093a1dd2:6eda9d38:21ca83a2
+            Events : 171
+
+    Number   Major   Minor   RaidDevice State
+       5       8       64        0      active sync   /dev/sde
+       6       8       80        1      active sync   /dev/sdf
+       2       8       32        2      active sync   /dev/sdc
+       4       8       48        3      active sync   /dev/sdd
+=== DISKS ===
+NAME                              PATH                                       SIZE TYPE  FSTYPE            MOUNTPOINTS            SERIAL
+sda                               /dev/sda                                     1G disk  linux_raid_member                        g2-chaos-raid-a
+sdb                               /dev/sdb                                     1G disk  linux_raid_member                        g2-chaos-raid-b
+sdc                               /dev/sdc                                     1G disk  linux_raid_member                        g2-chaos-raid-c
+└─md127                           /dev/md127                                   3G raid5 LVM2_member                              
+  └─vg_chaos_lab_20261229-lv_data /dev/mapper/vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab 
+sdd                               /dev/sdd                                     1G disk  linux_raid_member                        g2-chaos-raid-d
+└─md127                           /dev/md127                                   3G raid5 LVM2_member                              
+  └─vg_chaos_lab_20261229-lv_data /dev/mapper/vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab 
+sde                               /dev/sde                                     1G disk  linux_raid_member                        g2-chaos-raid-e
+└─md127                           /dev/md127                                   3G raid5 LVM2_member                              
+  └─vg_chaos_lab_20261229-lv_data /dev/mapper/vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab 
+sdf                               /dev/sdf                                     1G disk  linux_raid_member                        g2-chaos-raid-f
+└─md127                           /dev/md127                                   3G raid5 LVM2_member                              
+  └─vg_chaos_lab_20261229-lv_data /dev/mapper/vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab 
+sr0                               /dev/sr0                                   368K rom   iso9660                                  QM00001
+vda                               /dev/vda                                    12G disk                                           g2-dc3-root
+├─vda1                            /dev/vda1                                 11.9G part  ext4              /                      
+├─vda14                           /dev/vda14                                   3M part                                           
+└─vda15                           /dev/vda15                                 124M part  vfat              /boot/efi              
+vdb                               /dev/vdb                                     5G disk  linux_raid_member                        g2-dc3-data1
+└─md0                             /dev/md0                                    15G raid5 LVM2_member                              
+  └─vg_ch2r2-lv_data              /dev/mapper/vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2            
+vdc                               /dev/vdc                                     5G disk  linux_raid_member                        g2-dc3-data2
+└─md0                             /dev/md0                                    15G raid5 LVM2_member                              
+  └─vg_ch2r2-lv_data              /dev/mapper/vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2            
+vdd                               /dev/vdd                                     5G disk  linux_raid_member                        g2-dc3-data3
+└─md0                             /dev/md0                                    15G raid5 LVM2_member                              
+  └─vg_ch2r2-lv_data              /dev/mapper/vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2            
+vde                               /dev/vde                                     5G disk  linux_raid_member                        g2-dc3-data4
+└─md0                             /dev/md0                                    15G raid5 LVM2_member                              
+  └─vg_ch2r2-lv_data              /dev/mapper/vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2            
+vdf                               /dev/vdf                                     5G disk  linux_raid_member                        g2-dc3-data5
+└─md1                             /dev/md1                                    10G raid6 LVM2_member                              
+  └─vg_ch3r1-lv_data              /dev/mapper/vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1            
+vdg                               /dev/vdg                                     5G disk  linux_raid_member                        g2-dc3-data6
+└─md1                             /dev/md1                                    10G raid6 LVM2_member                              
+  └─vg_ch3r1-lv_data              /dev/mapper/vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1            
+vdh                               /dev/vdh                                     5G disk  linux_raid_member                        g2-dc3-data7
+└─md1                             /dev/md1                                    10G raid6 LVM2_member                              
+  └─vg_ch3r1-lv_data              /dev/mapper/vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1            
+vdi                               /dev/vdi                                     5G disk  linux_raid_member                        g2-dc3-data8
+└─md1                             /dev/md1                                    10G raid6 LVM2_member                              
+  └─vg_ch3r1-lv_data              /dev/mapper/vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1            
+=== TEST STORAGE ===
+TARGET                 SOURCE                                    FSTYPE OPTIONS
+/mnt/g2-chaos-raid-lab /dev/mapper/vg_chaos_lab_20261229-lv_data xfs    rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,sunit=1024,swidth=3072,noquota
+Filesystem                                 Size  Used Avail Use% Mounted on
+/dev/mapper/vg_chaos_lab_20261229-lv_data  1.5G  575M  894M  40% /mnt/g2-chaos-raid-lab
+=== TEST CLICKHOUSE ===
+active
+=== TEST TABLES ===
+chaos_rebuild_fast	MergeTree	890000	235703679
+chaos_rebuild_slow	MergeTree	1080000	286000119
+chaos_rebuild_smoke	MergeTree	60000	15892363
+=== STORAGE PATH ===
+default	/mnt/g2-chaos-raid-lab/clickhouse/

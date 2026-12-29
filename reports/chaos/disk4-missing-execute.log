@@ -1,0 +1,44 @@
+2026-12-29T12:03:57.452270+00:00 PREFLIGHT OK
+2026-12-29T12:03:57.452454+00:00 ARRAY: /dev/md/g2-chaos-lab
+2026-12-29T12:03:57.501234+00:00 MEMBERS: {'a': '/dev/sda', 'b': '/dev/sdb', 'c': '/dev/sdc', 'd': '/dev/sdd', 'e': '/dev/sde', 'f': '/dev/sdf'}
+2026-12-29T12:03:57.501309+00:00 Baseline: 100000 replicated records
+2026-12-29T12:03:57.501359+00:00 TWO-MISSING-DISK PREFLIGHT OK
+2026-12-29T12:03:57.501792+00:00 COMMAND: systemd-run --unit g2-disk4-missing-1798545837501394101 --on-active=120s --timer-property=AccuracySec=1s --property=Restart=on-failure --property=RestartSec=10s /usr/bin/python3 /usr/local/sbin/g2-disk4-missing-lab --rollback --expected-id g2-disk4-missing-1798545837501394101
+Running timer as unit: g2-disk4-missing-1798545837501394101.timer
+Will run service as unit: g2-disk4-missing-1798545837501394101.service
+2026-12-29T12:03:57.548711+00:00 RECOVERY TIMER ARMED: g2-disk4-missing-1798545837501394101
+2026-12-29T12:03:57.562987+00:00 COMMAND: systemctl stop g2-disk4-target-clickhouse
+2026-12-29T12:03:57.639164+00:00 COMMAND: umount /mnt/g2-chaos-raid-lab
+2026-12-29T12:03:57.762148+00:00 COMMAND: vgchange -an vg_chaos_lab_20261229
+  0 logical volume(s) in volume group "vg_chaos_lab_20261229" now active
+2026-12-29T12:03:57.828317+00:00 TEST STORAGE QUIESCED
+16+0 records in
+16+0 records out
+16777216 bytes (17 MB, 16 MiB) copied, 0.0767346 s, 219 MB/s
+2026-12-29T12:03:57.944073+00:00 RAW READ EXIT STATUS: 0
+2026-12-29T12:03:57.944677+00:00 COMMAND: mdadm --stop /dev/md/g2-chaos-lab
+mdadm: stopped /dev/md/g2-chaos-lab
+2026-12-29T12:03:58.112160+00:00 COMMAND: udevadm settle
+2026-12-29T12:03:58.248104+00:00 EXCLUDED MEMBERS: /dev/sdc /dev/sdd
+2026-12-29T12:03:58.248537+00:00 AVAILABLE MEMBERS: /dev/sde /dev/sdf
+2026-12-29T12:03:58.248566+00:00 COMMAND: mdadm --assemble --readonly --run /dev/md/g2-chaos-lab --uuid=28c356d9:57ff4d7b:83725b27:0d7e8394 /dev/sde /dev/sdf
+mdadm: failed to write 'readonly' to '/sys/block/md127/md//array_state' (Input/output error)
+mdadm: failed to RUN_ARRAY /dev/md/g2-chaos-lab: Input/output error
+mdadm: Not enough devices to start the array.
+2026-12-29T12:03:58.517230+00:00 ASSEMBLY EXIT STATUS: 1
+2026-12-29T12:03:58.517303+00:00 COMMAND: cat /proc/mdstat
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+2026-12-29T12:03:58.522114+00:00 RAW READ EXIT STATUS: 1
+2026-12-29T12:03:58.522172+00:00 READ WITH TWO MISSING DISKS: False
+2026-12-29T12:03:58.522184+00:00 TWO MISSING DISKS: RAID5 UNAVAILABLE
+2026-12-29T12:03:58.522192+00:00 WAITING FOR AUTOMATIC RECOVERY
+dd: failed to open '/dev/md/g2-chaos-lab': No such file or directory

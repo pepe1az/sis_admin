@@ -1,0 +1,143 @@
+Tue Dec 29 12:31:05 UTC 2026
+=== RECOVERY JOURNAL ===
+Dec 29 12:29:29 g2-dc3 python3[20731]:         ^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 29 12:29:29 g2-dc3 python3[20731]:     )
+Dec 29 12:29:29 g2-dc3 python3[20731]:     ^
+Dec 29 12:29:29 g2-dc3 python3[20731]:   File "/usr/lib/python3.13/subprocess.py", line 577, in run
+Dec 29 12:29:29 g2-dc3 python3[20731]:     raise CalledProcessError(retcode, process.args,
+Dec 29 12:29:29 g2-dc3 python3[20731]:                              output=stdout, stderr=stderr)
+Dec 29 12:29:29 g2-dc3 python3[20731]: subprocess.CalledProcessError: Command '('lvcreate', '-L', '1536M', '-n', 'lv_data', 'vg_chaos_lab_20261229')' returned non-zero exit status 5.
+Dec 29 12:29:29 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Main process exited, code=exited, status=1/FAILURE
+Dec 29 12:29:29 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Failed with result 'exit-code'.
+Dec 29 12:29:39 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Scheduled restart job, restart counter is at 31.
+Dec 29 12:29:39 g2-dc3 systemd[1]: Started g2-disk4-missing-1798545837501394101.service - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk4-missing-lab --rollback --expected-id g2-disk4-missing-1798545837501394101.
+Dec 29 12:29:40 g2-dc3 python3[20934]: 2026-12-29T12:29:40.435851+00:00 COMMAND: mdadm --stop /dev/md127
+Dec 29 12:29:40 g2-dc3 python3[20952]: mdadm: stopped /dev/md127
+Dec 29 12:29:40 g2-dc3 python3[20934]: 2026-12-29T12:29:40.703020+00:00 COMMAND: udevadm settle
+Dec 29 12:29:40 g2-dc3 python3[20934]: 2026-12-29T12:29:40.740287+00:00 COMMAND: udevadm settle
+Dec 29 12:29:40 g2-dc3 python3[20934]: 2026-12-29T12:29:40.874261+00:00 COMMAND: wipefs -a /dev/sda
+Dec 29 12:29:44 g2-dc3 python3[20934]: 2026-12-29T12:29:42.661576+00:00 COMMAND: wipefs -a /dev/sdb
+Dec 29 12:29:44 g2-dc3 python3[20934]: 2026-12-29T12:29:43.789075+00:00 COMMAND: wipefs -a /dev/sdc
+Dec 29 12:29:44 g2-dc3 python3[21019]: /dev/sdc: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:29:44 g2-dc3 python3[20934]: 2026-12-29T12:29:44.209131+00:00 COMMAND: wipefs -a /dev/sdd
+Dec 29 12:29:44 g2-dc3 python3[21023]: /dev/sdd: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:29:44 g2-dc3 python3[20934]: 2026-12-29T12:29:44.243258+00:00 COMMAND: wipefs -a /dev/sde
+Dec 29 12:29:44 g2-dc3 python3[21025]: /dev/sde: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:29:44 g2-dc3 python3[20934]: 2026-12-29T12:29:44.277999+00:00 COMMAND: wipefs -a /dev/sdf
+Dec 29 12:29:44 g2-dc3 python3[21027]: /dev/sdf: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:29:44 g2-dc3 python3[20934]: 2026-12-29T12:29:44.345968+00:00 CREATING NEW RAID5
+Dec 29 12:29:44 g2-dc3 python3[20934]: 2026-12-29T12:29:44.346229+00:00 COMMAND: mdadm --create /dev/md/g2-chaos-lab --level=5 --raid-devices=4 --metadata=1.2 --chunk=512K --bitmap=internal --uuid=ae3ae87b:b4e34d4e:9d26e032:cd5926c3 --name=g2-chaos-lab --run /dev/sdc /dev/sdd /dev/sde /dev/sdf
+Dec 29 12:29:45 g2-dc3 python3[21030]: mdadm: array /dev/md/g2-chaos-lab started.
+Dec 29 12:29:45 g2-dc3 python3[20934]: 2026-12-29T12:29:45.120890+00:00 COMMAND: udevadm settle
+Dec 29 12:29:45 g2-dc3 python3[20934]: 2026-12-29T12:29:45.490703+00:00 NEW RAID SYNC: 0 / 2093056
+Dec 29 12:29:47 g2-dc3 python3[20934]: 2026-12-29T12:29:47.491983+00:00 NEW RAID SYNC: 130824 / 2093056
+Dec 29 12:29:49 g2-dc3 python3[20934]: 2026-12-29T12:29:49.492763+00:00 NEW RAID SYNC: 130824 / 2093056
+Dec 29 12:29:51 g2-dc3 python3[20934]: 2026-12-29T12:29:51.493430+00:00 NEW RAID SYNC: 176704 / 2093056
+Dec 29 12:29:53 g2-dc3 python3[20934]: 2026-12-29T12:29:53.494440+00:00 NEW RAID SYNC: 438352 / 2093056
+Dec 29 12:29:55 g2-dc3 python3[20934]: 2026-12-29T12:29:55.495675+00:00 NEW RAID SYNC: 590056 / 2093056
+Dec 29 12:29:57 g2-dc3 python3[20934]: 2026-12-29T12:29:57.496653+00:00 NEW RAID SYNC: 720880 / 2093056
+Dec 29 12:29:59 g2-dc3 python3[20934]: 2026-12-29T12:29:59.498046+00:00 NEW RAID SYNC: 982528 / 2093056
+Dec 29 12:30:01 g2-dc3 python3[20934]: 2026-12-29T12:30:01.498711+00:00 NEW RAID SYNC: 1413128 / 2093056
+Dec 29 12:30:03 g2-dc3 python3[20934]: 2026-12-29T12:30:03.499889+00:00 NEW RAID SYNC: 1805600 / 2093056
+Dec 29 12:30:05 g2-dc3 python3[20934]: 2026-12-29T12:30:05.501717+00:00 NEW RAID HEALTHY
+Dec 29 12:30:06 g2-dc3 python3[20934]: 2026-12-29T12:30:06.204718+00:00 COMMAND: wipefs -a /dev/md/g2-chaos-lab
+Dec 29 12:30:15 g2-dc3 python3[21184]: /dev/md/g2-chaos-lab: 8 bytes were erased at offset 0x00000218 (LVM2_member): 4c 56 4d 32 20 30 30 31
+Dec 29 12:30:15 g2-dc3 python3[20934]: 2026-12-29T12:30:15.501624+00:00 COMMAND: pvcreate --yes /dev/md/g2-chaos-lab
+Dec 29 12:30:15 g2-dc3 python3[21185]:   Physical volume "/dev/md/g2-chaos-lab" successfully created.
+Dec 29 12:30:15 g2-dc3 python3[20934]: 2026-12-29T12:30:15.671850+00:00 COMMAND: vgcreate vg_chaos_lab_20261229 /dev/md/g2-chaos-lab
+Dec 29 12:30:15 g2-dc3 python3[21196]:   Volume group "vg_chaos_lab_20261229" successfully created
+Dec 29 12:30:15 g2-dc3 python3[20934]: 2026-12-29T12:30:15.888144+00:00 COMMAND: lvcreate -L 1536M -n lv_data vg_chaos_lab_20261229
+Dec 29 12:30:16 g2-dc3 python3[21198]: WARNING: xfs signature detected on /dev/vg_chaos_lab_20261229/lv_data at offset 0. Wipe it? [y/n]: [n]
+Dec 29 12:30:16 g2-dc3 python3[21198]:   Aborted wiping of xfs.
+Dec 29 12:30:16 g2-dc3 python3[21198]:   1 existing signature left on the device.
+Dec 29 12:30:16 g2-dc3 python3[21198]:   Failed to wipe signatures on logical volume vg_chaos_lab_20261229/lv_data.
+Dec 29 12:30:16 g2-dc3 python3[21198]:   Aborting. Failed to wipe start of new LV.
+Dec 29 12:30:16 g2-dc3 python3[20934]: Traceback (most recent call last):
+Dec 29 12:30:16 g2-dc3 python3[20934]:   File "/usr/local/sbin/g2-disk4-missing-lab", line 284, in <module>
+Dec 29 12:30:16 g2-dc3 python3[20934]:     main()
+Dec 29 12:30:16 g2-dc3 python3[20934]:     ~~~~^^
+Dec 29 12:30:16 g2-dc3 python3[20934]:   File "/usr/local/sbin/g2-disk4-missing-lab", line 280, in main
+Dec 29 12:30:16 g2-dc3 python3[20934]:     rollback(args.expected_id)
+Dec 29 12:30:16 g2-dc3 python3[20934]:     ~~~~~~~~^^^^^^^^^^^^^^^^^^
+Dec 29 12:30:16 g2-dc3 python3[20934]:   File "/usr/local/sbin/g2-disk4-missing-lab", line 236, in rollback
+Dec 29 12:30:16 g2-dc3 python3[20934]:     base.rollback(expected_id)
+Dec 29 12:30:16 g2-dc3 python3[20934]:     ~~~~~~~~~~~~~^^^^^^^^^^^^^
+Dec 29 12:30:16 g2-dc3 python3[20934]:   File "/usr/local/sbin/g2-disk4-restore-lab", line 628, in rollback
+Dec 29 12:30:16 g2-dc3 python3[20934]:     recreate_storage(state)
+Dec 29 12:30:16 g2-dc3 python3[20934]:     ~~~~~~~~~~~~~~~~^^^^^^^
+Dec 29 12:30:16 g2-dc3 python3[20934]:   File "/usr/local/sbin/g2-disk4-restore-lab", line 448, in recreate_storage
+Dec 29 12:30:16 g2-dc3 python3[20934]:     run("lvcreate", "--yes", "--wipesignatures", "y", "-L", "1536M", "-n", "lv_data", VG)
+Dec 29 12:30:16 g2-dc3 python3[20934]:     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 29 12:30:16 g2-dc3 python3[20934]:   File "/usr/local/sbin/g2-disk4-restore-lab", line 58, in run
+Dec 29 12:30:16 g2-dc3 python3[20934]:     subprocess.run(
+Dec 29 12:30:16 g2-dc3 python3[20934]:     ~~~~~~~~~~~~~~^
+Dec 29 12:30:16 g2-dc3 python3[20934]:         args, check=True, timeout=timeout,
+Dec 29 12:30:16 g2-dc3 python3[20934]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 29 12:30:16 g2-dc3 python3[20934]:         stdin=subprocess.DEVNULL
+Dec 29 12:30:16 g2-dc3 python3[20934]:         ^^^^^^^^^^^^^^^^^^^^^^^^
+Dec 29 12:30:16 g2-dc3 python3[20934]:     )
+Dec 29 12:30:16 g2-dc3 python3[20934]:     ^
+Dec 29 12:30:16 g2-dc3 python3[20934]:   File "/usr/lib/python3.13/subprocess.py", line 577, in run
+Dec 29 12:30:16 g2-dc3 python3[20934]:     raise CalledProcessError(retcode, process.args,
+Dec 29 12:30:16 g2-dc3 python3[20934]:                              output=stdout, stderr=stderr)
+Dec 29 12:30:16 g2-dc3 python3[20934]: subprocess.CalledProcessError: Command '('lvcreate', '-L', '1536M', '-n', 'lv_data', 'vg_chaos_lab_20261229')' returned non-zero exit status 5.
+Dec 29 12:30:16 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Main process exited, code=exited, status=1/FAILURE
+Dec 29 12:30:16 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Failed with result 'exit-code'.
+Dec 29 12:30:26 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Scheduled restart job, restart counter is at 32.
+Dec 29 12:30:26 g2-dc3 systemd[1]: Started g2-disk4-missing-1798545837501394101.service - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk4-missing-lab --rollback --expected-id g2-disk4-missing-1798545837501394101.
+Dec 29 12:30:29 g2-dc3 python3[21209]: 2026-12-29T12:30:29.834476+00:00 COMMAND: mdadm --stop /dev/md127
+Dec 29 12:30:29 g2-dc3 python3[21227]: mdadm: stopped /dev/md127
+Dec 29 12:30:30 g2-dc3 python3[21209]: 2026-12-29T12:30:30.001362+00:00 COMMAND: udevadm settle
+Dec 29 12:30:30 g2-dc3 python3[21209]: 2026-12-29T12:30:30.057728+00:00 COMMAND: udevadm settle
+Dec 29 12:30:30 g2-dc3 python3[21209]: 2026-12-29T12:30:30.189048+00:00 COMMAND: wipefs -a /dev/sda
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.417478+00:00 COMMAND: wipefs -a /dev/sdb
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.484297+00:00 COMMAND: wipefs -a /dev/sdc
+Dec 29 12:30:31 g2-dc3 python3[21264]: /dev/sdc: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.600587+00:00 COMMAND: wipefs -a /dev/sdd
+Dec 29 12:30:31 g2-dc3 python3[21266]: /dev/sdd: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.718240+00:00 COMMAND: wipefs -a /dev/sde
+Dec 29 12:30:31 g2-dc3 python3[21268]: /dev/sde: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.752274+00:00 COMMAND: wipefs -a /dev/sdf
+Dec 29 12:30:31 g2-dc3 python3[21270]: /dev/sdf: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.786031+00:00 CREATING NEW RAID5
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.786749+00:00 COMMAND: mdadm --create /dev/md/g2-chaos-lab --level=5 --raid-devices=4 --metadata=1.2 --chunk=512K --bitmap=internal --uuid=ae3ae87b:b4e34d4e:9d26e032:cd5926c3 --name=g2-chaos-lab --run /dev/sdc /dev/sdd /dev/sde /dev/sdf
+Dec 29 12:30:32 g2-dc3 python3[21271]: mdadm: array /dev/md/g2-chaos-lab started.
+Dec 29 12:30:32 g2-dc3 python3[21209]: 2026-12-29T12:30:32.715350+00:00 COMMAND: udevadm settle
+Dec 29 12:30:33 g2-dc3 python3[21209]: 2026-12-29T12:30:33.184410+00:00 NEW RAID SYNC: 0 / 2093056
+Dec 29 12:30:35 g2-dc3 python3[21209]: 2026-12-29T12:30:35.185489+00:00 NEW RAID SYNC: 130824 / 2093056
+Dec 29 12:30:37 g2-dc3 python3[21209]: 2026-12-29T12:30:37.187036+00:00 NEW RAID SYNC: 130824 / 2093056
+Dec 29 12:30:39 g2-dc3 python3[21209]: 2026-12-29T12:30:39.188183+00:00 NEW RAID SYNC: 216832 / 2093056
+Dec 29 12:30:41 g2-dc3 python3[21209]: 2026-12-29T12:30:41.188976+00:00 NEW RAID SYNC: 216832 / 2093056
+Dec 29 12:30:43 g2-dc3 python3[21209]: 2026-12-29T12:30:43.190267+00:00 NEW RAID SYNC: 347656 / 2093056
+Dec 29 12:30:45 g2-dc3 python3[21209]: 2026-12-29T12:30:45.191051+00:00 NEW RAID SYNC: 347656 / 2093056
+Dec 29 12:30:47 g2-dc3 python3[21209]: 2026-12-29T12:30:47.192076+00:00 NEW RAID SYNC: 402752 / 2093056
+Dec 29 12:30:49 g2-dc3 python3[21209]: 2026-12-29T12:30:49.192880+00:00 NEW RAID SYNC: 533576 / 2093056
+Dec 29 12:30:51 g2-dc3 python3[21209]: 2026-12-29T12:30:51.193771+00:00 NEW RAID SYNC: 533576 / 2093056
+Dec 29 12:30:53 g2-dc3 python3[21209]: 2026-12-29T12:30:53.194652+00:00 NEW RAID SYNC: 626624 / 2093056
+Dec 29 12:30:55 g2-dc3 python3[21209]: 2026-12-29T12:30:55.195829+00:00 NEW RAID SYNC: 757448 / 2093056
+Dec 29 12:30:57 g2-dc3 python3[21209]: 2026-12-29T12:30:57.197627+00:00 NEW RAID SYNC: 888272 / 2093056
+Dec 29 12:30:59 g2-dc3 python3[21209]: 2026-12-29T12:30:59.198482+00:00 NEW RAID SYNC: 888272 / 2093056
+Dec 29 12:31:01 g2-dc3 python3[21209]: 2026-12-29T12:31:01.199383+00:00 NEW RAID SYNC: 1001472 / 2093056
+Dec 29 12:31:03 g2-dc3 python3[21209]: 2026-12-29T12:31:03.200691+00:00 NEW RAID SYNC: 1001472 / 2093056
+Dec 29 12:31:05 g2-dc3 python3[21209]: 2026-12-29T12:31:05.201503+00:00 NEW RAID SYNC: 1122488 / 2093056
+=== RAID STATUS ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdf[4] sde[2] sdd[1] sdc[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [===========>.........]  recovery = 59.4% (622140/1046528) finish=0.3min speed=18852K/sec
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== STORAGE ===
+=== TEST CLICKHOUSE ===
+failed
+=== RECOVERY STATE ===
+RECOVERY INCOMPLETE

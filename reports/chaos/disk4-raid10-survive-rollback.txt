@@ -1,0 +1,76 @@
+=== RECOVERY JOURNAL ===
+Dec 29 13:06:04 g2-dc3 systemd[1]: Started g2-disk4-raid10-1798549564715916582.timer - [systemd-run] /usr/local/sbin/g2-disk4-raid10-lab --rollback g2-disk4-raid10-1798549564715916582.
+Dec 29 13:07:04 g2-dc3 systemd[1]: Started g2-disk4-raid10-1798549564715916582.service - [systemd-run] /usr/local/sbin/g2-disk4-raid10-lab --rollback g2-disk4-raid10-1798549564715916582.
+Dec 29 13:07:04 g2-dc3 g2-disk4-raid10-lab[23448]: 2026-12-29T13:07:04.836650435Z ROLLBACK BEGIN: g2-disk4-raid10-1798549564715916582
+Dec 29 13:07:04 g2-dc3 g2-disk4-raid10-lab[23448]: 2026-12-29T13:07:04.969593022Z STOP TEST ARRAY: /dev/md127
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23490]: mdadm: stopped /dev/md127
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23502]: mdadm: /dev/md/g2-chaos-r10 has been started with 4 drives.
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23540]: 16+0 records in
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23540]: 16+0 records out
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23540]: 16777216 bytes (17 MB, 16 MiB) copied, 0.139537 s, 120 MB/s
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23448]: 2026-12-29T13:07:05.590696277Z RESTORED SHA256: 03449f5ee2f6636d7f3fb8f6dbe5ab1c920958a93802872fa4614463dd29cb4a
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]: /dev/md/g2-chaos-r10:
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:            Version : 1.2
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:      Creation Time : Tue Dec 29 12:55:15 2026
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:         Raid Level : raid10
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:         Array Size : 2093056 (2044.00 MiB 2143.29 MB)
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:      Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:       Raid Devices : 4
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:      Total Devices : 4
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:        Persistence : Superblock is persistent
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:      Intent Bitmap : Internal
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:        Update Time : Tue Dec 29 12:55:29 2026
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:              State : clean
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:     Active Devices : 4
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:    Working Devices : 4
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:     Failed Devices : 0
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:      Spare Devices : 0
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:             Layout : near=2
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:         Chunk Size : 512K
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]: Consistency Policy : bitmap
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:               Name : g2-dc3:g2-chaos-r10  (local to host g2-dc3)
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:               UUID : 67916b6e:e4d4644b:606da1f3:72b8e19e
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:             Events : 19
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:     Number   Major   Minor   RaidDevice State
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:        0       8       32        0      active sync set-A   /dev/sdc
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:        1       8       48        1      active sync set-B   /dev/sdd
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:        2       8       64        2      active sync set-A   /dev/sde
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23542]:        3       8       80        3      active sync set-B   /dev/sdf
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]: Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10]
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]: md127 : active (auto-read-only) raid10 sdc[0] sdf[3] sde[2] sdd[1]
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]:       2093056 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]:       bitmap: 0/1 pages [0KB], 65536KB chunk
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]: md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]:       10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]:       bitmap: 0/1 pages [0KB], 65536KB chunk
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]: md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]:       15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]:       bitmap: 0/1 pages [0KB], 65536KB chunk
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23543]: unused devices: <none>
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23448]: 2026-12-29T13:07:05.608644776Z DATA CHECK OK
+Dec 29 13:07:05 g2-dc3 g2-disk4-raid10-lab[23448]: 2026-12-29T13:07:05.610725447Z ROLLBACK OK: g2-disk4-raid10-1798549564715916582
+Dec 29 13:07:05 g2-dc3 systemd[1]: g2-disk4-raid10-1798549564715916582.service: Deactivated successfully.
+Dec 29 13:07:05 g2-dc3 systemd[1]: g2-disk4-raid10-1798549564715916582.timer: Deactivated successfully.
+=== RAID STATUS ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active (auto-read-only) raid10 sdc[0] sdf[3] sde[2] sdd[1]
+      2093056 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== VERIFY RESTORED ARRAY ===
+16+0 records in
+16+0 records out
+16777216 bytes (17 MB, 16 MiB) copied, 0.168034 s, 99.8 MB/s2026-12-29T13:08:34.231999510Z PREFLIGHT OK
+2026-12-29T13:08:34.235116051Z UUID: 67916b6e:e4d4644b:606da1f3:72b8e19e
+2026-12-29T13:08:34.237657309Z BASELINE SHA256: 03449f5ee2f6636d7f3fb8f6dbe5ab1c920958a93802872fa4614463dd29cb4a
+ROLLBACK STATE: CLEAN
+

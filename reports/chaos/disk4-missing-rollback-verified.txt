@@ -1,0 +1,112 @@
+=== WAIT FOR COMPLETE RECOVERY ===
+RECOVERY COMPLETED
+Tue Dec 29 12:33:33 UTC 2026
+=== RECOVERY JOURNAL ===
+Dec 29 12:30:26 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Scheduled restart job, restart counter is at 32.
+Dec 29 12:30:26 g2-dc3 systemd[1]: Started g2-disk4-missing-1798545837501394101.service - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk4-missing-lab --rollback --expected-id g2-disk4-missing-1798545837501394101.
+Dec 29 12:30:29 g2-dc3 python3[21209]: 2026-12-29T12:30:29.834476+00:00 COMMAND: mdadm --stop /dev/md127
+Dec 29 12:30:29 g2-dc3 python3[21227]: mdadm: stopped /dev/md127
+Dec 29 12:30:30 g2-dc3 python3[21209]: 2026-12-29T12:30:30.001362+00:00 COMMAND: udevadm settle
+Dec 29 12:30:30 g2-dc3 python3[21209]: 2026-12-29T12:30:30.057728+00:00 COMMAND: udevadm settle
+Dec 29 12:30:30 g2-dc3 python3[21209]: 2026-12-29T12:30:30.189048+00:00 COMMAND: wipefs -a /dev/sda
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.417478+00:00 COMMAND: wipefs -a /dev/sdb
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.484297+00:00 COMMAND: wipefs -a /dev/sdc
+Dec 29 12:30:31 g2-dc3 python3[21264]: /dev/sdc: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.600587+00:00 COMMAND: wipefs -a /dev/sdd
+Dec 29 12:30:31 g2-dc3 python3[21266]: /dev/sdd: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.718240+00:00 COMMAND: wipefs -a /dev/sde
+Dec 29 12:30:31 g2-dc3 python3[21268]: /dev/sde: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.752274+00:00 COMMAND: wipefs -a /dev/sdf
+Dec 29 12:30:31 g2-dc3 python3[21270]: /dev/sdf: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.786031+00:00 CREATING NEW RAID5
+Dec 29 12:30:31 g2-dc3 python3[21209]: 2026-12-29T12:30:31.786749+00:00 COMMAND: mdadm --create /dev/md/g2-chaos-lab --level=5 --raid-devices=4 --metadata=1.2 --chunk=512K --bitmap=internal --uuid=ae3ae87b:b4e34d4e:9d26e032:cd5926c3 --name=g2-chaos-lab --run /dev/sdc /dev/sdd /dev/sde /dev/sdf
+Dec 29 12:30:32 g2-dc3 python3[21271]: mdadm: array /dev/md/g2-chaos-lab started.
+Dec 29 12:30:32 g2-dc3 python3[21209]: 2026-12-29T12:30:32.715350+00:00 COMMAND: udevadm settle
+Dec 29 12:30:33 g2-dc3 python3[21209]: 2026-12-29T12:30:33.184410+00:00 NEW RAID SYNC: 0 / 2093056
+Dec 29 12:30:35 g2-dc3 python3[21209]: 2026-12-29T12:30:35.185489+00:00 NEW RAID SYNC: 130824 / 2093056
+Dec 29 12:30:37 g2-dc3 python3[21209]: 2026-12-29T12:30:37.187036+00:00 NEW RAID SYNC: 130824 / 2093056
+Dec 29 12:30:39 g2-dc3 python3[21209]: 2026-12-29T12:30:39.188183+00:00 NEW RAID SYNC: 216832 / 2093056
+Dec 29 12:30:41 g2-dc3 python3[21209]: 2026-12-29T12:30:41.188976+00:00 NEW RAID SYNC: 216832 / 2093056
+Dec 29 12:30:43 g2-dc3 python3[21209]: 2026-12-29T12:30:43.190267+00:00 NEW RAID SYNC: 347656 / 2093056
+Dec 29 12:30:45 g2-dc3 python3[21209]: 2026-12-29T12:30:45.191051+00:00 NEW RAID SYNC: 347656 / 2093056
+Dec 29 12:30:47 g2-dc3 python3[21209]: 2026-12-29T12:30:47.192076+00:00 NEW RAID SYNC: 402752 / 2093056
+Dec 29 12:30:49 g2-dc3 python3[21209]: 2026-12-29T12:30:49.192880+00:00 NEW RAID SYNC: 533576 / 2093056
+Dec 29 12:30:51 g2-dc3 python3[21209]: 2026-12-29T12:30:51.193771+00:00 NEW RAID SYNC: 533576 / 2093056
+Dec 29 12:30:53 g2-dc3 python3[21209]: 2026-12-29T12:30:53.194652+00:00 NEW RAID SYNC: 626624 / 2093056
+Dec 29 12:30:55 g2-dc3 python3[21209]: 2026-12-29T12:30:55.195829+00:00 NEW RAID SYNC: 757448 / 2093056
+Dec 29 12:30:57 g2-dc3 python3[21209]: 2026-12-29T12:30:57.197627+00:00 NEW RAID SYNC: 888272 / 2093056
+Dec 29 12:30:59 g2-dc3 python3[21209]: 2026-12-29T12:30:59.198482+00:00 NEW RAID SYNC: 888272 / 2093056
+Dec 29 12:31:01 g2-dc3 python3[21209]: 2026-12-29T12:31:01.199383+00:00 NEW RAID SYNC: 1001472 / 2093056
+Dec 29 12:31:03 g2-dc3 python3[21209]: 2026-12-29T12:31:03.200691+00:00 NEW RAID SYNC: 1001472 / 2093056
+Dec 29 12:31:05 g2-dc3 python3[21209]: 2026-12-29T12:31:05.201503+00:00 NEW RAID SYNC: 1122488 / 2093056
+Dec 29 12:31:07 g2-dc3 python3[21209]: 2026-12-29T12:31:07.203283+00:00 NEW RAID SYNC: 1253312 / 2093056
+Dec 29 12:31:09 g2-dc3 python3[21209]: 2026-12-29T12:31:09.204453+00:00 NEW RAID SYNC: 1253312 / 2093056
+Dec 29 12:31:11 g2-dc3 python3[21209]: 2026-12-29T12:31:11.205070+00:00 NEW RAID SYNC: 1404808 / 2093056
+Dec 29 12:31:13 g2-dc3 python3[21209]: 2026-12-29T12:31:13.206203+00:00 NEW RAID SYNC: 1797280 / 2093056
+Dec 29 12:31:15 g2-dc3 python3[21209]: 2026-12-29T12:31:15.209336+00:00 NEW RAID HEALTHY
+Dec 29 12:31:15 g2-dc3 python3[21209]: 2026-12-29T12:31:15.423992+00:00 COMMAND: wipefs -a /dev/md/g2-chaos-lab
+Dec 29 12:31:20 g2-dc3 python3[21429]: /dev/md/g2-chaos-lab: 8 bytes were erased at offset 0x00000218 (LVM2_member): 4c 56 4d 32 20 30 30 31
+Dec 29 12:31:20 g2-dc3 python3[21209]: 2026-12-29T12:31:20.891896+00:00 COMMAND: pvcreate --yes /dev/md/g2-chaos-lab
+Dec 29 12:31:20 g2-dc3 python3[21445]:   Physical volume "/dev/md/g2-chaos-lab" successfully created.
+Dec 29 12:31:21 g2-dc3 python3[21209]: 2026-12-29T12:31:21.014729+00:00 COMMAND: vgcreate vg_chaos_lab_20261229 /dev/md/g2-chaos-lab
+Dec 29 12:31:21 g2-dc3 python3[21456]:   Volume group "vg_chaos_lab_20261229" successfully created
+Dec 29 12:31:21 g2-dc3 python3[21209]: 2026-12-29T12:31:21.232062+00:00 COMMAND: lvcreate --yes --wipesignatures y -L 1536M -n lv_data vg_chaos_lab_20261229
+Dec 29 12:31:24 g2-dc3 python3[21458]:   Wiping xfs signature on /dev/vg_chaos_lab_20261229/lv_data.
+Dec 29 12:31:26 g2-dc3 python3[21458]:   Logical volume "lv_data" created.
+Dec 29 12:31:27 g2-dc3 python3[21209]: 2026-12-29T12:31:27.345542+00:00 COMMAND: mkfs.xfs -f /dev/vg_chaos_lab_20261229/lv_data
+Dec 29 12:31:27 g2-dc3 python3[21469]: log stripe unit (524288 bytes) is too large (maximum is 256KiB)
+Dec 29 12:31:27 g2-dc3 python3[21469]: log stripe unit adjusted to 32KiB
+Dec 29 12:31:28 g2-dc3 python3[21469]: meta-data=/dev/vg_chaos_lab_20261229/lv_data isize=512    agcount=8, agsize=49024 blks
+Dec 29 12:31:28 g2-dc3 python3[21469]:          =                       sectsz=512   attr=2, projid32bit=1
+Dec 29 12:31:28 g2-dc3 python3[21469]:          =                       crc=1        finobt=1, sparse=1, rmapbt=1
+Dec 29 12:31:28 g2-dc3 python3[21469]:          =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+Dec 29 12:31:28 g2-dc3 python3[21469]:          =                       exchange=0   metadir=0
+Dec 29 12:31:28 g2-dc3 python3[21469]: data     =                       bsize=4096   blocks=392192, imaxpct=25
+Dec 29 12:31:28 g2-dc3 python3[21469]:          =                       sunit=128    swidth=384 blks
+Dec 29 12:31:28 g2-dc3 python3[21469]: naming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=0
+Dec 29 12:31:28 g2-dc3 python3[21469]: log      =internal log           bsize=4096   blocks=16384, version=2
+Dec 29 12:31:28 g2-dc3 python3[21469]:          =                       sectsz=512   sunit=8 blks, lazy-count=1
+Dec 29 12:31:28 g2-dc3 python3[21469]: realtime =none                   extsz=4096   blocks=0, rtextents=0
+Dec 29 12:31:28 g2-dc3 python3[21469]:          =                       rgcount=0    rgsize=0 extents
+Dec 29 12:31:28 g2-dc3 python3[21209]: 2026-12-29T12:31:28.217824+00:00 COMMAND: mount -t xfs /dev/vg_chaos_lab_20261229/lv_data /mnt/g2-chaos-raid-lab
+Dec 29 12:31:35 g2-dc3 python3[21209]: 2026-12-29T12:31:35.055440+00:00 COMMAND: install -d -o clickhouse -g clickhouse -m 750 /mnt/g2-chaos-raid-lab/clickhouse
+Dec 29 12:31:35 g2-dc3 python3[21209]: 2026-12-29T12:31:35.066578+00:00 COMMAND: install -d -o clickhouse -g clickhouse -m 750 /mnt/g2-chaos-raid-lab/tmp
+Dec 29 12:31:35 g2-dc3 python3[21209]: 2026-12-29T12:31:35.100012+00:00 COMMAND: install -d -o clickhouse -g clickhouse -m 750 /mnt/g2-chaos-raid-lab/user_files
+Dec 29 12:31:35 g2-dc3 python3[21209]: 2026-12-29T12:31:35.134139+00:00 COMMAND: install -d -o clickhouse -g clickhouse -m 750 /mnt/g2-chaos-raid-lab/format_schemas
+Dec 29 12:31:35 g2-dc3 python3[21209]: 2026-12-29T12:31:35.151628+00:00 COMMAND: install -d -o clickhouse -g clickhouse -m 750 /mnt/g2-chaos-raid-lab/access
+Dec 29 12:31:35 g2-dc3 python3[21209]: 2026-12-29T12:31:35.169856+00:00 NEW STORAGE READY
+Dec 29 12:31:35 g2-dc3 python3[21209]: 2026-12-29T12:31:35.472909+00:00 COMMAND: systemd-run --unit g2-disk4-target-clickhouse --uid=clickhouse --gid=clickhouse --property=Restart=no --property=MemoryMax=1280M --property=CPUQuota=100% --property=LimitNOFILE=65536 --property=ProtectSystem=strict --property=ReadWritePaths=/mnt/g2-chaos-raid-lab --property=PrivateTmp=yes --property=IPAddressDeny=any --property=IPAddressAllow=127.0.0.0/8 10.22.1.10/32 10.22.3.10/32 /usr/bin/clickhouse server --config-file=/etc/itmo-g2-disk4-target/config.xml
+Dec 29 12:31:35 g2-dc3 systemd-run[21539]: Running as unit: g2-disk4-target-clickhouse.service; invocation ID: 0ec9e2dae1c848fb82d0d444c49cdecc
+Dec 29 12:31:35 g2-dc3 python3[21541]: Code: 210. DB::NetException: Connection refused (127.0.0.1:19000). (NETWORK_ERROR)
+Dec 29 12:31:37 g2-dc3 python3[21209]: 2026-12-29T12:31:37.916422+00:00 TARGET CLICKHOUSE READY
+Dec 29 12:31:39 g2-dc3 python3[21209]: 2026-12-29T12:31:39.571181+00:00 Removing inactive target replica metadata
+Dec 29 12:31:40 g2-dc3 python3[21209]: 2026-12-29T12:31:40.808174+00:00 CREATING REPLICA ON NEW STORAGE
+Dec 29 12:31:41 g2-dc3 python3[21209]: 2026-12-29T12:31:41.527702+00:00 SYNC REPLICA START
+Dec 29 12:31:42 g2-dc3 python3[21209]: 2026-12-29T12:31:42.496448+00:00 SYNC REPLICA COMPLETE
+Dec 29 12:31:42 g2-dc3 python3[21209]: 2026-12-29T12:31:42.834275+00:00 DATA CHECK: 150000        150000        0        149999        0
+Dec 29 12:31:42 g2-dc3 python3[21209]: 2026-12-29T12:31:42.834412+00:00 DATA CHECK OK
+Dec 29 12:31:42 g2-dc3 python3[21209]: 2026-12-29T12:31:42.834623+00:00 ROLLBACK OK: g2-disk4-missing-1798545837501394101
+Dec 29 12:31:42 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Deactivated successfully.
+Dec 29 12:31:42 g2-dc3 systemd[1]: g2-disk4-missing-1798545837501394101.service: Consumed 2.385s CPU time, 51.6M memory peak.
+=== RAID STATUS ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdf[4] sde[2] sdd[1] sdc[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== STORAGE ===
+TARGET                 SOURCE                                    FSTYPE OPTIONS
+/mnt/g2-chaos-raid-lab /dev/mapper/vg_chaos_lab_20261229-lv_data xfs    rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,sunit=1024,swidth=3072,noquota
+=== TEST CLICKHOUSE ===
+active
+=== RECOVERY STATE ===
+ROLLBACK STATE: CLEAN

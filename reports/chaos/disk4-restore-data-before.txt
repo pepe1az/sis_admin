@@ -1,0 +1,26 @@
+========== DC1 ==========
+100000	100000	0	99999	4999950000	49999500000	0
+Row 1:
+──────
+replica_name:       disk4_lab_dc1
+is_readonly:        0
+is_session_expired: 0
+total_replicas:     2
+active_replicas:    2
+absolute_delay:     0
+queue_size:         0
+zookeeper_path:     /clickhouse/chaos/disk4-restore-20261229/shard1
+all_0_0_0	/var/lib/itmo-g2-disk4-source/clickhouse/store/328/328b15e8-4631-43a7-9a19-a69e4b28f324/all_0_0_0/	100000
+========== DC3 ==========
+100000	100000	0	99999	4999950000	49999500000	0
+Row 1:
+──────
+replica_name:       disk4_lab_dc3
+is_readonly:        0
+is_session_expired: 0
+total_replicas:     2
+active_replicas:    2
+absolute_delay:     0
+queue_size:         0
+zookeeper_path:     /clickhouse/chaos/disk4-restore-20261229/shard1
+all_0_0_0	/mnt/g2-chaos-raid-lab/clickhouse/store/dca/dca8bf05-c2c5-40e2-b7ca-4036a168878f/all_0_0_0/	100000

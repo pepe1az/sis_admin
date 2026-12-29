@@ -1,0 +1,13 @@
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 56   g2-dc3      running
+ 57   g2-dc2      running
+
+=== FREE SPACE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        99G   75G   19G  80% /
+=== ACTIVE FAULT ===
+HOST: OK
