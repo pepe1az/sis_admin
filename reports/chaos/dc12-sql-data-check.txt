@@ -1,0 +1,73 @@
+
+===== ch1r1 / SHARD 1 =====
+Total records: 23400
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+Applied unconfirmed: 200
+
+===== ch1r2 / SHARD 1 =====
+Total records: 23400
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+Applied unconfirmed: 200
+REPLICAS IDENTICAL: True
+
+===== ch2r1 / SHARD 2 =====
+Total records: 23400
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+Applied unconfirmed: 200
+
+===== ch2r2 / SHARD 2 =====
+Total records: 23400
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+Applied unconfirmed: 200
+REPLICAS IDENTICAL: True
+
+===== ch3r1 / SHARD 3 =====
+Total records: 23400
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+Applied unconfirmed: 200
+
+===== ch3r2 / SHARD 3 =====
+Total records: 23400
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+Applied unconfirmed: 200
+REPLICAS IDENTICAL: True
+
+===== UNCERTAIN BATCHES =====
+Round 27: 300/300 records present
+Round 28: 300/300 records present
+
+===== FINAL RESULT =====
+Baseline records: 30000
+Confirmed records: 39600
+Unconfirmed records: 600
+Applied unconfirmed: 600
+Missing baseline: 0
+Missing confirmed: 0
+Total unique records: 70200
+Unexpected IDs: 0
+Invalid baseline reads: 0
+DATA CHECK OK: True

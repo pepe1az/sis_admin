@@ -1,0 +1,69 @@
+========== DC1 ==========
+2026-12-29T09:06:11.063040+00:00
+zk_version	v26.8.47.5-lts-0fc40a59a74ae2c2d9c12b721627df32e2f683ac
+zk_avg_latency	4
+zk_max_latency	23485
+zk_min_latency	0
+zk_packets_received	1227426
+zk_packets_sent	1228539
+zk_num_alive_connections	5
+zk_outstanding_requests	0
+zk_server_state	leader
+zk_znode_count	230
+zk_watch_count	15
+zk_ephemerals_count	12
+zk_approximate_data_size	49590
+zk_key_arena_size	0
+zk_latest_snapshot_size	9183
+zk_open_file_descriptor_count	89
+zk_max_file_descriptor_count	1048576
+zk_leader_uptime	249509264
+zk_sum_leader_unavailable_time	379559
+zk_cnt_leader_unavailable_time	2
+zk_sum_election_time	378643
+zk_cnt_election_time	2
+zk_learners	2
+zk_followers	2
+zk_synced_followers	2
+zk_synced_non_voting_followers	0
+
+========== DC2 ==========
+2026-12-29T09:06:13.075734+00:00
+zk_version	v26.8.47.5-lts-0fc40a59a74ae2c2d9c12b721627df32e2f683ac
+zk_avg_latency	0
+zk_max_latency	0
+zk_min_latency	0
+zk_packets_received	0
+zk_packets_sent	0
+zk_num_alive_connections	0
+zk_outstanding_requests	0
+zk_server_state	follower
+zk_znode_count	230
+zk_watch_count	0
+zk_ephemerals_count	12
+zk_approximate_data_size	49590
+zk_key_arena_size	0
+zk_latest_snapshot_size	4774
+zk_open_file_descriptor_count	68
+zk_max_file_descriptor_count	1048576
+
+========== DC3 ==========
+2026-12-29T09:06:15.351543+00:00
+zk_version	v26.8.47.5-lts-0fc40a59a74ae2c2d9c12b721627df32e2f683ac
+zk_avg_latency	17
+zk_max_latency	4468
+zk_min_latency	0
+zk_packets_received	33484
+zk_packets_sent	33666
+zk_num_alive_connections	1
+zk_outstanding_requests	0
+zk_server_state	follower
+zk_znode_count	230
+zk_watch_count	3
+zk_ephemerals_count	12
+zk_approximate_data_size	49590
+zk_key_arena_size	0
+zk_latest_snapshot_size	4774
+zk_open_file_descriptor_count	72
+zk_max_file_descriptor_count	1048576
+
