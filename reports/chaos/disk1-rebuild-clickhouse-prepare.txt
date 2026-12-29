@@ -1,0 +1,31 @@
+MD_UUID=e77d275e:093a1dd2:6eda9d38:21ca83a2
+=== PREFLIGHT OK ===
+=== START TEST CLICKHOUSE ===
+=== WAIT FOR CLICKHOUSE ===
+Running as unit: g2-chaos-lab-clickhouse.service; invocation ID: ec8d489c16a845d7b10eb46151121acb
+Dec 29 10:34:35 g2-dc3 systemd[1]: Started g2-chaos-lab-clickhouse.service - [systemd-run] /usr/bin/clickhouse server --config-file=/etc/itmo-g2-chaos-lab/config.xml.
+Dec 29 10:34:35 g2-dc3 clickhouse[6268]: Processing configuration file '/etc/itmo-g2-chaos-lab/config.xml'.
+Dec 29 10:34:36 g2-dc3 clickhouse[6268]: 2026.12.29 10:34:36.013934 [ 6268 ] {} <Warning> Application: Logging to console but received signal to close log file (ignoring).
+Dec 29 10:34:36 g2-dc3 clickhouse[6277]: 2026.12.29 10:34:36.981688 [ 6277 ] {} <Warning> Context: Maximum number of threads is lower than 30000. There could be problems with handling a lot of simultaneous queries.
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 2026.12.29 10:34:37.052855 [ 6277 ] {} <Warning> Access(local_directory): File /mnt/g2-chaos-raid-lab/access/users.list doesn't exist
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 2026.12.29 10:34:37.052855 [ 6277 ] {} <Warning> Access(local_directory): Recovering lists in directory /mnt/g2-chaos-raid-lab/access/
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 2026.12.29 10:34:37.114057 [ 6277 ] {} <Warning> Context: Linux transparent hugepages are set to "always". Check /sys/kernel/mm/transparent_hugepage/enabled
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 2026.12.29 10:34:37.115924 [ 6277 ] {} <Warning> Context: Delay accounting is not enabled, OSIOWaitMicroseconds will not be gathered. You can enable it using `sudo sh -c 'echo 1 > /proc/sys/kernel/task_delayacct'` or by using sysctl.
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 2026.12.29 10:34:37.201895 [ 6277 ] {} <Error> Application: Code: 36. DB::Exception: The value of 'number_of_free_entries_in_pool_to_execute_optimize_entire_partition' setting (25) (default values are defined in <merge_tree> section of config.xml or the value can be specified per table in SETTINGS section of CREATE TABLE query) is greater than the value of 'background_pool_size'*'background_merges_mutations_concurrency_ratio' (24) (the value is defined in users.xml for default profile). This indicates incorrect configuration because the maximum size of merge will be always lowered. (BAD_ARGUMENTS), Stack trace (when copying this message, always include the lines below):
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 0. DB::Exception::Exception(DB::Exception::MessageMasked&&, int, bool) @ 0x000000001732332a
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 1. DB::Exception::Exception(String&&, int, String, bool) @ 0x0000000010e6e292
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 2. DB::Exception::Exception(PreformattedMessage&&, int) @ 0x0000000010e6db06
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 3. DB::Exception::Exception<unsigned long const&, unsigned long&>(int, FormatStringHelperImpl<std::type_identity<unsigned long const&>::type, std::type_identity<unsigned long&>::type>, unsigned long const&, unsigned long&) @ 0x0000000015cb10f6
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 4. DB::MergeTreeSettingsImpl::sanityCheck(unsigned long, bool) const @ 0x000000001e7d3f4f
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 5. DB::Server::main(std::vector<String, std::allocator<String>> const&) @ 0x0000000017833ec4
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 6. Poco::Util::Application::run() @ 0x0000000024fd5f31
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 7. DB::Server::run() @ 0x0000000017816410
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 8. mainEntryClickHouseServer(int, char**) @ 0x00000000178159ca
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 9. main @ 0x0000000010e6646f
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 10. ? @ 0x0000000000029ca8
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 11. __libc_start_main @ 0x0000000000029d65
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]: 12. _start @ 0x00000000097fa5ee
+Dec 29 10:34:37 g2-dc3 clickhouse[6277]:  (version 26.8.47.5 (official build))
+Dec 29 10:34:37 g2-dc3 systemd[1]: g2-chaos-lab-clickhouse.service: Main process exited, code=exited, status=36/n/a
+Dec 29 10:34:37 g2-dc3 systemd[1]: g2-chaos-lab-clickhouse.service: Failed with result 'exit-code'.
+Dec 29 10:34:37 g2-dc3 systemd[1]: g2-chaos-lab-clickhouse.service: Consumed 1.274s CPU time, 120.7M memory peak.

@@ -1,0 +1,47 @@
+SCSI PREFLIGHT OK
+=== PREPARE g2-chaos-raid-a ===
+Device attached successfully
+
+=== PREPARE g2-chaos-raid-b ===
+Device attached successfully
+
+=== PREPARE g2-chaos-raid-c ===
+Formatting '/var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-c.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=1073741824 lazy_refcounts=off refcount_bits=16
+Device attached successfully
+
+=== PREPARE g2-chaos-raid-d ===
+Formatting '/var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-d.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=1073741824 lazy_refcounts=off refcount_bits=16
+Device attached successfully
+
+=== PREPARE g2-chaos-raid-e ===
+Formatting '/var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-e.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=1073741824 lazy_refcounts=off refcount_bits=16
+Device attached successfully
+
+=== PREPARE g2-chaos-raid-f ===
+Formatting '/var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-f.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=1073741824 lazy_refcounts=off refcount_bits=16
+Device attached successfully
+
+=== ATTACHED DISKS ===
+ Type   Device   Target   Source
+------------------------------------------------------------------------------------------------
+ file   disk     vda      /var/lib/libvirt/images/itmo-g2/g2-dc3/root.qcow2
+ file   disk     vdb      /var/lib/libvirt/images/itmo-g2/g2-dc3/data1.qcow2
+ file   disk     vdc      /var/lib/libvirt/images/itmo-g2/g2-dc3/data2.qcow2
+ file   disk     vdd      /var/lib/libvirt/images/itmo-g2/g2-dc3/data3.qcow2
+ file   disk     vde      /var/lib/libvirt/images/itmo-g2/g2-dc3/data4.qcow2
+ file   disk     vdf      /var/lib/libvirt/images/itmo-g2/g2-dc3/data5.qcow2
+ file   disk     vdg      /var/lib/libvirt/images/itmo-g2/g2-dc3/data6.qcow2
+ file   disk     vdh      /var/lib/libvirt/images/itmo-g2/g2-dc3/data7.qcow2
+ file   disk     vdi      /var/lib/libvirt/images/itmo-g2/g2-dc3/data8.qcow2
+ file   cdrom    sda      /var/lib/libvirt/images/itmo-g2/g2-dc3/seed.iso
+ file   disk     sdb      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-a.qcow2
+ file   disk     sdc      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-b.qcow2
+ file   disk     sdd      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-c.qcow2
+ file   disk     sde      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-d.qcow2
+ file   disk     sdf      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-e.qcow2
+ file   disk     sdg      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-f.qcow2
+
+=== FREE SPACE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        99G   71G   23G  76% /
+SCSI ATTACH COMPLETE

@@ -1,0 +1,93 @@
+=== BLOCK DEVICES ===
+NAME                 PATH                          SIZE TYPE  FSTYPE            MOUNTPOINTS SERIAL
+sda                  /dev/sda                        1G disk                                g2-chaos-raid-a
+sdb                  /dev/sdb                        1G disk                                g2-chaos-raid-b
+sdc                  /dev/sdc                        1G disk                                g2-chaos-raid-c
+sdd                  /dev/sdd                        1G disk                                g2-chaos-raid-d
+sde                  /dev/sde                        1G disk                                g2-chaos-raid-e
+sdf                  /dev/sdf                        1G disk                                g2-chaos-raid-f
+sr0                  /dev/sr0                      368K rom   iso9660                       QM00001
+vda                  /dev/vda                       12G disk                                g2-dc3-root
+├─vda1               /dev/vda1                    11.9G part  ext4              /           
+├─vda14              /dev/vda14                      3M part                                
+└─vda15              /dev/vda15                    124M part  vfat              /boot/efi   
+vdb                  /dev/vdb                        5G disk  linux_raid_member             g2-dc3-data1
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdc                  /dev/vdc                        5G disk  linux_raid_member             g2-dc3-data2
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdd                  /dev/vdd                        5G disk  linux_raid_member             g2-dc3-data3
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vde                  /dev/vde                        5G disk  linux_raid_member             g2-dc3-data4
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdf                  /dev/vdf                        5G disk  linux_raid_member             g2-dc3-data5
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdg                  /dev/vdg                        5G disk  linux_raid_member             g2-dc3-data6
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdh                  /dev/vdh                        5G disk  linux_raid_member             g2-dc3-data7
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdi                  /dev/vdi                        5G disk  linux_raid_member             g2-dc3-data8
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+=== DISK IDENTIFIERS ===
+total 0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 ata-QEMU_DVD-ROM_QM00001 -> ../../sr0
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-name-vg_ch2r2-lv_data -> ../../dm-0
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-name-vg_ch3r1-lv_data -> ../../dm-1
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-uuid-LVM-BofCEXiKCgFEvcy8Sc4mAzONR11hW2tCe5ceMGFPp4tdeJDRcwJBIXEFwkEHmQ3P -> ../../dm-1
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-uuid-LVM-RrdZEtWUG85Po3Y803devrq3vsobWgz9HEUt2Qz2gBVZg1wicYmNqAUf9x01azIi -> ../../dm-0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 lvm-pv-uuid-1IRZt7-fyQ3-2kGr-gbwP-FkAz-HJsG-d0YR4q -> ../../md0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 lvm-pv-uuid-xI4tMX-XD6X-5o5k-5brr-HT4f-rr3A-yu4rEO -> ../../md1
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-name-g2-dc3:0 -> ../../md0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-name-g2-dc3:1 -> ../../md1
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-uuid-743702cb:c50f5b05:a02b00d6:f8a19372 -> ../../md0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-uuid-dbd53c4a:922454df:8602ab9e:1d3d2960 -> ../../md1
+lrwxrwxrwx 1 root root  9 Dec 29 10:26 scsi-0QEMU_QEMU_HARDDISK_g2-chaos-raid-a -> ../../sda
+lrwxrwxrwx 1 root root  9 Dec 29 10:26 scsi-0QEMU_QEMU_HARDDISK_g2-chaos-raid-b -> ../../sdb
+lrwxrwxrwx 1 root root  9 Dec 29 10:26 scsi-0QEMU_QEMU_HARDDISK_g2-chaos-raid-c -> ../../sdc
+lrwxrwxrwx 1 root root  9 Dec 29 10:26 scsi-0QEMU_QEMU_HARDDISK_g2-chaos-raid-d -> ../../sdd
+lrwxrwxrwx 1 root root  9 Dec 29 10:26 scsi-0QEMU_QEMU_HARDDISK_g2-chaos-raid-e -> ../../sde
+lrwxrwxrwx 1 root root  9 Dec 29 10:26 scsi-0QEMU_QEMU_HARDDISK_g2-chaos-raid-f -> ../../sdf
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data1 -> ../../vdb
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data2 -> ../../vdc
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data3 -> ../../vdd
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data4 -> ../../vde
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data5 -> ../../vdf
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data6 -> ../../vdg
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data7 -> ../../vdh
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data8 -> ../../vdi
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-root -> ../../vda
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 virtio-g2-dc3-root-part1 -> ../../vda1
+lrwxrwxrwx 1 root root 11 Dec 29 09:20 virtio-g2-dc3-root-part14 -> ../../vda14
+lrwxrwxrwx 1 root root 11 Dec 29 09:20 virtio-g2-dc3-root-part15 -> ../../vda15
+=== EXISTING ARRAYS ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== TEST DISK SIGNATURES ===
+=== g2-chaos-raid-a -> /dev/sda ===
+1073741824
+=== g2-chaos-raid-b -> /dev/sdb ===
+1073741824
+=== g2-chaos-raid-c -> /dev/sdc ===
+1073741824
+=== g2-chaos-raid-d -> /dev/sdd ===
+1073741824
+=== g2-chaos-raid-e -> /dev/sde ===
+1073741824
+=== g2-chaos-raid-f -> /dev/sdf ===
+1073741824
+TEST DISKS VERIFIED

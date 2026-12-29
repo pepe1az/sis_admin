@@ -1,0 +1,11 @@
+2026-12-29T11:18:35.092685+00:00 PREFLIGHT OK: profile=fast
+2026-12-29T11:18:35.092824+00:00 ARRAY: /dev/md/g2-chaos-lab, UUID=e77d275e:093a1dd2:6eda9d38:21ca83a2
+2026-12-29T11:18:35.093684+00:00 MEMBERS: ['/dev/sdb', '/dev/sdc', '/dev/sdd', '/dev/sde']
+2026-12-29T11:18:35.093690+00:00 OLD: /dev/sdb
+2026-12-29T11:18:35.093707+00:00 NEW: /dev/sdf
+2026-12-29T11:18:35.093727+00:00 SPEED MIN/MAX: 5000/50000 KiB/s
+=== FREE SPACE ===
+Filesystem                                 Size  Used Avail Use% Mounted on
+/dev/mapper/vg_chaos_lab_20261229-lv_data  1.5G  350M  1.1G  24% /mnt/g2-chaos-raid-lab
+=== BACKGROUND MERGES ===
+READY FOR FAST EXPERIMENT

@@ -1,0 +1,9 @@
+=== CREATE g2-chaos-raid-a ===
+Formatting '/var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-a.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=1073741824 lazy_refcounts=off refcount_bits=16
+Device attached successfully
+
+=== CREATE g2-chaos-raid-b ===
+Formatting '/var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-b.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=off compression_type=zlib size=1073741824 lazy_refcounts=off refcount_bits=16
+
+error: Failed to attach device from /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-b.xml
+error: internal error: No more available PCI slots

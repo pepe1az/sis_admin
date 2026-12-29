@@ -1,0 +1,49 @@
+=== VM STATUS ===
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 56   g2-dc3      running
+ 57   g2-dc2      running
+
+=== DC3 DISKS ===
+ Type   Device   Target   Source
+------------------------------------------------------------------------------
+ file   disk     vda      /var/lib/libvirt/images/itmo-g2/g2-dc3/root.qcow2
+ file   disk     vdb      /var/lib/libvirt/images/itmo-g2/g2-dc3/data1.qcow2
+ file   disk     vdc      /var/lib/libvirt/images/itmo-g2/g2-dc3/data2.qcow2
+ file   disk     vdd      /var/lib/libvirt/images/itmo-g2/g2-dc3/data3.qcow2
+ file   disk     vde      /var/lib/libvirt/images/itmo-g2/g2-dc3/data4.qcow2
+ file   disk     vdf      /var/lib/libvirt/images/itmo-g2/g2-dc3/data5.qcow2
+ file   disk     vdg      /var/lib/libvirt/images/itmo-g2/g2-dc3/data6.qcow2
+ file   disk     vdh      /var/lib/libvirt/images/itmo-g2/g2-dc3/data7.qcow2
+ file   disk     vdi      /var/lib/libvirt/images/itmo-g2/g2-dc3/data8.qcow2
+ file   cdrom    sda      /var/lib/libvirt/images/itmo-g2/g2-dc3/seed.iso
+
+=== DC3 RESOURCES ===
+Id:             56
+Name:           g2-dc3
+UUID:           afae5b16-1d84-586a-a31a-ab7ab4c3995e
+OS Type:        hvm
+State:          running
+CPU(s):         2
+CPU time:       978.1s
+Max memory:     4194304 KiB
+Used memory:    4194304 KiB
+Persistent:     yes
+Autostart:      enable
+Managed save:   no
+Security model: apparmor
+Security DOI:   0
+Security label: libvirt-afae5b16-1d84-586a-a31a-ab7ab4c3995e (enforcing)
+
+=== FREE RAM ===
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi        11Gi       197Mi       114Mi       4.7Gi       4.4Gi
+Swap:          4.5Gi       762Mi       3.8Gi
+=== FREE DISK SPACE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        99G   71G   23G  76% /
+=== ACTIVE FAULT ===
+HOST: OK

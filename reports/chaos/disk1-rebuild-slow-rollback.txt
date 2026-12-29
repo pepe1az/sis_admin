@@ -1,0 +1,169 @@
+=== RECOVERY JOURNAL ===
+Dec 29 10:56:55 g2-dc3 systemd[1]: Started g2-disk1-rebuild-slow-1798541815096024177.timer - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk1-rebuild-lab --rollback --expected-id g2-disk1-rebuild-slow-1798541815096024177.
+Dec 29 10:57:15 g2-dc3 systemd[1]: Started g2-disk1-rebuild-slow-1798541815096024177.service - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk1-rebuild-lab --rollback --expected-id g2-disk1-rebuild-slow-1798541815096024177.
+Dec 29 10:57:15 g2-dc3 python3[7560]: 2026-12-29T10:57:15.928375+00:00 ADD NEW DISK: /dev/sde
+Dec 29 10:57:15 g2-dc3 python3[7560]: 2026-12-29T10:57:15.928446+00:00 COMMAND: mdadm --manage /dev/md/g2-chaos-lab --add /dev/sde
+Dec 29 10:57:15 g2-dc3 python3[7577]: mdadm: added /dev/sde
+Dec 29 10:57:15 g2-dc3 python3[7560]: 2026-12-29T10:57:15.996864+00:00 NEW DISK ADDED
+Dec 29 10:57:15 g2-dc3 python3[7560]: 2026-12-29T10:57:15.999708+00:00 REBUILD  action=recover completed=0 / 2093056 speed=0
+Dec 29 10:57:18 g2-dc3 python3[7560]: 2026-12-29T10:57:18.001945+00:00 REBUILD  action=recover completed=0 / 2093056 speed=6272
+Dec 29 10:57:20 g2-dc3 python3[7560]: 2026-12-29T10:57:20.004555+00:00 REBUILD  action=recover completed=0 / 2093056 speed=5760
+Dec 29 10:57:22 g2-dc3 python3[7560]: 2026-12-29T10:57:22.008984+00:00 REBUILD  action=recover completed=53248 / 2093056 speed=5504
+Dec 29 10:57:24 g2-dc3 python3[7560]: 2026-12-29T10:57:24.010809+00:00 REBUILD  action=recover completed=53248 / 2093056 speed=5344
+Dec 29 10:57:26 g2-dc3 python3[7560]: 2026-12-29T10:57:26.013621+00:00 REBUILD  action=recover completed=53248 / 2093056 speed=5324
+Dec 29 10:57:28 g2-dc3 python3[7560]: 2026-12-29T10:57:28.015980+00:00 REBUILD  action=recover completed=113664 / 2093056 speed=5034
+Dec 29 10:57:30 g2-dc3 python3[7560]: 2026-12-29T10:57:30.017435+00:00 REBUILD  action=recover completed=113664 / 2093056 speed=5229
+Dec 29 10:57:32 g2-dc3 python3[7560]: 2026-12-29T10:57:32.019159+00:00 REBUILD  action=recover completed=113664 / 2093056 speed=5088
+Dec 29 10:57:34 g2-dc3 python3[7560]: 2026-12-29T10:57:34.021090+00:00 REBUILD  action=recover completed=169984 / 2093056 speed=5077
+Dec 29 10:57:36 g2-dc3 python3[7560]: 2026-12-29T10:57:36.024292+00:00 REBUILD  action=recover completed=169984 / 2093056 speed=5087
+Dec 29 10:57:38 g2-dc3 python3[7560]: 2026-12-29T10:57:38.026696+00:00 REBUILD  action=recover completed=207104 / 2093056 speed=4718
+Dec 29 10:57:40 g2-dc3 python3[7560]: 2026-12-29T10:57:40.030879+00:00 REBUILD  action=recover completed=207104 / 2093056 speed=4901
+Dec 29 10:57:42 g2-dc3 python3[7560]: 2026-12-29T10:57:42.032412+00:00 REBUILD  action=recover completed=207104 / 2093056 speed=5129
+Dec 29 10:57:44 g2-dc3 python3[7560]: 2026-12-29T10:57:44.035099+00:00 REBUILD  action=recover completed=207104 / 2093056 speed=4763
+Dec 29 10:57:46 g2-dc3 python3[7560]: 2026-12-29T10:57:46.036821+00:00 REBUILD  action=recover completed=274128 / 2093056 speed=5111
+Dec 29 10:57:48 g2-dc3 python3[7560]: 2026-12-29T10:57:48.038816+00:00 REBUILD  action=recover completed=274128 / 2093056 speed=4792
+Dec 29 10:57:50 g2-dc3 python3[7560]: 2026-12-29T10:57:50.040657+00:00 REBUILD  action=recover completed=274128 / 2093056 speed=5112
+Dec 29 10:57:52 g2-dc3 python3[7560]: 2026-12-29T10:57:52.042467+00:00 REBUILD  action=recover completed=347648 / 2093056 speed=5255
+Dec 29 10:57:54 g2-dc3 python3[7560]: 2026-12-29T10:57:54.046303+00:00 REBUILD  action=recover completed=347648 / 2093056 speed=5172
+Dec 29 10:57:56 g2-dc3 python3[7560]: 2026-12-29T10:57:56.048388+00:00 REBUILD  action=recover completed=399104 / 2093056 speed=5107
+Dec 29 10:57:58 g2-dc3 python3[7560]: 2026-12-29T10:57:58.052081+00:00 REBUILD  action=recover completed=399104 / 2093056 speed=5148
+Dec 29 10:58:00 g2-dc3 python3[7560]: 2026-12-29T10:58:00.054301+00:00 REBUILD  action=recover completed=399104 / 2093056 speed=5071
+Dec 29 10:58:02 g2-dc3 python3[7560]: 2026-12-29T10:58:02.056346+00:00 REBUILD  action=recover completed=445184 / 2093056 speed=5054
+Dec 29 10:58:04 g2-dc3 python3[7560]: 2026-12-29T10:58:04.058274+00:00 REBUILD  action=recover completed=445184 / 2093056 speed=5072
+Dec 29 10:58:06 g2-dc3 python3[7560]: 2026-12-29T10:58:06.061549+00:00 REBUILD  action=recover completed=445184 / 2093056 speed=5059
+Dec 29 10:58:08 g2-dc3 python3[7560]: 2026-12-29T10:58:08.063719+00:00 REBUILD  action=recover completed=506880 / 2093056 speed=5316
+Dec 29 10:58:10 g2-dc3 python3[7560]: 2026-12-29T10:58:10.065375+00:00 REBUILD  action=recover completed=506880 / 2093056 speed=5232
+Dec 29 10:58:12 g2-dc3 python3[7560]: 2026-12-29T10:58:12.067809+00:00 REBUILD  action=recover completed=506880 / 2093056 speed=5096
+Dec 29 10:58:14 g2-dc3 python3[7560]: 2026-12-29T10:58:14.071120+00:00 REBUILD  action=recover completed=571648 / 2093056 speed=5248
+Dec 29 10:58:16 g2-dc3 python3[7560]: 2026-12-29T10:58:16.073894+00:00 REBUILD  action=recover completed=571648 / 2093056 speed=5372
+Dec 29 10:58:18 g2-dc3 python3[7560]: 2026-12-29T10:58:18.076089+00:00 REBUILD  action=recover completed=602624 / 2093056 speed=5097
+Dec 29 10:58:20 g2-dc3 python3[7560]: 2026-12-29T10:58:20.077883+00:00 REBUILD  action=recover completed=602624 / 2093056 speed=5212
+Dec 29 10:58:22 g2-dc3 python3[7560]: 2026-12-29T10:58:22.080374+00:00 REBUILD  action=recover completed=602624 / 2093056 speed=5221
+Dec 29 10:58:24 g2-dc3 python3[7560]: 2026-12-29T10:58:24.084212+00:00 REBUILD  action=recover completed=664064 / 2093056 speed=5176
+Dec 29 10:58:26 g2-dc3 python3[7560]: 2026-12-29T10:58:26.085800+00:00 REBUILD  action=recover completed=664064 / 2093056 speed=5202
+Dec 29 10:58:28 g2-dc3 python3[7560]: 2026-12-29T10:58:28.088730+00:00 REBUILD  action=recover completed=664064 / 2093056 speed=5176
+Dec 29 10:58:30 g2-dc3 python3[7560]: 2026-12-29T10:58:30.090608+00:00 REBUILD  action=recover completed=725504 / 2093056 speed=5087
+Dec 29 10:58:32 g2-dc3 python3[7560]: 2026-12-29T10:58:32.092986+00:00 REBUILD  action=recover completed=725504 / 2093056 speed=5089
+Dec 29 10:58:34 g2-dc3 python3[7560]: 2026-12-29T10:58:34.094786+00:00 REBUILD  action=recover completed=784592 / 2093056 speed=5240
+Dec 29 10:58:36 g2-dc3 python3[7560]: 2026-12-29T10:58:36.096741+00:00 REBUILD  action=recover completed=784592 / 2093056 speed=5203
+Dec 29 10:58:38 g2-dc3 python3[7560]: 2026-12-29T10:58:38.099157+00:00 REBUILD  action=recover completed=784592 / 2093056 speed=5194
+Dec 29 10:58:40 g2-dc3 python3[7560]: 2026-12-29T10:58:40.101159+00:00 REBUILD  action=recover completed=834048 / 2093056 speed=5153
+Dec 29 10:58:42 g2-dc3 python3[7560]: 2026-12-29T10:58:42.104937+00:00 REBUILD  action=recover completed=834048 / 2093056 speed=5097
+Dec 29 10:58:44 g2-dc3 python3[7560]: 2026-12-29T10:58:44.106711+00:00 REBUILD  action=recover completed=834048 / 2093056 speed=5143
+Dec 29 10:58:46 g2-dc3 python3[7560]: 2026-12-29T10:58:46.108884+00:00 REBUILD  action=recover completed=885504 / 2093056 speed=5206
+Dec 29 10:58:48 g2-dc3 python3[7560]: 2026-12-29T10:58:48.110961+00:00 REBUILD  action=recover completed=885504 / 2093056 speed=5019
+Dec 29 10:58:50 g2-dc3 python3[7560]: 2026-12-29T10:58:50.112725+00:00 REBUILD  action=recover completed=958976 / 2093056 speed=5090
+Dec 29 10:58:52 g2-dc3 python3[7560]: 2026-12-29T10:58:52.114457+00:00 REBUILD  action=recover completed=958976 / 2093056 speed=5364
+Dec 29 10:58:54 g2-dc3 python3[7560]: 2026-12-29T10:58:54.116822+00:00 REBUILD  action=recover completed=958976 / 2093056 speed=4976
+Dec 29 10:58:56 g2-dc3 python3[7560]: 2026-12-29T10:58:56.118989+00:00 REBUILD  action=recover completed=984320 / 2093056 speed=5112
+Dec 29 10:58:58 g2-dc3 python3[7560]: 2026-12-29T10:58:58.121346+00:00 REBUILD  action=recover completed=984320 / 2093056 speed=5221
+Dec 29 10:59:00 g2-dc3 python3[7560]: 2026-12-29T10:59:00.124311+00:00 REBUILD  action=recover completed=1036032 / 2093056 speed=4860
+Dec 29 10:59:02 g2-dc3 python3[7560]: 2026-12-29T10:59:02.125997+00:00 REBUILD  action=recover completed=1036032 / 2093056 speed=5043
+Dec 29 10:59:04 g2-dc3 python3[7560]: 2026-12-29T10:59:04.127821+00:00 REBUILD  action=recover completed=1036032 / 2093056 speed=5128
+Dec 29 10:59:06 g2-dc3 python3[7560]: 2026-12-29T10:59:06.129813+00:00 REBUILD  action=recover completed=1097472 / 2093056 speed=5175
+Dec 29 10:59:08 g2-dc3 python3[7560]: 2026-12-29T10:59:08.132108+00:00 REBUILD  action=recover completed=1097472 / 2093056 speed=5120
+Dec 29 10:59:10 g2-dc3 python3[7560]: 2026-12-29T10:59:10.134092+00:00 REBUILD  action=recover completed=1097472 / 2093056 speed=4836
+Dec 29 10:59:12 g2-dc3 python3[7560]: 2026-12-29T10:59:12.136427+00:00 REBUILD  action=recover completed=1141400 / 2093056 speed=4633
+Dec 29 10:59:14 g2-dc3 python3[7560]: 2026-12-29T10:59:14.138410+00:00 REBUILD  action=recover completed=1141400 / 2093056 speed=5099
+Dec 29 10:59:16 g2-dc3 python3[7560]: 2026-12-29T10:59:16.140856+00:00 REBUILD  action=recover completed=1141400 / 2093056 speed=5211
+Dec 29 10:59:18 g2-dc3 python3[7560]: 2026-12-29T10:59:18.142969+00:00 REBUILD  action=recover completed=1225728 / 2093056 speed=5171
+Dec 29 10:59:20 g2-dc3 python3[7560]: 2026-12-29T10:59:20.144759+00:00 REBUILD  action=recover completed=1225728 / 2093056 speed=5191
+Dec 29 10:59:22 g2-dc3 python3[7560]: 2026-12-29T10:59:22.147227+00:00 REBUILD  action=recover completed=1225728 / 2093056 speed=5006
+Dec 29 10:59:24 g2-dc3 python3[7560]: 2026-12-29T10:59:24.148814+00:00 REBUILD  action=recover completed=1276184 / 2093056 speed=5151
+Dec 29 10:59:26 g2-dc3 python3[7560]: 2026-12-29T10:59:26.151028+00:00 REBUILD  action=recover completed=1276184 / 2093056 speed=5146
+Dec 29 10:59:28 g2-dc3 python3[7560]: 2026-12-29T10:59:28.153053+00:00 REBUILD  action=recover completed=1339136 / 2093056 speed=5238
+Dec 29 10:59:30 g2-dc3 python3[7560]: 2026-12-29T10:59:30.154721+00:00 REBUILD  action=recover completed=1339136 / 2093056 speed=5383
+Dec 29 10:59:32 g2-dc3 python3[7560]: 2026-12-29T10:59:32.156701+00:00 REBUILD  action=recover completed=1339136 / 2093056 speed=5193
+Dec 29 10:59:34 g2-dc3 python3[7560]: 2026-12-29T10:59:34.158480+00:00 REBUILD  action=recover completed=1368832 / 2093056 speed=5206
+Dec 29 10:59:36 g2-dc3 python3[7560]: 2026-12-29T10:59:36.297254+00:00 REBUILD  action=recover completed=1368832 / 2093056 speed=5053
+Dec 29 10:59:38 g2-dc3 python3[7560]: 2026-12-29T10:59:38.299426+00:00 REBUILD  action=recover completed=1368832 / 2093056 speed=5127
+Dec 29 10:59:40 g2-dc3 python3[7560]: 2026-12-29T10:59:40.302330+00:00 REBUILD  action=recover completed=1441280 / 2093056 speed=5099
+Dec 29 10:59:42 g2-dc3 python3[7560]: 2026-12-29T10:59:42.304151+00:00 REBUILD  action=recover completed=1441280 / 2093056 speed=5182
+Dec 29 10:59:44 g2-dc3 python3[7560]: 2026-12-29T10:59:44.306484+00:00 REBUILD  action=recover completed=1485312 / 2093056 speed=5517
+Dec 29 10:59:46 g2-dc3 python3[7560]: 2026-12-29T10:59:46.310468+00:00 REBUILD  action=recover completed=1485312 / 2093056 speed=5193
+Dec 29 10:59:48 g2-dc3 python3[7560]: 2026-12-29T10:59:48.313803+00:00 REBUILD  action=recover completed=1485312 / 2093056 speed=5108
+Dec 29 10:59:50 g2-dc3 python3[7560]: 2026-12-29T10:59:50.316130+00:00 REBUILD  action=recover completed=1550080 / 2093056 speed=5087
+Dec 29 10:59:52 g2-dc3 python3[7560]: 2026-12-29T10:59:52.317902+00:00 REBUILD  action=recover completed=1550080 / 2093056 speed=5255
+Dec 29 10:59:54 g2-dc3 python3[7560]: 2026-12-29T10:59:54.320232+00:00 REBUILD  action=recover completed=1550080 / 2093056 speed=5268
+Dec 29 10:59:56 g2-dc3 python3[7560]: 2026-12-29T10:59:56.322160+00:00 REBUILD  action=recover completed=1600512 / 2093056 speed=5097
+Dec 29 10:59:58 g2-dc3 python3[7560]: 2026-12-29T10:59:58.326361+00:00 REBUILD  action=recover completed=1600512 / 2093056 speed=5253
+Dec 29 11:00:00 g2-dc3 python3[7560]: 2026-12-29T11:00:00.328414+00:00 REBUILD  action=recover completed=1600512 / 2093056 speed=5022
+Dec 29 11:00:02 g2-dc3 python3[7560]: 2026-12-29T11:00:02.331410+00:00 REBUILD  action=recover completed=1677824 / 2093056 speed=5275
+Dec 29 11:00:04 g2-dc3 python3[7560]: 2026-12-29T11:00:04.333634+00:00 REBUILD  action=recover completed=1677824 / 2093056 speed=5588
+Dec 29 11:00:06 g2-dc3 python3[7560]: 2026-12-29T11:00:06.335338+00:00 REBUILD  action=recover completed=1677824 / 2093056 speed=5259
+Dec 29 11:00:08 g2-dc3 python3[7560]: 2026-12-29T11:00:08.337146+00:00 REBUILD  action=recover completed=1712640 / 2093056 speed=5279
+Dec 29 11:00:10 g2-dc3 python3[7560]: 2026-12-29T11:00:10.339357+00:00 REBUILD  action=recover completed=1712640 / 2093056 speed=4977
+Dec 29 11:00:12 g2-dc3 python3[7560]: 2026-12-29T11:00:12.341804+00:00 REBUILD  action=recover completed=1767424 / 2093056 speed=5063
+Dec 29 11:00:14 g2-dc3 python3[7560]: 2026-12-29T11:00:14.344296+00:00 REBUILD  action=recover completed=1767424 / 2093056 speed=4782
+Dec 29 11:00:16 g2-dc3 python3[7560]: 2026-12-29T11:00:16.345864+00:00 REBUILD  action=recover completed=1767424 / 2093056 speed=5094
+Dec 29 11:00:18 g2-dc3 python3[7560]: 2026-12-29T11:00:18.347811+00:00 REBUILD  action=recover completed=1835120 / 2093056 speed=5008
+Dec 29 11:00:20 g2-dc3 python3[7560]: 2026-12-29T11:00:20.349709+00:00 REBUILD  action=recover completed=1835120 / 2093056 speed=4730
+Dec 29 11:00:22 g2-dc3 python3[7560]: 2026-12-29T11:00:22.351866+00:00 REBUILD  action=recover completed=1835120 / 2093056 speed=4481
+Dec 29 11:00:24 g2-dc3 python3[7560]: 2026-12-29T11:00:24.354540+00:00 REBUILD  action=recover completed=1863936 / 2093056 speed=4992
+Dec 29 11:00:26 g2-dc3 python3[7560]: 2026-12-29T11:00:26.357265+00:00 REBUILD  action=recover completed=1863936 / 2093056 speed=5016
+Dec 29 11:00:28 g2-dc3 python3[7560]: 2026-12-29T11:00:28.358908+00:00 REBUILD  action=recover completed=1863936 / 2093056 speed=4648
+Dec 29 11:00:30 g2-dc3 python3[7560]: 2026-12-29T11:00:30.362634+00:00 REBUILD  action=recover completed=1913248 / 2093056 speed=4421
+Dec 29 11:00:32 g2-dc3 python3[7560]: 2026-12-29T11:00:32.364415+00:00 REBUILD  action=recover completed=1913248 / 2093056 speed=5079
+Dec 29 11:00:34 g2-dc3 python3[7560]: 2026-12-29T11:00:34.367165+00:00 REBUILD  action=recover completed=1913248 / 2093056 speed=5095
+Dec 29 11:00:36 g2-dc3 python3[7560]: 2026-12-29T11:00:36.369833+00:00 REBUILD  action=recover completed=2016336 / 2093056 speed=5190
+Dec 29 11:00:38 g2-dc3 python3[7560]: 2026-12-29T11:00:38.371524+00:00 REBUILD  action=recover completed=2016336 / 2093056 speed=4887
+Dec 29 11:00:40 g2-dc3 python3[7560]: 2026-12-29T11:00:40.462571+00:00 REBUILD  action=recover completed=2016336 / 2093056 speed=4856
+Dec 29 11:00:42 g2-dc3 python3[7560]: 2026-12-29T11:00:42.464110+00:00 REBUILD COMPLETE: RAID HEALTHY [UUUU]
+Dec 29 11:00:42 g2-dc3 python3[7560]: 2026-12-29T11:00:42.464371+00:00 SYSTEM SPEED SETTINGS RESTORED
+Dec 29 11:00:42 g2-dc3 python3[7560]: 2026-12-29T11:00:42.465522+00:00 ROLLBACK OK: g2-disk1-rebuild-slow-1798541815096024177
+Dec 29 11:00:42 g2-dc3 systemd[1]: g2-disk1-rebuild-slow-1798541815096024177.service: Deactivated successfully.
+Dec 29 11:00:42 g2-dc3 systemd[1]: g2-disk1-rebuild-slow-1798541815096024177.timer: Deactivated successfully.
+=== RAID STATUS ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sde[5] sdd[4] sdc[2] sdb[1]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== TEST ARRAY ===
+/dev/md/g2-chaos-lab:
+           Version : 1.2
+     Creation Time : Tue Dec 29 10:28:12 2026
+        Raid Level : raid5
+        Array Size : 3139584 (2.99 GiB 3.21 GB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 4
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Tue Dec 29 11:05:55 2026
+             State : clean 
+    Active Devices : 4
+   Working Devices : 4
+    Failed Devices : 0
+     Spare Devices : 0
+
+            Layout : left-symmetric
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : g2-dc3:g2-chaos-lab  (local to host g2-dc3)
+              UUID : e77d275e:093a1dd2:6eda9d38:21ca83a2
+            Events : 136
+
+    Number   Major   Minor   RaidDevice State
+       5       8       64        0      active sync   /dev/sde
+       1       8       16        1      active sync   /dev/sdb
+       2       8       32        2      active sync   /dev/sdc
+       4       8       48        3      active sync   /dev/sdd
+=== SPEED LIMITS ===
+1000 (system)
+200000 (system)
+=== EXPERIMENT STATE ===
+ROLLBACK STATE: CLEAN

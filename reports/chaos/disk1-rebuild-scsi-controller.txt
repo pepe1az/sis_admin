@@ -1,0 +1,14 @@
+TEMPORARY TARGET VERIFIED
+=== DETACH TEMPORARY DISK ===
+Device detached successfully
+
+=== ATTACH SCSI CONTROLLER ===
+Device attached successfully
+
+=== VERIFY CONTROLLER ===
+<controller type="scsi" index="0" model="virtio-scsi">
+      <alias name="scsi0" />
+      <address type="pci" domain="0x0000" bus="0x0f" slot="0x00" function="0x0" />
+    </controller>
+    
+SCSI CONTROLLER: OK
