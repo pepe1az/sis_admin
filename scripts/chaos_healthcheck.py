@@ -61,7 +61,7 @@ def main():
     if hostname not in TOPOLOGY:
         snapshot["error"] = "Unexpected host: run on a g2-dc VM"
         print(json.dumps(snapshot, ensure_ascii=False, indent=2))
-        return
+        return 1
 
     for name, port, md_device, raid_level in TOPOLOGY[hostname]:
         mount = f"/data/{name}"
@@ -88,12 +88,18 @@ def main():
             and bool(data["disks"]["rows"])
             and all(item["path"].startswith(f"/data/{name}/") for item in data["disks"]["rows"])
             and data["replicas"]["ok"] and bool(data["replicas"]["rows"])
-            and all(row["is_readonly"] == 0 for row in data["replicas"]["rows"])
+            and all(
+                row["is_readonly"] == 0
+                and row["queue_size"] == 0
+                and row["absolute_delay"] == 0
+                for row in data["replicas"]["rows"]
+            )
             for name, data in snapshot["instances"].items()
         )
     )
     print(json.dumps(snapshot, ensure_ascii=False, indent=2))
+    return 0 if snapshot["baseline_ok"] else 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

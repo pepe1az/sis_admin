@@ -149,7 +149,7 @@ def main():
             # The independent timer remains armed in case immediate rollback fails.
             log(f'ERROR APPLY {plan_id}; requesting immediate rollback')
             try:
-                run(str(CHAOS_TOOL), 'rollback', '--expected-id', plan_id, timeout=60)
+                run('systemctl', 'start', '--no-block', plan_id + '.service')
             except Exception as exc:
                 log(f'ERROR immediate rollback {plan_id}: {exc}')
             raise

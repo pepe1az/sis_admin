@@ -84,6 +84,8 @@ def safety_preflight():
         raise RuntimeError(f"Unexpected filesystem: {fstype}")
     if Path("/var/lib/itmo-g2-chaos/active.json").exists():
         raise RuntimeError("Another g2-chaos experiment is active on this VM")
+    if Path("/var/lib/itmo-g2-disk1/active.json").exists():
+        raise RuntimeError("Another disk experiment is active")
     if STATE.exists():
         raise RuntimeError("An unfinished disk4 experiment exists")
     print("PREFLIGHT OK: g2-dc3 /dev/md1 RAID6 [UUUU]; targets vdf, vdg; XFS mounted")

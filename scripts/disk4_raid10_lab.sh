@@ -172,6 +172,11 @@ execute() {
         exit 1
     fi
 
+    if ! systemctl is-active --quiet "$id.timer"; then
+        log "RECOVERY TIMER NOT ACTIVE; no fault applied"
+        exit 1
+    fi
+
     log "RECOVERY TIMER ARMED: $id"
     log "BEGIN PROFILE: $profile"
 
