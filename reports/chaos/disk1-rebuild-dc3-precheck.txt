@@ -1,0 +1,105 @@
+=== HOST ===
+g2-dc3
+=== MEMORY ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.1Gi       2.2Gi       784Ki       739Mi       2.7Gi
+Swap:             0B          0B          0B
+=== BLOCK DEVICES ===
+NAME                 PATH                          SIZE TYPE  FSTYPE            MOUNTPOINTS SERIAL
+sr0                  /dev/sr0                      368K rom   iso9660                       QM00001
+vda                  /dev/vda                       12G disk                                g2-dc3-root
+├─vda1               /dev/vda1                    11.9G part  ext4              /           
+├─vda14              /dev/vda14                      3M part                                
+└─vda15              /dev/vda15                    124M part  vfat              /boot/efi   
+vdb                  /dev/vdb                        5G disk  linux_raid_member             g2-dc3-data1
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdc                  /dev/vdc                        5G disk  linux_raid_member             g2-dc3-data2
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdd                  /dev/vdd                        5G disk  linux_raid_member             g2-dc3-data3
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vde                  /dev/vde                        5G disk  linux_raid_member             g2-dc3-data4
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdf                  /dev/vdf                        5G disk  linux_raid_member             g2-dc3-data5
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdg                  /dev/vdg                        5G disk  linux_raid_member             g2-dc3-data6
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdh                  /dev/vdh                        5G disk  linux_raid_member             g2-dc3-data7
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdi                  /dev/vdi                        5G disk  linux_raid_member             g2-dc3-data8
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+=== DISK IDENTIFIERS ===
+total 0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 ata-QEMU_DVD-ROM_QM00001 -> ../../sr0
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-name-vg_ch2r2-lv_data -> ../../dm-0
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-name-vg_ch3r1-lv_data -> ../../dm-1
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-uuid-LVM-BofCEXiKCgFEvcy8Sc4mAzONR11hW2tCe5ceMGFPp4tdeJDRcwJBIXEFwkEHmQ3P -> ../../dm-1
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 dm-uuid-LVM-RrdZEtWUG85Po3Y803devrq3vsobWgz9HEUt2Qz2gBVZg1wicYmNqAUf9x01azIi -> ../../dm-0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 lvm-pv-uuid-1IRZt7-fyQ3-2kGr-gbwP-FkAz-HJsG-d0YR4q -> ../../md0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 lvm-pv-uuid-xI4tMX-XD6X-5o5k-5brr-HT4f-rr3A-yu4rEO -> ../../md1
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-name-g2-dc3:0 -> ../../md0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-name-g2-dc3:1 -> ../../md1
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-uuid-743702cb:c50f5b05:a02b00d6:f8a19372 -> ../../md0
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 md-uuid-dbd53c4a:922454df:8602ab9e:1d3d2960 -> ../../md1
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data1 -> ../../vdb
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data2 -> ../../vdc
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data3 -> ../../vdd
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data4 -> ../../vde
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data5 -> ../../vdf
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data6 -> ../../vdg
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data7 -> ../../vdh
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-data8 -> ../../vdi
+lrwxrwxrwx 1 root root  9 Dec 29 09:20 virtio-g2-dc3-root -> ../../vda
+lrwxrwxrwx 1 root root 10 Dec 29 09:20 virtio-g2-dc3-root-part1 -> ../../vda1
+lrwxrwxrwx 1 root root 11 Dec 29 09:20 virtio-g2-dc3-root-part14 -> ../../vda14
+lrwxrwxrwx 1 root root 11 Dec 29 09:20 virtio-g2-dc3-root-part15 -> ../../vda15
+=== RAID ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== FREE SPACE ===
+Filesystem                   Type      Size  Used Avail Use% Mounted on
+udev                         devtmpfs  1.9G     0  1.9G   0% /dev
+tmpfs                        tmpfs     393M  780K  392M   1% /run
+/dev/vda1                    ext4       12G  2.4G  8.8G  22% /
+tmpfs                        tmpfs     2.0G     0  2.0G   0% /dev/shm
+tmpfs                        tmpfs     5.0M     0  5.0M   0% /run/lock
+tmpfs                        tmpfs     2.0G     0  2.0G   0% /tmp
+tmpfs                        tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs                        tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/vda15                   vfat      124M  8.9M  115M   8% /boot/efi
+/dev/mapper/vg_ch3r1-lv_data xfs       9.0G  211M  8.8G   3% /data/ch3r1
+/dev/mapper/vg_ch2r2-lv_data xfs       9.0G  211M  8.8G   3% /data/ch2r2
+tmpfs                        tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+tmpfs                        tmpfs     1.0M     0  1.0M   0% /run/credentials/serial-getty@ttyS0.service
+tmpfs                        tmpfs     1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                        tmpfs     393M  4.0K  393M   1% /run/user/1000
+=== RAID SYNC SETTINGS ===
+md0
+1000 (system)
+200000 (system)
+idle
+md1
+1000 (system)
+200000 (system)
+idle
+=== TOOLS ===
+/usr/sbin/mdadm
+/usr/bin/clickhouse
+/usr/bin/clickhouse-client
+=== ACTIVE EXPERIMENTS ===
+DC3: OK

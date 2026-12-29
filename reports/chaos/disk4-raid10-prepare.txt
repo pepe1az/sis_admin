@@ -1,0 +1,114 @@
+=== VERIFY SURVIVING SOURCE REPLICA ===
+0
+=== PREPARE RAID10 ===
+=== VERIFY TEMPORARY RAID5 ===
+MD_UUID=3d1f43d3:e7054448:bf27c458:d5d9e36c
+=== VERIFY TEST DATA ===
+0
+=== REMOVE TARGET TEST REPLICA ===
+=== REMOVE TEMPORARY RAID5 STORAGE ===
+  Logical volume "lv_data" successfully removed.
+  Volume group "vg_chaos_lab_20261229" successfully removed
+  Labels on physical volume "/dev/md/g2-chaos-lab" successfully wiped.
+mdadm: stopped /dev/md/g2-chaos-lab
+=== VERIFY RELEASED TEST DISKS ===
+/dev/sdc: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+/dev/sdd: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+/dev/sde: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+/dev/sdf: 4 bytes were erased at offset 0x00001000 (linux_raid_member): fc 4e 2b a9
+=== CREATE RAID10 ===
+mdadm: array /dev/md/g2-chaos-r10 started.
+=== WAIT FOR RAID10 SYNCHRONIZATION ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid10 sdf[3] sde[2] sdd[1] sdc[0]
+      2093056 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]
+      [>....................]  resync =  4.0% (84480/2093056) finish=0.3min speed=84480K/sec
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid10 sdf[3] sde[2] sdd[1] sdc[0]
+      2093056 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]
+      [=====>...............]  resync = 29.4% (616256/2093056) finish=0.1min speed=123251K/sec
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== WRITE TEST DATA ===
+16+0 records in
+16+0 records out
+16777216 bytes (17 MB, 16 MiB) copied, 4.72293 s, 3.6 MB/s
+16+0 records in
+16+0 records out
+16777216 bytes (17 MB, 16 MiB) copied, 0.179878 s, 93.3 MB/s
+=== RAID10 BASELINE ===
+UUID: 67916b6e:e4d4644b:606da1f3:72b8e19e
+SHA256: 03449f5ee2f6636d7f3fb8f6dbe5ab1c920958a93802872fa4614463dd29cb4a
+=== RAID10 LAYOUT ===
+/dev/sdc SLOT=0
+/dev/sdd SLOT=1
+/dev/sde SLOT=2
+/dev/sdf SLOT=3
+/dev/md/g2-chaos-r10:
+           Version : 1.2
+     Creation Time : Tue Dec 29 12:55:15 2026
+        Raid Level : raid10
+        Array Size : 2093056 (2044.00 MiB 2143.29 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 4
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Tue Dec 29 12:55:29 2026
+             State : clean 
+    Active Devices : 4
+   Working Devices : 4
+    Failed Devices : 0
+     Spare Devices : 0
+
+            Layout : near=2
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : g2-dc3:g2-chaos-r10  (local to host g2-dc3)
+              UUID : 67916b6e:e4d4644b:606da1f3:72b8e19e
+            Events : 19
+
+    Number   Major   Minor   RaidDevice State
+       0       8       32        0      active sync set-A   /dev/sdc
+       1       8       48        1      active sync set-B   /dev/sdd
+       2       8       64        2      active sync set-A   /dev/sde
+       3       8       80        3      active sync set-B   /dev/sdf
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid10 sdf[3] sde[2] sdd[1] sdc[0]
+      2093056 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+RAID10 LAB READY

@@ -1,0 +1,163 @@
+=== LIVE VM CONFIGURATION ===
+MACHINE: {'arch': 'x86_64', 'machine': 'pc-q35-noble'}
+
+=== CONTROLLERS ===
+<controller type="usb" index="0" model="qemu-xhci">
+      <alias name="usb" />
+      <address type="pci" domain="0x0000" bus="0x02" slot="0x00" function="0x0" />
+    </controller>
+    
+<controller type="sata" index="0">
+      <alias name="ide" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x1f" function="0x2" />
+    </controller>
+    
+<controller type="pci" index="0" model="pcie-root">
+      <alias name="pcie.0" />
+    </controller>
+    
+<controller type="pci" index="1" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="1" port="0x10" />
+      <alias name="pci.1" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x0" multifunction="on" />
+    </controller>
+    
+<controller type="pci" index="2" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="2" port="0x11" />
+      <alias name="pci.2" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x1" />
+    </controller>
+    
+<controller type="pci" index="3" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="3" port="0x12" />
+      <alias name="pci.3" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x2" />
+    </controller>
+    
+<controller type="pci" index="4" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="4" port="0x13" />
+      <alias name="pci.4" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x3" />
+    </controller>
+    
+<controller type="pci" index="5" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="5" port="0x14" />
+      <alias name="pci.5" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x4" />
+    </controller>
+    
+<controller type="pci" index="6" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="6" port="0x15" />
+      <alias name="pci.6" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x5" />
+    </controller>
+    
+<controller type="pci" index="7" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="7" port="0x16" />
+      <alias name="pci.7" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x6" />
+    </controller>
+    
+<controller type="pci" index="8" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="8" port="0x17" />
+      <alias name="pci.8" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x02" function="0x7" />
+    </controller>
+    
+<controller type="pci" index="9" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="9" port="0x18" />
+      <alias name="pci.9" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x03" function="0x0" multifunction="on" />
+    </controller>
+    
+<controller type="pci" index="10" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="10" port="0x19" />
+      <alias name="pci.10" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x03" function="0x1" />
+    </controller>
+    
+<controller type="pci" index="11" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="11" port="0x1a" />
+      <alias name="pci.11" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x03" function="0x2" />
+    </controller>
+    
+<controller type="pci" index="12" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="12" port="0x1b" />
+      <alias name="pci.12" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x03" function="0x3" />
+    </controller>
+    
+<controller type="pci" index="13" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="13" port="0x1c" />
+      <alias name="pci.13" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x03" function="0x4" />
+    </controller>
+    
+<controller type="pci" index="14" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="14" port="0x1d" />
+      <alias name="pci.14" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x03" function="0x5" />
+    </controller>
+    
+<controller type="pci" index="15" model="pcie-root-port">
+      <model name="pcie-root-port" />
+      <target chassis="15" port="0x1e" />
+      <alias name="pci.15" />
+      <address type="pci" domain="0x0000" bus="0x00" slot="0x03" function="0x6" />
+    </controller>
+    
+<controller type="virtio-serial" index="0">
+      <alias name="virtio-serial0" />
+      <address type="pci" domain="0x0000" bus="0x03" slot="0x00" function="0x0" />
+    </controller>
+    
+
+=== DISK ADDRESSES ===
+{'dev': 'vda', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x04', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdb', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x05', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdc', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x06', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdd', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x07', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vde', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x08', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdf', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x09', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdg', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x0a', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdh', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x0b', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdi', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x0c', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'vdj', 'bus': 'virtio'} {'type': 'pci', 'domain': '0x0000', 'bus': '0x0f', 'slot': '0x00', 'function': '0x0'}
+{'dev': 'sda', 'bus': 'sata'} {'type': 'drive', 'controller': '0', 'bus': '0', 'target': '0', 'unit': '0'}
+=== ATTACHED DISKS ===
+ Type   Device   Target   Source
+------------------------------------------------------------------------------------------------
+ file   disk     vda      /var/lib/libvirt/images/itmo-g2/g2-dc3/root.qcow2
+ file   disk     vdb      /var/lib/libvirt/images/itmo-g2/g2-dc3/data1.qcow2
+ file   disk     vdc      /var/lib/libvirt/images/itmo-g2/g2-dc3/data2.qcow2
+ file   disk     vdd      /var/lib/libvirt/images/itmo-g2/g2-dc3/data3.qcow2
+ file   disk     vde      /var/lib/libvirt/images/itmo-g2/g2-dc3/data4.qcow2
+ file   disk     vdf      /var/lib/libvirt/images/itmo-g2/g2-dc3/data5.qcow2
+ file   disk     vdg      /var/lib/libvirt/images/itmo-g2/g2-dc3/data6.qcow2
+ file   disk     vdh      /var/lib/libvirt/images/itmo-g2/g2-dc3/data7.qcow2
+ file   disk     vdi      /var/lib/libvirt/images/itmo-g2/g2-dc3/data8.qcow2
+ file   disk     vdj      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-a.qcow2
+ file   cdrom    sda      /var/lib/libvirt/images/itmo-g2/g2-dc3/seed.iso
+
+=== TEST IMAGES ===
+total 416K
+-rw-rw---- 1 libvirt-qemu kvm  193K Dec 29 13:22 disk-a.qcow2
+-rw-r--r-- 1 root         root  249 Dec 29 13:22 disk-a.xml
+-rw-rw---- 1 libvirt-qemu kvm  193K Dec 29 13:22 disk-b.qcow2
+-rw-r--r-- 1 root         root  249 Dec 29 13:22 disk-b.xml
+-rw-r--r-- 1 root         root  12K Dec 29 13:22 domain-before.xml

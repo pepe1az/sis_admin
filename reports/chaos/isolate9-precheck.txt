@@ -1,0 +1,93 @@
+=== HOST ===
+g2-dc2
+=== CHAOS TOOL ===
+usage: g2-chaos [-h] [--dc {dc1,dc2,dc3}] [--peer {dc1,dc2,dc3}]
+                [--seconds SECONDS] [--delay DELAY] [--loss LOSS]
+                [--corrupt CORRUPT] [--reorder REORDER] [--node NODE]
+                [--expected-id EXPECTED_ID]
+                {wan,isolate-zk,asymmetric,mtu,switch,dc,two-dc,rollback}
+
+Bounded network/DC faults. Run as root on router (network) or host
+(switch/DC).
+
+positional arguments:
+  {wan,isolate-zk,asymmetric,mtu,switch,dc,two-dc,rollback}
+
+options:
+  -h, --help            show this help message and exit
+  --dc {dc1,dc2,dc3}
+  --peer {dc1,dc2,dc3}
+  --seconds SECONDS
+  --delay DELAY
+  --loss LOSS
+  --corrupt CORRUPT
+  --reorder REORDER
+  --node NODE
+  --expected-id EXPECTED_ID
+=== NETWORK FAULT IMPLEMENTATION ===
+                parser.error('Network scenarios must run on g2-router')
+            iface = args.dc
+            if args.scenario == 'wan':
+                qdiscs = json.loads(run(['tc', '-j', 'qdisc', 'show', 'dev', iface]))
+                if any(q.get('root') and q.get('handle', '0:') != '0:' for q in qdiscs):
+                    parser.error('Refusing to replace an existing custom root qdisc')
+                rollback.append(['tc', iface])
+                apply += [
+                    ['tc', 'qdisc', 'add', 'dev', iface, 'root', 'handle', '1:', 'prio', 'bands', '3', 'priomap', *(['2'] * 16)],
+                    ['tc', 'qdisc', 'add', 'dev', iface, 'parent', '1:1', 'handle', '10:', 'netem',
+                     'delay', f'{args.delay}ms', '10ms', 'loss', f'{args.loss}%',
+                     'corrupt', f'{args.corrupt}%', 'reorder', f'{args.reorder}%']]
+                for other in networks.values():
+                    if other['name'] not in ['wan', args.dc]:
+                        apply.append(['tc', 'filter', 'add', 'dev', iface, 'protocol', 'ip', 'parent', '1:',
+                                      'prio', '1', 'u32', 'match', 'ip', 'src', other['cidr'],
+                                      'match', 'ip', 'dst', dc['cidr'], 'flowid', '1:1'])
+            else:
+                if 'table inet g2_chaos' in run(['nft', 'list', 'tables']):
+                    parser.error('Existing g2_chaos table; inspect it before retrying')
+                rollback.append(['nft'])
+                if args.scenario == 'isolate-zk':
+                    ipaddress.IPv4Address(args.node)
+                    node = next((n for n in nodes if n['ip'] == args.node and n['role'] == 'clickhouse'), None)
+                    if node is None:
+                        parser.error('--node must be a ClickHouse IP from topology')
+                    if run(['hostname', '-s']) != node['name']:
+                        parser.error('Run isolate-zk on the ClickHouse VM specified by --node')
+                    zk_ips = ', '.join(n['ip'] for n in nodes if (n['role'] == 'zookeeper' or n.get('zookeeper', False)))
+                    if node.get('zookeeper', False):
+                        zk_ips += ', 127.0.0.1'
+                    rules = ('chain output { type filter hook output priority -10; policy accept; '
+                             'ip daddr { ' + zk_ips + ' } tcp dport 2181 drop; } '
+                             'chain input { type filter hook input priority -10; policy accept; '
+                             'ip saddr { ' + zk_ips + ' } tcp sport 2181 drop; }')
+                elif args.scenario == 'asymmetric':
+                    if args.dc == args.peer:
+                        parser.error('--dc and --peer must differ')
+                    rules = f'chain forward {{ type filter hook forward priority -10; policy accept; ip saddr {dc["cidr"]} ip daddr {networks[args.peer]["cidr"]} drop; }}'
+                else:
+                    old_mtu = str(json.loads(run(['ip', '-j', 'link', 'show', iface]))[0]['mtu'])
+                    rollback.append(['ip', 'link', 'set', iface, 'mtu', old_mtu])
+                    apply.append(['ip', 'link', 'set', iface, 'mtu', '576'])
+                    rules = 'chain output { type filter hook output priority -10; policy accept; icmp type destination-unreachable icmp code frag-needed drop; }'
+                rules_path = STATE / 'rules.nft'
+                rules_path.write_text('table inet g2_chaos {\n' + rules.replace('} chain', '}\nchain') + '\n}\n')
+                run(['nft', '-c', '-f', str(rules_path)])
+                apply.append(['nft', '-f', str(rules_path)])
+        ACTIVE.write_text(json.dumps(plan))
+        try:
+            run(['systemd-run', '--unit', plan['id'], f'--on-active={args.seconds}s', '--timer-property=AccuracySec=1s',
+                 '--property=Restart=on-failure', '--property=RestartSec=5s',
+                 '/usr/local/sbin/g2-chaos', 'rollback', '--expected-id', plan['id']])
+        except Exception:
+            ACTIVE.unlink(missing_ok=True)
+            raise
+=== NFT TABLES ===
+table inet g2_zookeeper
+=== KEEPER CONNECTIONS ===
+ESTAB      0      0               10.22.2.10:60494          10.22.2.10:2181  users:(("clickhouse-serv",pid=859,fd=46))
+ESTAB      0      0               10.22.2.10:2181           10.22.1.10:47700 users:(("clickhouse",pid=1996,fd=64))
+ESTAB      0      0               10.22.2.10:2181           10.22.2.10:60494 users:(("clickhouse",pid=1996,fd=71))
+ESTAB      0      0               10.22.2.10:35746          10.22.1.10:2181  users:(("clickhouse-serv",pid=850,fd=67))
+ESTAB      0      0               10.22.2.10:2181           10.22.3.10:45976 users:(("clickhouse",pid=1996,fd=68))
+=== ACTIVE FAULT ===
+OK

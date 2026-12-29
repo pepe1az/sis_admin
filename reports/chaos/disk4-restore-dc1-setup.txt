@@ -1,0 +1,13 @@
+STARTING TEST REPLICA: source
+Running as unit: g2-disk4-source-clickhouse.service; invocation ID: 7c8913c98e70405c9f3b78ec17c7ad14
+Code: 210. DB::NetException: Connection refused (127.0.0.1:19000). (NETWORK_ERROR)
+
+=== STORAGE ===
+default	/var/lib/itmo-g2-disk4-source/clickhouse/
+=== KEEPER ACCESS ===
+2
+=== PORTS ===
+19000 {'127.0.0.1:19000'}
+18123 {'127.0.0.1:18123'}
+19009 {'10.22.1.10:19009'}
+TEST REPLICA READY: source

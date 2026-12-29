@@ -1,0 +1,82 @@
+=== RECOVERY JOURNAL ===
+Dec 29 11:19:15 g2-dc3 systemd[1]: Started g2-disk1-rebuild-fast-1798543155736086746.timer - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk1-rebuild-lab --rollback --expected-id g2-disk1-rebuild-fast-1798543155736086746.
+Dec 29 11:19:36 g2-dc3 systemd[1]: Started g2-disk1-rebuild-fast-1798543155736086746.service - [systemd-run] /usr/bin/python3 /usr/local/sbin/g2-disk1-rebuild-lab --rollback --expected-id g2-disk1-rebuild-fast-1798543155736086746.
+Dec 29 11:19:36 g2-dc3 python3[10303]: 2026-12-29T11:19:36.931221+00:00 ADD NEW DISK: /dev/sdf
+Dec 29 11:19:36 g2-dc3 python3[10303]: 2026-12-29T11:19:36.931338+00:00 COMMAND: mdadm --manage /dev/md/g2-chaos-lab --add /dev/sdf
+Dec 29 11:19:36 g2-dc3 python3[10320]: mdadm: added /dev/sdf
+Dec 29 11:19:37 g2-dc3 python3[10303]: 2026-12-29T11:19:37.006905+00:00 NEW DISK ADDED
+Dec 29 11:19:37 g2-dc3 python3[10303]: 2026-12-29T11:19:37.019377+00:00 REBUILD  action=recover completed=0 / 2093056 speed=0
+Dec 29 11:19:39 g2-dc3 python3[10303]: 2026-12-29T11:19:39.022243+00:00 REBUILD  action=recover completed=130824 / 2093056 speed=50688
+Dec 29 11:19:41 g2-dc3 python3[10303]: 2026-12-29T11:19:41.025226+00:00 REBUILD  action=recover completed=130824 / 2093056 speed=31223
+Dec 29 11:19:43 g2-dc3 python3[10303]: 2026-12-29T11:19:43.028527+00:00 REBUILD  action=recover completed=584256 / 2093056 speed=48688
+Dec 29 11:19:45 g2-dc3 python3[10303]: 2026-12-29T11:19:45.032092+00:00 REBUILD  action=recover completed=715080 / 2093056 speed=50640
+Dec 29 11:19:47 g2-dc3 python3[10303]: 2026-12-29T11:19:47.034362+00:00 REBUILD  action=recover completed=845904 / 2093056 speed=42295
+Dec 29 11:19:49 g2-dc3 python3[10303]: 2026-12-29T11:19:49.037054+00:00 REBUILD  action=recover completed=1118864 / 2093056 speed=48130
+Dec 29 11:19:51 g2-dc3 python3[10303]: 2026-12-29T11:19:51.039538+00:00 REBUILD  action=recover completed=1380512 / 2093056 speed=50368
+Dec 29 11:19:53 g2-dc3 python3[10303]: 2026-12-29T11:19:53.041739+00:00 REBUILD  action=recover completed=1505024 / 2093056 speed=50144
+Dec 29 11:19:55 g2-dc3 python3[10303]: 2026-12-29T11:19:55.044361+00:00 REBUILD  action=recover completed=1635848 / 2093056 speed=48526
+Dec 29 11:19:57 g2-dc3 python3[10303]: 2026-12-29T11:19:57.046074+00:00 REBUILD  action=recover completed=1897496 / 2093056 speed=47807
+Dec 29 11:19:59 g2-dc3 python3[10303]: 2026-12-29T11:19:59.048495+00:00 REBUILD  action=recover completed=1897496 / 2093056 speed=43562
+Dec 29 11:20:01 g2-dc3 python3[10303]: 2026-12-29T11:20:01.050269+00:00 REBUILD  action=recover completed=1897496 / 2093056 speed=40017
+Dec 29 11:20:03 g2-dc3 python3[10303]: 2026-12-29T11:20:03.053760+00:00 REBUILD  action=recover completed=1897496 / 2093056 speed=36938
+Dec 29 11:20:05 g2-dc3 python3[10303]: 2026-12-29T11:20:05.055350+00:00 REBUILD  action=recover completed=1922864 / 2093056 speed=34336
+Dec 29 11:20:07 g2-dc3 python3[10303]: 2026-12-29T11:20:07.057462+00:00 REBUILD  action=recover completed=1922864 / 2093056 speed=32330
+Dec 29 11:20:09 g2-dc3 python3[10303]: 2026-12-29T11:20:09.058722+00:00 REBUILD COMPLETE: RAID HEALTHY [UUUU]
+Dec 29 11:20:09 g2-dc3 python3[10303]: 2026-12-29T11:20:09.059104+00:00 SYSTEM SPEED SETTINGS RESTORED
+Dec 29 11:20:09 g2-dc3 python3[10303]: 2026-12-29T11:20:09.059284+00:00 ROLLBACK OK: g2-disk1-rebuild-fast-1798543155736086746
+Dec 29 11:20:09 g2-dc3 systemd[1]: g2-disk1-rebuild-fast-1798543155736086746.service: Deactivated successfully.
+Dec 29 11:20:09 g2-dc3 systemd[1]: g2-disk1-rebuild-fast-1798543155736086746.timer: Deactivated successfully.
+=== RAID STATUS ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdf[6] sde[5] sdd[4] sdc[2]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== TEST ARRAY ===
+/dev/md/g2-chaos-lab:
+           Version : 1.2
+     Creation Time : Tue Dec 29 10:28:12 2026
+        Raid Level : raid5
+        Array Size : 3139584 (2.99 GiB 3.21 GB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 4
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Tue Dec 29 11:24:49 2026
+             State : clean 
+    Active Devices : 4
+   Working Devices : 4
+    Failed Devices : 0
+     Spare Devices : 0
+
+            Layout : left-symmetric
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : g2-dc3:g2-chaos-lab  (local to host g2-dc3)
+              UUID : e77d275e:093a1dd2:6eda9d38:21ca83a2
+            Events : 171
+
+    Number   Major   Minor   RaidDevice State
+       5       8       64        0      active sync   /dev/sde
+       6       8       80        1      active sync   /dev/sdf
+       2       8       32        2      active sync   /dev/sdc
+       4       8       48        3      active sync   /dev/sdd
+=== SPEED LIMITS ===
+1000 (system)
+200000 (system)
+=== EXPERIMENT STATE ===
+ROLLBACK STATE: CLEAN

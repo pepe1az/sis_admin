@@ -1,0 +1,8 @@
+========== DC1 ==========
+REMOVED TEST DIRECTORY: /etc/itmo-g2-disk4-source
+REMOVED TEST DIRECTORY: /var/lib/itmo-g2-disk4-source
+TEST CONFIG CLEANUP OK
+========== DC3 ==========
+REMOVED TEST DIRECTORY: /etc/itmo-g2-disk4-target
+REMOVED TEST DIRECTORY: /etc/itmo-g2-chaos-lab
+TEST CONFIG CLEANUP OK

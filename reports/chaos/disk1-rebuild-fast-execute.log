@@ -1,0 +1,18 @@
+2026-12-29T11:19:15.735915+00:00 PREFLIGHT OK: profile=fast
+2026-12-29T11:19:15.736002+00:00 ARRAY: /dev/md/g2-chaos-lab, UUID=e77d275e:093a1dd2:6eda9d38:21ca83a2
+2026-12-29T11:19:15.736034+00:00 MEMBERS: ['/dev/sdb', '/dev/sdc', '/dev/sdd', '/dev/sde']
+2026-12-29T11:19:15.736046+00:00 OLD: /dev/sdb
+2026-12-29T11:19:15.736058+00:00 NEW: /dev/sdf
+2026-12-29T11:19:15.736071+00:00 SPEED MIN/MAX: 5000/50000 KiB/s
+2026-12-29T11:19:15.736895+00:00 ARM RECOVERY: g2-disk1-rebuild-fast-1798543155736086746.timer
+2026-12-29T11:19:15.737062+00:00 COMMAND: systemd-run --unit g2-disk1-rebuild-fast-1798543155736086746 --on-active=20s --timer-property=AccuracySec=1s --property=Restart=on-failure --property=RestartSec=5s /usr/bin/python3 /usr/local/sbin/g2-disk1-rebuild-lab --rollback --expected-id g2-disk1-rebuild-fast-1798543155736086746
+2026-12-29T11:19:15.771446+00:00 COMMAND: systemctl is-active --quiet g2-disk1-rebuild-fast-1798543155736086746.timer
+Running timer as unit: g2-disk1-rebuild-fast-1798543155736086746.timer
+Will run service as unit: g2-disk1-rebuild-fast-1798543155736086746.service
+2026-12-29T11:19:15.805398+00:00 RECOVERY TIMER ARMED
+2026-12-29T11:19:15.805803+00:00 COMMAND: mdadm --manage /dev/md/g2-chaos-lab --fail /dev/sdb
+2026-12-29T11:19:15.838955+00:00 FAULT APPLIED
+2026-12-29T11:19:15.839079+00:00 COMMAND: mdadm --manage /dev/md/g2-chaos-lab --remove /dev/sdb
+mdadm: hot removed /dev/sdb from /dev/md/g2-chaos-lab
+2026-12-29T11:19:15.907932+00:00 OLD DISK REMOVED: /dev/sdb
+2026-12-29T11:19:15.908641+00:00 WAITING FOR AUTOMATIC REPLACEMENT

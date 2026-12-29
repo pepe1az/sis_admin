@@ -1,0 +1,10 @@
+=== CHECK ALL VM CONFIGURATIONS ===
+NO REFERENCES: g2-router
+NO REFERENCES: g2-dc1
+NO REFERENCES: g2-load
+NO REFERENCES: g2-dc3
+NO REFERENCES: g2-dc2
+=== VERIFY TEMPORARY IMAGES ===
+Traceback (most recent call last):
+  File "<stdin>", line 38, in <module>
+AssertionError

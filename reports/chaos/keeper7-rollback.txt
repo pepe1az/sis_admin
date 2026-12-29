@@ -1,0 +1,6 @@
+========== DC2 ==========
+Dec 26 10:55:57 g2-dc2 systemd[1]: Started g2-keeper7-1798282550-1525-dc2.timer - [systemd-run] /usr/bin/systemctl start clickhouse-keeper.service.
+inactive
+========== DC3 ==========
+Dec 26 10:55:58 g2-dc3 systemd[1]: Started g2-keeper7-1798282550-1525-dc3.timer - [systemd-run] /usr/bin/systemctl start clickhouse-keeper.service.
+inactive

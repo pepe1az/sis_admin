@@ -1,0 +1,50 @@
+=== VM STATUS ===
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 56   g2-dc3      running
+ 57   g2-dc2      running
+
+=== ATTACHED DISKS ===
+ Type   Device   Target   Source
+------------------------------------------------------------------------------------------------
+ file   disk     vda      /var/lib/libvirt/images/itmo-g2/g2-dc3/root.qcow2
+ file   disk     vdb      /var/lib/libvirt/images/itmo-g2/g2-dc3/data1.qcow2
+ file   disk     vdc      /var/lib/libvirt/images/itmo-g2/g2-dc3/data2.qcow2
+ file   disk     vdd      /var/lib/libvirt/images/itmo-g2/g2-dc3/data3.qcow2
+ file   disk     vde      /var/lib/libvirt/images/itmo-g2/g2-dc3/data4.qcow2
+ file   disk     vdf      /var/lib/libvirt/images/itmo-g2/g2-dc3/data5.qcow2
+ file   disk     vdg      /var/lib/libvirt/images/itmo-g2/g2-dc3/data6.qcow2
+ file   disk     vdh      /var/lib/libvirt/images/itmo-g2/g2-dc3/data7.qcow2
+ file   disk     vdi      /var/lib/libvirt/images/itmo-g2/g2-dc3/data8.qcow2
+ file   cdrom    sda      /var/lib/libvirt/images/itmo-g2/g2-dc3/seed.iso
+ file   disk     sdb      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-a.qcow2
+ file   disk     sdc      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-b.qcow2
+ file   disk     sdd      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-c.qcow2
+ file   disk     sde      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-d.qcow2
+ file   disk     sdf      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-e.qcow2
+ file   disk     sdg      /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-f.qcow2
+
+=== TEMPORARY IMAGES ===
+total 3.8G
+-rw-rw---- 1 libvirt-qemu kvm    37M Dec 29 14:51 disk-a.qcow2
+-rw-r--r-- 1 root         root   249 Dec 29 13:22 disk-a.xml
+-rw-rw---- 1 libvirt-qemu kvm   366M Dec 29 14:51 disk-b.qcow2
+-rw-r--r-- 1 root         root   249 Dec 29 13:22 disk-b.xml
+-rw-rw---- 1 libvirt-qemu kvm   416M Dec 29 16:12 disk-c.qcow2
+-rw-rw---- 1 libvirt-qemu kvm  1023M Dec 29 16:12 disk-d.qcow2
+-rw-rw---- 1 libvirt-qemu kvm  1023M Dec 29 16:12 disk-e.qcow2
+-rw-rw---- 1 libvirt-qemu kvm  1023M Dec 29 16:12 disk-f.qcow2
+-rw-r--r-- 1 root         root   12K Dec 29 13:22 domain-before.xml
+-rw-r--r-- 1 root         root    56 Dec 29 13:24 scsi-controller.xml
+-rw-r--r-- 1 root         root   316 Dec 29 13:26 scsi-disk-a.xml
+-rw-r--r-- 1 root         root   316 Dec 29 13:26 scsi-disk-b.xml
+-rw-r--r-- 1 root         root   316 Dec 29 13:26 scsi-disk-c.xml
+-rw-r--r-- 1 root         root   316 Dec 29 13:26 scsi-disk-d.xml
+-rw-r--r-- 1 root         root   316 Dec 29 13:26 scsi-disk-e.xml
+-rw-r--r-- 1 root         root   316 Dec 29 13:26 scsi-disk-f.xml
+=== FREE SPACE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        99G   75G   19G  81% /

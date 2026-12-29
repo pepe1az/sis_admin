@@ -1,0 +1,1 @@
+PREFLIGHT OK: g2-dc3 /dev/md1 RAID6 [UUUU]; targets vdf, vdg; XFS mounted

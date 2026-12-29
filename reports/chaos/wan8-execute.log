@@ -1,0 +1,6 @@
+2026-12-23T11:24:56+0000 BEGIN g2-rollback-1798025096440620587 wan --dc dc1 --seconds 120 --delay 100 --loss 2 --corrupt 0.1 --reorder 1
+2026-12-23T11:24:56+0000 APPLY tc qdisc add dev dc1 root handle 1: prio bands 3 priomap 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+2026-12-23T11:24:56+0000 APPLY tc qdisc add dev dc1 parent 1:1 handle 10: netem delay 100ms 10ms loss 2.0% corrupt 0.1% reorder 1.0%
+2026-12-23T11:24:56+0000 APPLY tc filter add dev dc1 protocol ip parent 1: prio 1 u32 match ip src 10.22.2.0/24 match ip dst 10.22.1.0/24 flowid 1:1
+2026-12-23T11:24:56+0000 APPLY tc filter add dev dc1 protocol ip parent 1: prio 1 u32 match ip src 10.22.3.0/24 match ip dst 10.22.1.0/24 flowid 1:1
+2026-12-23T11:24:56+0000 ARMED automatic rollback in 120s; unit=g2-rollback-1798025096440620587.timer

@@ -1,0 +1,25 @@
+========== DC1 ==========
+200000	200000	0	199999	19999900000	199999000000	0
+Row 1:
+──────
+replica_name:       disk4_lab_dc1
+is_readonly:        0
+is_session_expired: 0
+total_replicas:     2
+active_replicas:    2
+absolute_delay:     0
+queue_size:         0
+0
+========== DC3 ==========
+200000	200000	0	199999	19999900000	199999000000	0
+Row 1:
+──────
+replica_name:       disk4_lab_dc3
+is_readonly:        0
+is_session_expired: 0
+total_replicas:     2
+active_replicas:    2
+absolute_delay:     0
+queue_size:         0
+0
+DATA CHECK OK: True

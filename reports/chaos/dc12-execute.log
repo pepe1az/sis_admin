@@ -1,0 +1,3 @@
+2026-12-23T15:41:29+0300 BEGIN g2-rollback-1798029689431093458 dc --dc dc3 --seconds 120
+2026-12-23T15:41:29+0300 APPLY virsh destroy g2-dc3
+2026-12-23T15:41:30+0300 ARMED automatic rollback in 120s; unit=g2-rollback-1798029689431093458.timer

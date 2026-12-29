@@ -1,0 +1,7 @@
+shard	instance	dc	rows
+1	ch1r1	1	0
+1	ch1r2	2	0
+2	ch2r1	2	0
+2	ch2r2	3	0
+3	ch3r1	3	0
+3	ch3r2	1	0

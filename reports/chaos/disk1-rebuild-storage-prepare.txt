@@ -1,0 +1,292 @@
+VERIFIED: g2-chaos-raid-a -> /dev/sda
+VERIFIED: g2-chaos-raid-b -> /dev/sdb
+VERIFIED: g2-chaos-raid-c -> /dev/sdc
+VERIFIED: g2-chaos-raid-d -> /dev/sdd
+VERIFIED: g2-chaos-raid-e -> /dev/sde
+VERIFIED: g2-chaos-raid-f -> /dev/sdf
+=== CREATE TEST RAID5 ===
+mdadm: array /dev/md/g2-chaos-lab started.
+=== WAIT FOR INITIAL SYNCHRONIZATION ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [>....................]  recovery =  0.5% (6556/1046528) finish=2.6min speed=6556K/sec
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [=>...................]  recovery =  8.7% (92032/1046528) finish=0.5min speed=30677K/sec
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [====>................]  recovery = 20.9% (219260/1046528) finish=0.3min speed=36543K/sec
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [=====>...............]  recovery = 29.8% (312516/1046528) finish=0.3min speed=34724K/sec
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [=======>.............]  recovery = 35.9% (376924/1046528) finish=0.3min speed=31410K/sec
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [=======>.............]  recovery = 36.0% (378020/1046528) finish=0.4min speed=25201K/sec
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [=======>.............]  recovery = 36.6% (384240/1046528) finish=0.5min speed=21346K/sec
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [=======>.............]  recovery = 37.5% (392860/1046528) finish=0.5min speed=18707K/sec
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [========>............]  recovery = 40.7% (427264/1046528) finish=0.5min speed=17802K/sec
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/3] [UUU_]
+      [===============>.....]  recovery = 78.2% (820216/1046528) finish=0.1min speed=30378K/sec
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== RAID DETAILS ===
+/dev/md/g2-chaos-lab:
+           Version : 1.2
+     Creation Time : Tue Dec 29 10:28:12 2026
+        Raid Level : raid5
+        Array Size : 3139584 (2.99 GiB 3.21 GB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 4
+     Total Devices : 4
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Tue Dec 29 10:28:41 2026
+             State : clean 
+    Active Devices : 4
+   Working Devices : 4
+    Failed Devices : 0
+     Spare Devices : 0
+
+            Layout : left-symmetric
+        Chunk Size : 512K
+
+Consistency Policy : bitmap
+
+              Name : g2-dc3:g2-chaos-lab  (local to host g2-dc3)
+              UUID : e77d275e:093a1dd2:6eda9d38:21ca83a2
+            Events : 21
+
+    Number   Major   Minor   RaidDevice State
+       0       8        0        0      active sync   /dev/sda
+       1       8       16        1      active sync   /dev/sdb
+       2       8       32        2      active sync   /dev/sdc
+       4       8       48        3      active sync   /dev/sdd
+=== RAID IDENTITY ===
+MD_LEVEL=raid5
+MD_DEVICES=4
+MD_METADATA=1.2
+MD_UUID=e77d275e:093a1dd2:6eda9d38:21ca83a2
+MD_DEVNAME=g2-chaos-lab
+MD_NAME=g2-dc3:g2-chaos-lab
+MD_DEVICE_dev_sdc_ROLE=2
+MD_DEVICE_dev_sdc_DEV=/dev/sdc
+MD_DEVICE_dev_sda_ROLE=0
+MD_DEVICE_dev_sda_DEV=/dev/sda
+MD_DEVICE_dev_sdd_ROLE=3
+MD_DEVICE_dev_sdd_DEV=/dev/sdd
+MD_DEVICE_dev_sdb_ROLE=1
+MD_DEVICE_dev_sdb_DEV=/dev/sdb
+=== CREATE LVM ===
+  Physical volume "/dev/md/g2-chaos-lab" successfully created.
+  Volume group "vg_chaos_lab_20261229" successfully created
+  Logical volume "lv_data" created.
+=== CREATE XFS ===
+log stripe unit (524288 bytes) is too large (maximum is 256KiB)
+log stripe unit adjusted to 32KiB
+meta-data=/dev/vg_chaos_lab_20261229/lv_data isize=512    agcount=8, agsize=49024 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+         =                       exchange=0   metadir=0
+data     =                       bsize=4096   blocks=392192, imaxpct=25
+         =                       sunit=128    swidth=384 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=0
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=8 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+         =                       rgcount=0    rgsize=0 extents
+=== STORAGE STATUS ===
+TARGET                 SOURCE                                    FSTYPE OPTIONS
+/mnt/g2-chaos-raid-lab /dev/mapper/vg_chaos_lab_20261229-lv_data xfs    rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,sunit=1024,swidth=3072,noquota
+Filesystem                                Type  Size  Used Avail Use% Mounted on
+/dev/mapper/vg_chaos_lab_20261229-lv_data xfs   1.5G   61M  1.4G   5% /mnt/g2-chaos-raid-lab
+NAME                               SIZE TYPE  FSTYPE            MOUNTPOINTS
+sda                                  1G disk  linux_raid_member 
+└─md127                              3G raid5 LVM2_member       
+  └─vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab
+sdb                                  1G disk  linux_raid_member 
+└─md127                              3G raid5 LVM2_member       
+  └─vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab
+sdc                                  1G disk  linux_raid_member 
+└─md127                              3G raid5 LVM2_member       
+  └─vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab
+sdd                                  1G disk  linux_raid_member 
+└─md127                              3G raid5 LVM2_member       
+  └─vg_chaos_lab_20261229-lv_data  1.5G lvm   xfs               /mnt/g2-chaos-raid-lab
+sde                                  1G disk                    
+sdf                                  1G disk                    
+sr0                                368K rom   iso9660           
+vda                                 12G disk                    
+├─vda1                            11.9G part  ext4              /
+├─vda14                              3M part                    
+└─vda15                            124M part  vfat              /boot/efi
+vdb                                  5G disk  linux_raid_member 
+└─md0                               15G raid5 LVM2_member       
+  └─vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2
+vdc                                  5G disk  linux_raid_member 
+└─md0                               15G raid5 LVM2_member       
+  └─vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2
+vdd                                  5G disk  linux_raid_member 
+└─md0                               15G raid5 LVM2_member       
+  └─vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2
+vde                                  5G disk  linux_raid_member 
+└─md0                               15G raid5 LVM2_member       
+  └─vg_ch2r2-lv_data                 9G lvm   xfs               /data/ch2r2
+vdf                                  5G disk  linux_raid_member 
+└─md1                               10G raid6 LVM2_member       
+  └─vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1
+vdg                                  5G disk  linux_raid_member 
+└─md1                               10G raid6 LVM2_member       
+  └─vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1
+vdh                                  5G disk  linux_raid_member 
+└─md1                               10G raid6 LVM2_member       
+  └─vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1
+vdi                                  5G disk  linux_raid_member 
+└─md1                               10G raid6 LVM2_member       
+  └─vg_ch3r1-lv_data                 9G lvm   xfs               /data/ch3r1
+=== RAID STATUS ===
+Personalities : [raid6] [raid5] [raid4] [raid0] [raid1] [raid10] 
+md127 : active raid5 sdd[4] sdc[2] sdb[1] sda[0]
+      3139584 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+md1 : active raid6 vdg[1] vdh[2] vdf[0] vdi[3]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid5 vdb[0] vde[4] vdc[1] vdd[2]
+      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+TEST STORAGE READY

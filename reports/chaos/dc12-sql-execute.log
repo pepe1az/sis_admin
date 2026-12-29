@@ -1,0 +1,15 @@
+TARGET VERIFIED: ['g2-dc3']
+=== EXECUTE DC FAILURE ===
+2026-12-29T12:18:14+0300 BEGIN g2-rollback-1798535894899008675 dc --dc dc3 --seconds 120
+2026-12-29T12:18:14+0300 APPLY virsh destroy g2-dc3
+2026-12-29T12:18:15+0300 ARMED automatic rollback in 120s; unit=g2-rollback-1798535894899008675.timer
+=== VM STATUS ===
+Tue Dec 29 09:18:15 AM UTC 2026
+ Id   Name        State
+----------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 55   g2-dc2      running
+ -    g2-dc3      shut off
+

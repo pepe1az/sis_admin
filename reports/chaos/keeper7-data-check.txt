@@ -1,0 +1,21 @@
+
+===== DC1 =====
+Total records: 1040
+Confirmed inserts: 38
+Missing expected records: 0
+Applied unconfirmed inserts: 2
+Unexpected IDs: 0
+Invalid values: 0
+Duplicate IDs: 0
+
+===== DC2 =====
+Total records: 1040
+Confirmed inserts: 38
+Missing expected records: 0
+Applied unconfirmed inserts: 2
+Unexpected IDs: 0
+Invalid values: 0
+Duplicate IDs: 0
+
+REPLICAS IDENTICAL: True
+DATA CHECK OK: True

@@ -1,0 +1,80 @@
+{
+  "timestamp_utc": "2026-12-26T11:08:22.739509+00:00",
+  "host": "g2-dc2",
+  "read_only": true,
+  "keeper": {
+    "ok": true,
+    "stdout": "active",
+    "error": ""
+  },
+  "mdstat": "Personalities : [raid10] [raid6] [raid5] [raid4] [raid0] [raid1] \nmd1 : active raid5 vdg[1] vdi[4] vdh[2] vdf[0]\n      15713280 blocks super 1.2 level 5, 512k chunk, algorithm 2 [4/4] [UUUU]\n      bitmap: 0/1 pages [0KB], 65536KB chunk\n\nmd0 : active raid10 vdd[2] vde[3] vdc[1] vdb[0]\n      10475520 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]\n      bitmap: 0/1 pages [0KB], 65536KB chunk\n\nunused devices: <none>\n",
+  "instances": {
+    "ch1r2": {
+      "port": 9000,
+      "service_active": true,
+      "mount_ok": true,
+      "mount_observed": "/data/ch1r2 xfs",
+      "raid": {
+        "healthy": true,
+        "detail": "[4/4] [UUUU]"
+      },
+      "disks": {
+        "ok": true,
+        "rows": [
+          {
+            "name": "default",
+            "path": "/data/ch1r2/clickhouse/"
+          }
+        ],
+        "error": ""
+      },
+      "replicas": {
+        "ok": true,
+        "rows": [
+          {
+            "database": "analytics",
+            "table": "events",
+            "is_readonly": 0,
+            "absolute_delay": 0,
+            "queue_size": 0
+          }
+        ],
+        "error": ""
+      }
+    },
+    "ch2r1": {
+      "port": 9001,
+      "service_active": true,
+      "mount_ok": true,
+      "mount_observed": "/data/ch2r1 xfs",
+      "raid": {
+        "healthy": true,
+        "detail": "[4/4] [UUUU]"
+      },
+      "disks": {
+        "ok": true,
+        "rows": [
+          {
+            "name": "default",
+            "path": "/data/ch2r1/clickhouse/"
+          }
+        ],
+        "error": ""
+      },
+      "replicas": {
+        "ok": true,
+        "rows": [
+          {
+            "database": "analytics",
+            "table": "events",
+            "is_readonly": 0,
+            "absolute_delay": 0,
+            "queue_size": 0
+          }
+        ],
+        "error": ""
+      }
+    }
+  },
+  "baseline_ok": true
+}

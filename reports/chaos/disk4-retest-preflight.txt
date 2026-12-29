@@ -1,0 +1,5 @@
+2026-12-29T12:36:45.976395+00:00 PREFLIGHT OK
+2026-12-29T12:36:45.976470+00:00 ARRAY: /dev/md/g2-chaos-lab
+2026-12-29T12:36:46.024639+00:00 MEMBERS: {'a': '/dev/sda', 'b': '/dev/sdb', 'c': '/dev/sdc', 'd': '/dev/sdd', 'e': '/dev/sde', 'f': '/dev/sdf'}
+2026-12-29T12:36:46.024905+00:00 Baseline: 150000 replicated records
+2026-12-29T12:36:46.024968+00:00 TWO-MISSING-DISK PREFLIGHT OK

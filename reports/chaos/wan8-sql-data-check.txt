@@ -1,0 +1,62 @@
+
+===== ch1r1 / SHARD 1 =====
+Total records: 24000
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+
+===== ch1r2 / SHARD 1 =====
+Total records: 24000
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+REPLICAS IDENTICAL: True
+
+===== ch2r1 / SHARD 2 =====
+Total records: 24000
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+
+===== ch2r2 / SHARD 2 =====
+Total records: 24000
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+REPLICAS IDENTICAL: True
+
+===== ch3r1 / SHARD 3 =====
+Total records: 24000
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+
+===== ch3r2 / SHARD 3 =====
+Total records: 24000
+Missing expected: 0
+Unexpected IDs: 0
+Duplicate IDs: 0
+Invalid values: 0
+Wrong shard: 0
+REPLICAS IDENTICAL: True
+
+===== FINAL RESULT =====
+Baseline records: 30000
+Confirmed records: 42000
+Unconfirmed records: 0
+Applied unconfirmed: 0
+Total unique records: 72000
+Missing expected: 0
+Unexpected IDs: 0
+Invalid baseline reads: 0
+DATA CHECK OK: True

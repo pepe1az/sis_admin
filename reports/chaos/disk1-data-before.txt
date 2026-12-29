@@ -1,0 +1,2 @@
+1000	1000	499500	4995000
+/data/ch2r2/clickhouse/store/ff2/ff221cc1-5c00-42b3-a66c-5a8fe243b696/all_1_1_0/

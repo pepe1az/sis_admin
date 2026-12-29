@@ -1,0 +1,17 @@
+=== ROLLBACK JOURNAL ===
+Dec 26 13:16:18 8517.simple-server.tech systemd[1]: Started g2-rollback-1798280178311563030.timer - /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798280178311563030.
+Dec 26 13:18:18 8517.simple-server.tech systemd[1]: Started g2-rollback-1798280178311563030.service - /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798280178311563030.
+Dec 26 13:18:20 8517.simple-server.tech g2-chaos[1860796]: 2026-12-26T13:18:20+0300 ROLLBACK OK g2-rollback-1798280178311563030
+Dec 26 13:18:20 8517.simple-server.tech systemd[1]: g2-rollback-1798280178311563030.service: Deactivated successfully.
+Dec 26 13:18:20 8517.simple-server.tech systemd[1]: g2-rollback-1798280178311563030.timer: Deactivated successfully.
+=== VM STATUS ===
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 51   g2-dc3      running
+ 53   g2-dc2      running
+
+=== ACTIVE FAULT ===
+ROLLBACK STATE: CLEAN

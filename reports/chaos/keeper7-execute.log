@@ -1,0 +1,21 @@
+2026-12-26T10:55:50Z Checking hypervisor
+2026-12-26T10:55:50Z Checking DC1
+active
+2026-12-26T10:55:51Z Checking DC2
+active
+2026-12-26T10:55:53Z Checking DC3
+active
+2026-12-26T10:55:57Z PREFLIGHT OK
+2026-12-26T10:55:57Z ARM DC2: g2-keeper7-1798282550-1525-dc2.timer
+active
+Running timer as unit: g2-keeper7-1798282550-1525-dc2.timer
+Will run service as unit: g2-keeper7-1798282550-1525-dc2.service
+2026-12-26T10:55:58Z ARM DC3: g2-keeper7-1798282550-1525-dc3.timer
+active
+Running timer as unit: g2-keeper7-1798282550-1525-dc3.timer
+Will run service as unit: g2-keeper7-1798282550-1525-dc3.service
+2026-12-26T10:55:59Z BOTH ROLLBACK TIMERS ARMED
+2026-12-26T10:55:59Z STOP KEEPER DC2
+2026-12-26T10:56:00Z STOP KEEPER DC3
+2026-12-26T10:56:02Z FAULT APPLIED: two Keeper nodes stopped
+2026-12-26T10:56:02Z Automatic recovery timers remain active

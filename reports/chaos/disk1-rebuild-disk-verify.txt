@@ -1,0 +1,37 @@
+=== BLOCK DEVICES ===
+NAME                 PATH                          SIZE TYPE  FSTYPE            MOUNTPOINTS SERIAL
+sr0                  /dev/sr0                      368K rom   iso9660                       QM00001
+vda                  /dev/vda                       12G disk                                g2-dc3-root
+├─vda1               /dev/vda1                    11.9G part  ext4              /           
+├─vda14              /dev/vda14                      3M part                                
+└─vda15              /dev/vda15                    124M part  vfat              /boot/efi   
+vdb                  /dev/vdb                        5G disk  linux_raid_member             g2-dc3-data1
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdc                  /dev/vdc                        5G disk  linux_raid_member             g2-dc3-data2
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdd                  /dev/vdd                        5G disk  linux_raid_member             g2-dc3-data3
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vde                  /dev/vde                        5G disk  linux_raid_member             g2-dc3-data4
+└─md0                /dev/md0                       15G raid5 LVM2_member                   
+  └─vg_ch2r2-lv_data /dev/mapper/vg_ch2r2-lv_data    9G lvm   xfs               /data/ch2r2 
+vdf                  /dev/vdf                        5G disk  linux_raid_member             g2-dc3-data5
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdg                  /dev/vdg                        5G disk  linux_raid_member             g2-dc3-data6
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdh                  /dev/vdh                        5G disk  linux_raid_member             g2-dc3-data7
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdi                  /dev/vdi                        5G disk  linux_raid_member             g2-dc3-data8
+└─md1                /dev/md1                       10G raid6 LVM2_member                   
+  └─vg_ch3r1-lv_data /dev/mapper/vg_ch3r1-lv_data    9G lvm   xfs               /data/ch3r1 
+vdj                  /dev/vdj                        1G disk                                g2-chaos-raid-a
+=== TEST DISKS ===
+===== /dev/disk/by-id/virtio-g2-chaos-raid-a =====
+/dev/vdj
+1073741824
+SIGNATURES:

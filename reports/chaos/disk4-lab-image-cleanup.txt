@@ -1,0 +1,29 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda2        99G   71G   23G  77% /
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 56   g2-dc3      running
+ 57   g2-dc2      running
+
+NO IMAGE REFERENCES: g2-router
+NO IMAGE REFERENCES: g2-dc1
+NO IMAGE REFERENCES: g2-load
+NO IMAGE REFERENCES: g2-dc3
+NO IMAGE REFERENCES: g2-dc2
+UNUSED IMAGE VERIFIED: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-a.qcow2
+UNUSED IMAGE VERIFIED: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-b.qcow2
+UNUSED IMAGE VERIFIED: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-c.qcow2
+UNUSED IMAGE VERIFIED: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-d.qcow2
+UNUSED IMAGE VERIFIED: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-e.qcow2
+UNUSED IMAGE VERIFIED: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-f.qcow2
+REMOVED TEMPORARY IMAGE: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-a.qcow2
+REMOVED TEMPORARY IMAGE: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-b.qcow2
+REMOVED TEMPORARY IMAGE: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-c.qcow2
+REMOVED TEMPORARY IMAGE: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-d.qcow2
+REMOVED TEMPORARY IMAGE: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-e.qcow2
+REMOVED TEMPORARY IMAGE: /var/lib/libvirt/images/itmo-g2/chaos-raid-lab-20261229/disk-f.qcow2
+RELEASED: 3.79 GiB
+IMAGE CLEANUP OK

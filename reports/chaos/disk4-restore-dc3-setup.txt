@@ -1,0 +1,14 @@
+Stopping previous TEST ClickHouse only
+STARTING TEST REPLICA: target
+Running as unit: g2-disk4-target-clickhouse.service; invocation ID: a979eed3ec224c8c9aeb3a73b095ccfb
+Code: 210. DB::NetException: Connection refused (127.0.0.1:19000). (NETWORK_ERROR)
+
+=== STORAGE ===
+default	/mnt/g2-chaos-raid-lab/clickhouse/
+=== KEEPER ACCESS ===
+2
+=== PORTS ===
+19000 {'127.0.0.1:19000'}
+18123 {'127.0.0.1:18123'}
+19009 {'10.22.3.10:19009'}
+TEST REPLICA READY: target

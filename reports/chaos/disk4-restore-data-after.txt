@@ -1,0 +1,16 @@
+========== DC1 ==========
+100000	100000	0	99999	4999950000	49999500000	0
+Row 1:
+──────
+replica_name:       disk4_lab_dc1
+is_readonly:        0
+is_session_expired: 0
+total_replicas:     2
+active_replicas:    1
+absolute_delay:     0
+queue_size:         0
+zookeeper_path:     /clickhouse/chaos/disk4-restore-20261229/shard1
+all_0_0_0	/var/lib/itmo-g2-disk4-source/clickhouse/store/328/328b15e8-4631-43a7-9a19-a69e4b28f324/all_0_0_0/	100000
+========== DC3 ==========
+Code: 210. DB::NetException: Connection refused (127.0.0.1:19000). (NETWORK_ERROR)
+

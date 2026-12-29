@@ -1,0 +1,28 @@
+=== HOST ===
+g2-dc1
+=== MEMORY ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.4Gi       1.4Gi       796Ki       1.3Gi       2.4Gi
+Swap:             0B          0B          0B
+=== ROOT FREE SPACE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        12G  2.4G  8.8G  22% /
+=== IP ADDRESSES ===
+lo               UNKNOWN        127.0.0.1/8 
+dc1              UP             10.22.1.10/24 
+=== TEST PORTS ===
+=== KEEPER ===
+active
+=== RAID ===
+Personalities : [raid10] [raid6] [raid5] [raid4] [raid0] [raid1] 
+md1 : active raid6 vdg[1] vdi[3] vdf[0] vdh[2]
+      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+md0 : active raid10 vde[3] vdd[2] vdb[0] vdc[1]
+      10475520 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]
+      bitmap: 0/1 pages [0KB], 65536KB chunk
+
+unused devices: <none>
+=== ACTIVE FAULTS ===
+PREFLIGHT OK

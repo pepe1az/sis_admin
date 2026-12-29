@@ -1,0 +1,15 @@
+=== DROP DISTRIBUTED ===
+0
+=== CLEANUP ch1r1 ===
+0
+=== CLEANUP ch1r2 ===
+0
+=== CLEANUP ch2r1 ===
+0
+=== CLEANUP ch2r2 ===
+0
+=== CLEANUP ch3r2 ===
+0
+=== CLEANUP ch3r1 ===
+0
+CLEANUP COMPLETE

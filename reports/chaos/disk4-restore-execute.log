@@ -1,0 +1,48 @@
+2026-12-29T11:49:16.736441+00:00 PREFLIGHT OK
+2026-12-29T11:49:16.736594+00:00 ARRAY: /dev/md/g2-chaos-lab
+2026-12-29T11:49:16.792996+00:00 MEMBERS: {'a': '/dev/sda', 'b': '/dev/sdb', 'c': '/dev/sdc', 'd': '/dev/sdd', 'e': '/dev/sde', 'f': '/dev/sdf'}
+2026-12-29T11:49:16.793279+00:00 Baseline: 100000 replicated records
+2026-12-29T11:49:16.794204+00:00 COMMAND: systemd-run --unit g2-disk4-restore-1798544956793583932 --on-active=120s --timer-property=AccuracySec=1s --property=Restart=on-failure --property=RestartSec=10s /usr/bin/python3 /usr/local/sbin/g2-disk4-restore-lab --rollback --expected-id g2-disk4-restore-1798544956793583932
+Running timer as unit: g2-disk4-restore-1798544956793583932.timer
+Will run service as unit: g2-disk4-restore-1798544956793583932.service
+2026-12-29T11:49:16.841949+00:00 RECOVERY TIMER ARMED: g2-disk4-restore-1798544956793583932
+2026-12-29T11:49:16.858444+00:00 COMMAND: systemctl stop g2-disk4-target-clickhouse
+2026-12-29T11:49:17.131356+00:00 COMMAND: umount /mnt/g2-chaos-raid-lab
+2026-12-29T11:49:17.265293+00:00 COMMAND: vgchange -an vg_chaos_lab_20261229
+  0 logical volume(s) in volume group "vg_chaos_lab_20261229" now active
+2026-12-29T11:49:17.333796+00:00 TEST STORAGE QUIESCED
+16+0 records in
+16+0 records out
+16777216 bytes (17 MB, 16 MiB) copied, 0.0854124 s, 196 MB/s
+2026-12-29T11:49:17.451182+00:00 RAW READ EXIT STATUS: 0
+2026-12-29T11:49:17.498708+00:00 COMMAND: mdadm --manage /dev/md/g2-chaos-lab --fail /dev/sdc
+2026-12-29T11:49:17.516130+00:00 FIRST DISK FAILED
+16+0 records in
+16+0 records out
+16777216 bytes (17 MB, 16 MiB) copied, 0.128559 s, 131 MB/s
+2026-12-29T11:49:17.685496+00:00 RAW READ EXIT STATUS: 0
+2026-12-29T11:49:17.685635+00:00 COMMAND: mdadm --manage /dev/md/g2-chaos-lab --fail /dev/sdd
+mdadm: Cannot remove /dev/sdd from /dev/md/g2-chaos-lab, array will be failed.
+Traceback (most recent call last):
+  File "/usr/local/sbin/g2-disk4-restore-lab", line 680, in <module>
+    main()
+    ~~~~^^
+  File "/usr/local/sbin/g2-disk4-restore-lab", line 672, in main
+    execute()
+    ~~~~~~~^^
+  File "/usr/local/sbin/g2-disk4-restore-lab", line 351, in execute
+    run("mdadm", "--manage", ARRAY, "--fail", members["d"])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/sbin/g2-disk4-restore-lab", line 58, in run
+    subprocess.run(
+    ~~~~~~~~~~~~~~^
+        args, check=True, timeout=timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        stdin=subprocess.DEVNULL
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '('mdadm', '--manage', '/dev/md/g2-chaos-lab', '--fail', '/dev/sdd')' returned non-zero exit status 1.
