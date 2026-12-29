@@ -1,0 +1,94 @@
+{
+  "timestamp_utc": "2026-12-29T10:02:41.386119+00:00",
+  "host": "g2-dc1",
+  "read_only": true,
+  "keeper": {
+    "ok": true,
+    "stdout": "active",
+    "error": ""
+  },
+  "mdstat": "Personalities : [raid10] [raid6] [raid5] [raid4] [raid0] [raid1] \nmd1 : active raid6 vdg[1] vdi[3] vdf[0] vdh[2]\n      10475520 blocks super 1.2 level 6, 512k chunk, algorithm 2 [4/4] [UUUU]\n      bitmap: 0/1 pages [0KB], 65536KB chunk\n\nmd0 : active raid10 vde[3] vdd[2] vdb[0] vdc[1]\n      10475520 blocks super 1.2 512K chunks 2 near-copies [4/4] [UUUU]\n      bitmap: 0/1 pages [0KB], 65536KB chunk\n\nunused devices: <none>\n",
+  "instances": {
+    "ch1r1": {
+      "port": 9000,
+      "service_active": true,
+      "mount_ok": true,
+      "mount_observed": "/data/ch1r1 xfs",
+      "raid": {
+        "healthy": true,
+        "detail": "[4/4] [UUUU]"
+      },
+      "disks": {
+        "ok": true,
+        "rows": [
+          {
+            "name": "default",
+            "path": "/data/ch1r1/clickhouse/"
+          }
+        ],
+        "error": ""
+      },
+      "replicas": {
+        "ok": true,
+        "rows": [
+          {
+            "database": "analytics",
+            "table": "chaos_vm5_sql_20261229",
+            "is_readonly": 0,
+            "absolute_delay": 0,
+            "queue_size": 0
+          },
+          {
+            "database": "analytics",
+            "table": "events",
+            "is_readonly": 0,
+            "absolute_delay": 0,
+            "queue_size": 0
+          }
+        ],
+        "error": ""
+      }
+    },
+    "ch3r2": {
+      "port": 9001,
+      "service_active": true,
+      "mount_ok": true,
+      "mount_observed": "/data/ch3r2 xfs",
+      "raid": {
+        "healthy": true,
+        "detail": "[4/4] [UUUU]"
+      },
+      "disks": {
+        "ok": true,
+        "rows": [
+          {
+            "name": "default",
+            "path": "/data/ch3r2/clickhouse/"
+          }
+        ],
+        "error": ""
+      },
+      "replicas": {
+        "ok": true,
+        "rows": [
+          {
+            "database": "analytics",
+            "table": "chaos_vm5_sql_20261229",
+            "is_readonly": 0,
+            "absolute_delay": 0,
+            "queue_size": 0
+          },
+          {
+            "database": "analytics",
+            "table": "events",
+            "is_readonly": 0,
+            "absolute_delay": 0,
+            "queue_size": 0
+          }
+        ],
+        "error": ""
+      }
+    }
+  },
+  "baseline_ok": true
+}
