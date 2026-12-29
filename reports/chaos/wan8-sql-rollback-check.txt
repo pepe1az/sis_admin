@@ -1,0 +1,10 @@
+=== ROLLBACK JOURNAL ===
+Dec 28 14:24:57 g2-router systemd[1]: Started g2-rollback-1798467897546306004.timer - [systemd-run] /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798467897546306004.
+Dec 28 14:26:58 g2-router systemd[1]: Started g2-rollback-1798467897546306004.service - [systemd-run] /usr/local/sbin/g2-chaos rollback --expected-id g2-rollback-1798467897546306004.
+Dec 28 14:26:58 g2-router g2-chaos[30789]: 2026-12-28T14:26:58+0000 ROLLBACK OK g2-rollback-1798467897546306004
+Dec 28 14:26:58 g2-router systemd[1]: g2-rollback-1798467897546306004.service: Deactivated successfully.
+Dec 28 14:26:58 g2-router systemd[1]: g2-rollback-1798467897546306004.timer: Deactivated successfully.
+=== QDISC AFTER ROLLBACK ===
+[{"kind":"fq_codel","handle":"0:","root":true,"refcnt":2,"options":{"limit":10240,"flows":1024,"quantum":1514,"target":4999,"interval":99999,"memory_limit":33554432,"ecn":true,"drop_batch":64}}]
+=== ACTIVE FAULT ===
+ROLLBACK STATE: CLEAN

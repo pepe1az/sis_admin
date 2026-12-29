@@ -1,0 +1,11 @@
+=== VM STATUS ===
+ Id   Name        State
+---------------------------
+ 45   g2-router   running
+ 46   g2-dc1      running
+ 49   g2-load     running
+ 54   g2-dc3      running
+ 55   g2-dc2      running
+
+=== ACTIVE FAULT ===
+HOST: OK
